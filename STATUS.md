@@ -1,6 +1,6 @@
 # Project status
 
-**2026-11-26 · M0 revision 0.2 ready for director review.** The director accepted the physical concept. Acceptance of the revised planning baseline and organization of specialists are pending.
+**2026-11-26 · M0 revision 0.2 planning package committed in `656bd59`.** The director accepted the physical concept and authorized establishing the specialist organization.
 
 ## Completed
 
@@ -8,10 +8,12 @@
 - Reviewed programmatic CAD, drawing and CFD options against upstream sources. build123d with generated vector drawings and an OpenFOAM ARM64 guest are the provisional first choices. Local adoption has yet to be demonstrated.
 - Inventoried the host and established a proposed [resource policy](COMPUTE_POLICY.md). The existing locked Python environment is the basis for M1.
 - Checked local document links, all 16 current and 15 archived requirement-to-evidence mappings, the eight gates, and the $145 allocation. The offline lock, package consistency, and numerical and plotting smoke checks passed. Pytest collected zero engineering tests.
+- Created and validated both native specialist definitions and the project-local thread limits. Recorded standing delegation authority and the live smoke test in [AGENT_WORKFLOW.md](AGENT_WORKFLOW.md).
+- Completed the [native specialist smoke test](reviews/agent_smoke_test.md). Both named specialists ran in parallel and completed their read-only assignments. The review records a transcript display discrepancy and the engineering questions and verification findings for later work.
 
 ## Configuration and evidence
 
-The reference concept is a single heater, removable finned exchanger, one low-voltage air mover and a guarded duct. Targets are 20 W nominal and 10 W nominal thermal characterization points, one fan setting and three runs. There is no completed module CAD, mesh, simulation, or bench result. Detailed design, M1, tool installation, procurement and physical testing are deferred. No specialists have been started.
+The reference concept is a single heater, removable finned exchanger, one low-voltage air mover and a guarded duct. Targets are 20 W nominal and 10 W nominal thermal characterization points, one fan setting and three runs. There is no completed module CAD, mesh, simulation, or bench result. Detailed design, M1, tool installation, procurement and physical testing are deferred.
 
 ## Risks and dependencies
 
@@ -25,4 +27,4 @@ The reference concept is a single heater, removable finned exchanger, one low-vo
 
 ## Next actionable task
 
-Review and accept revision 0.2, including the minimum bench scope, tool qualification plan, resource envelope, and deliverables. Establish the specialist organization after that review. The first M1 work package is a versioned CLI for the analytical slab and laminar channel benchmarks with automated checks. Confirm core bench and shop equipment access in parallel as information becomes available.
+The first M1 work package, when directed to begin, is a versioned CLI for the analytical slab and laminar channel benchmarks with automated checks. Use the [smoke test review](reviews/agent_smoke_test.md#chief-engineer-disposition) to inform later airflow and thermal-margin screening and the cutoff hazard review. Confirm core bench and shop equipment access in parallel as information becomes available.

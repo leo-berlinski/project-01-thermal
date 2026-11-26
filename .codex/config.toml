@@ -1,0 +1,4 @@
+[agents]
+max_concurrent_threads_per_session = 2
+# V1 enforces this depth. V2 relies on the project and specialist instructions.
+max_depth = 1

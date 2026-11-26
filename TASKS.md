@@ -17,7 +17,7 @@
 
 The chief engineer defines tasks, integrates work and owns the technical baseline. The director approves consequential changes, resource exceptions and on-site actions and carries out or supervises the physical work. The team automates routine analysis, design generation, simulation, reporting and bench-data reduction. Record any remaining manual work and its reason in the methodology assessment.
 
-The specialist organization is deferred until after M0 review. Once enabled, use bounded tasks with interfaces, file ownership, explicit checks and evidence handoff. Use independent review to challenge assumptions and readiness at numerical verification, build release, and closeout. The reviewer reports findings and alternatives. The chief engineer records dispositions and makes resulting changes.
+The director authorized the specialist organization after committing the M0 planning package. Use [the specialist workflow](AGENT_WORKFLOW.md) for bounded assignments, file ownership, and evidence handoff. Use independent review to challenge assumptions and readiness at numerical verification, build release, and closeout. The verifier reports findings and alternatives. The chief engineer records dispositions and makes resulting changes.
 
 Before tool provisioning check [resource limits](COMPUTE_POLICY.md) and obtain applicable authorization. Purchases, manufacture, and physical testing each require explicit director authorization. Authorization of the M0 package approves the project baseline only.
 

@@ -21,7 +21,7 @@ Use `/usr/sbin/system_profiler SPHardwareDataType` for CPU and memory and `df -k
 | Runtime | Up to 20 minutes per initial screening CFD run and 60 minutes per verification or shortlisted solver invocation. Apply an explicit timeout to meshing and other heavy stages, initially no more than 20 minutes each. |
 | Mesh size | Start around 50,000–150,000 total cells for screening, fewer for simple benchmarks. Initial ceiling of 500,000 total cells across solid and fluid regions per case. Base refinement on verification needs and measured resource use. |
 | Data and storage | Up to 512 MiB of generated output per job and 2 GiB cumulative generated data across host and guest. Limit growth from environments and VM files, excluding generated data already counted, to 6 GiB. Keep at least 20 GiB free on the host volume. Check actual allocations and forecast growth before provisioning. |
-| Specialist agents | Zero during M0 revision. Once the director establishes the organization, at most two active specialists plus the chief engineer. Share the same compute limits across agents. |
+| Specialist agents | At most two active specialists across Project 01 plus the chief engineer. Share the same compute limits across agents. See [AGENT_WORKFLOW.md](AGENT_WORKFLOW.md). |
 
 ## Implementation and exceptions
 

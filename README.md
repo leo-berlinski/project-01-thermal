@@ -8,6 +8,7 @@ Project 01 has two equal objectives. Build and characterize a low-voltage aerosp
 | --- | --- |
 | [STATUS.md](STATUS.md) | Active revision, evidence, blockers, and next actionable task |
 | [AGENTS.md](AGENTS.md) | Operating principles, roles, permissions, and engineering standards |
+| [AGENT_WORKFLOW.md](AGENT_WORKFLOW.md) | Specialist assignments, configuration, director controls, and live smoke test |
 | [REQUIREMENTS.md](REQUIREMENTS.md) | Hard constraints, adaptable targets, implementation authority, and change control |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System interfaces, engineering workflow, physical budget, and electronics decision |
 | [TASKS.md](TASKS.md) | Work packages, milestones, and completion criteria |

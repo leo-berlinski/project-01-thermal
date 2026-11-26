@@ -25,5 +25,6 @@ Project 01 has two equally important objectives. Deliver a functional, low-volta
 
 ## Delegation
 
-- M0 revision 0.2 is a planning phase. Specialist agents are deferred until the director establishes the team.
-- Once enabled, the chief engineer may coordinate at most two concurrent specialists with bounded deliverables, defined inputs and acceptance criteria, and explicit file ownership. Independent reviewers report findings and alternatives without modifying the design they review. The chief engineer resolves findings and integrates the work.
+- The director authorizes the chief engineer to delegate appropriate future engineering work to the native Codex `researcher` and `verifier` when it improves quality, independence, or efficiency. Follow [AGENT_WORKFLOW.md](AGENT_WORKFLOW.md).
+- Coordinate at most two concurrent specialists. Only the chief engineer delegates. Give each specialist a bounded objective, specified inputs, expected outputs, constraints, and completion criteria. Specialists report findings and write artifacts only to an explicitly assigned exclusive path. The verifier keeps the reviewed design and criteria read-only.
+- The chief engineer resolves findings, integrates accepted work, and records significant decisions. Use independent review at meaningful checkpoints and apply the existing requirements revision procedure for any proposed baseline change.

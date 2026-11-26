@@ -14,6 +14,7 @@ Keep stable IDs and record approvals, evidence, and rationale. See the [requirem
 | D-008 | 2026-11-26 | Proposed 0.2 | Pilot build123d, STEP and generated vector drawings. Use CadQuery or scripted FreeCAD where the first choice fails. Retain Fusion for review, CAM or a documented in-app step. Drive OpenFOAM in an ARM64 guest. Require local round-trip adoption evidence before relying on the toolchain. | ENG-02, ENG-03, ENG-07 · [Tool evaluation](ENVIRONMENT.md) |
 | D-009 | 2026-11-26 | Proposed 0.2 | Introduce a deterministic staged CLI and explicit compute limits. Require independent verification, recorded failure states and reproducible reports. Use host inventory to bound CPU, guest memory and retained outputs. | HC-02, HC-04, ENG-07 · [Resource policy](COMPUTE_POLICY.md) |
 | D-010 | 2026-11-26 | Proposed 0.2 | Retain the $145 planning allocation with less assigned to instrumentation and more held for shipping, tax and contingency. Compare modular hardware with a custom PCB at release. Define the mechanical/electrical release packages, separate shop manual, technical report and AI methodology assessment. | HC-01, HC-05, SYS-06, ENG-06 · [Deliverables](DELIVERABLES.md) |
+| D-011 | 2026-11-26 | Authorized by the director | Establish the native project-local researcher and verifier. Cap specialist concurrency at two, keep delegation with the chief engineer, and inherit the primary model and reasoning effort through Codex defaults. | HC-02, HC-04, HC-05 · [Agent workflow](AGENT_WORKFLOW.md) |
 
 ## Baseline revisions
 
