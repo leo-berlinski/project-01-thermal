@@ -1,6 +1,6 @@
 # System and workflow architecture
 
-**Revision 0.2 · 2026-11-26 · M0 proposal for director review.**
+**Revision 0.2 · 2026-11-26 · Approved baseline for M1.**
 
 The director accepted the physical concept from revision 0.1. A single resistive heater surrogate conducts heat through a replaceable interface into a finned exchanger. One low-voltage air mover drives room air through a guarded duct. A removable exchanger supports later geometry studies while keeping the first build simple.
 
@@ -43,6 +43,12 @@ Use the locked Python environment for analytical models, orchestration, tests, a
 5. Store run manifests with the parameter and requirement revisions, geometry and mesh IDs, source version and input hashes, tool versions, commands, conditions, checks, output paths, and disposition. Reuse results only with compatible inputs and tool versions. Keep bench data and reduction commands linked to the as-built configuration.
 
 Implement the stages as small Python entry points and versioned tool scripts. Coordinate them through a few CLI commands. Keep the deterministic steps runnable without an AI session and avoid a workflow service unless a demonstrated need arises. The [roadmap](TASKS.md) stages this work alongside engineering and the [resource policy](COMPUTE_POLICY.md) bounds each run.
+
+Validate the requested stage inputs before loading its optional backend. CAD kernels, mesh generators, and CFD solvers can write startup, license, warning, or progress messages even when an operation fails. Python stream redirection does not capture native file-descriptor writes, MPI ranks, or guest processes. Capture tool stdout and stderr in run-scoped logs, including for native CAD work executed in a worker process. The top-level CLI should emit the structured failure with the stage, message, and applicable log references after recording the tool exit or timeout.
+
+## M1 reference configuration
+
+The [M1 model and results](results/README.md) use a centered source and shrouded plate-fin core with parallel tip and side clearance paths and a manufacturer-derived blower curve. The default analytical heat sink is 55 × 65 mm with an 18-fin, 27 mm-high array and a 5 mm base. A lighter, lower-slot-ratio geometry and a lower-power blower are comparison cases. The fit envelope leaves a short nominal plenum allowance and installed flow distribution remains unresolved. Keep the interface and airflow estimates traceable when mapping the analysis configuration to the M3 CAD and CFD geometry.
 
 ## Initial physical budget allocation
 

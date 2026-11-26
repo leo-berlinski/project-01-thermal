@@ -1,6 +1,6 @@
 # Verification and validation plan
 
-**Revision 0.2 · 2026-11-26 · M0 proposal.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
+**Revision 0.2 · 2026-11-26 · Approved baseline for M1.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
 
 ## Evidence matrix
 
@@ -51,3 +51,11 @@
 ## Automation checks
 
 Through the documented commands, replay a nominal configuration and a valid variant, with a parameter change that is visible in geometry and reported outputs. Verify geometry and mesh IDs, metrics, pass/fail/inconclusive results, tool versions, plots, warnings, and source and input provenance. Reject an invalid configuration before mesh or solver work and preserve its failure record. Exercise timeout and restart handling with a controlled fixture and verify no job continues after cancellation. Preserve numerical failure states as well as successful results.
+
+## M1 analytical screening record
+
+Use the [frozen M1 analysis criteria](analysis/M1_CRITERIA.md) for V-10 and preliminary design screening. Predictive design margins, empirical correlation comparisons and verification of model implementation have separate evidence dispositions.
+
+V-10 passed. The three benchmark errors were 0%, 0.000645%, and 0.01655%. The [independent exact series and modal replay](reviews/m1_verification.md) matched reference flow and rise within 0.00055%. The [verification run](results/m1/verification_run.txt) records the full automated tests and pipeline replay. The V-13 and V-16 M1 contributions are preliminary grid screening and the analytical stage, respectively. Flow scenarios are insufficient to serve as independent bounds for V-14.
+
+The director's cold-cache replay exposed a V-16 diagnostic defect. The [M1 follow-up record](results/m1/verification_run.txt) preserves the reproduction and correction. Replay invalid input with an empty cache and require one parseable JSON object on stderr, exit 2, and no renderer initialization. When qualifying a future tool adapter, also exercise a noisy controlled failure and check that native tool output is available in logs and the structured diagnostic still parses.

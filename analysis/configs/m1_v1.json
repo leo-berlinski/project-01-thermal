@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "requirements_revision": "0.2",
+  "design_id": "M1-reference-01",
+  "fan_data": "delta_bfb0512hh-f00_v1.json",
+  "alternative_fan_data": ["delta_bfb0512m-f00_v1.json"],
+  "geometry": {
+    "length_m": 0.055,
+    "width_m": 0.065,
+    "fin_height_m": 0.027,
+    "fin_thickness_m": 0.0016,
+    "fin_count": 18,
+    "base_thickness_m": 0.005,
+    "source_length_m": 0.04,
+    "source_width_m": 0.019,
+    "tip_gap_m": 0.0006,
+    "side_clearance_m": 0.0005
+  },
+  "solid": {
+    "conductivity_w_mk": 167,
+    "density_kg_m3": 2700,
+    "film_thickness_m": 0.0001,
+    "film_conductivity_w_mk": 2,
+    "dry_contact_m2k_w": 0.00012,
+    "case_to_footprint_k_w": 0.15,
+    "parasitic_w_k": 0.015,
+    "spreading_factor": 1,
+    "airside_factor": 1
+  },
+  "losses": {
+    "channel_local_k": 1.0,
+    "bypass_local_k": 1.2,
+    "jet_k": 1.0,
+    "common_k": 2.0,
+    "fan_pressure_factor": 1.0,
+    "fan_flow_factor": 1.0
+  },
+  "air": {
+    "pressure_pa": 101325,
+    "gas_constant_j_kgk": 287.05,
+    "viscosity_pa_s": 0.0000185,
+    "conductivity_w_mk": 0.0263,
+    "cp_j_kgk": 1006
+  },
+  "inlet_k": 303.15,
+  "heater_loads_w": [10, 20, 22],
+  "package_allowance_m": [0.064, 0.008, 0.021],
+  "fixed_allowance_usd": 115,
+  "stock_allowance_usd": 14,
+  "free_shop_usd": 0,
+  "paid_shop_stress_usd": 25,
+  "sweep": {
+    "width_m": [0.055, 0.065, 0.075],
+    "fin_height_m": [0.02, 0.027, 0.034],
+    "fin_count": [13, 16, 18, 21]
+  },
+  "sensitivity": {
+    "film_thickness_m": [0.00005, 0.00025],
+    "dry_contact_m2k_w": [0.00003, 0.0003],
+    "case_to_footprint_k_w": [0.04, 0.35],
+    "parasitic_w_k": [0, 0.04],
+    "spreading_factor": [0.65, 1.6],
+    "airside_factor": [0.8, 1.15],
+    "fan_pressure_factor": [0.75, 1.05],
+    "fan_flow_factor": [0.82, 1.04],
+    "tip_gap_m": [0, 0.0025],
+    "side_clearance_m": [0, 0.0025],
+    "channel_local_k": [0.3, 2.5],
+    "jet_k": [0.8, 1.5],
+    "conductivity_w_mk": [120, 205]
+  }
+}

@@ -1,6 +1,6 @@
 # Final package and completion checklist
 
-**Revision 0.2 · 2026-11-26 · Proposed.** The package must let the director build, assemble, commission and test the documented hardware, and let another engineer or AI session reproduce the calculations and carry the project forward. The [roadmap](TASKS.md) defines gate criteria. These checks specify the scope of the release.
+**Revision 0.2 · 2026-11-26 · Approved baseline for M1.** The package must let the director build, assemble, commission and test the documented hardware, and let another engineer or AI session reproduce the calculations and carry the project forward. The [roadmap](TASKS.md) defines gate criteria. These checks specify the scope of the release.
 
 | Package | Contents and acceptance check | Due |
 | --- | --- | --- |

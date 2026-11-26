@@ -1,0 +1,273 @@
+{
+  "air": {
+    "conductivity_w_mk": 0.0263,
+    "cp_j_kgk": 1006,
+    "density_kg_m3": 1.1643981014191607,
+    "prandtl": 0.7076425855513307,
+    "viscosity_pa_s": 1.85e-05
+  },
+  "baseline_id": "M1-reference-01",
+  "benchmarks": {
+    "parallel_plate_drop_pa": {
+      "exact": 4.624999999999999,
+      "pass": true,
+      "prediction": 4.625029817484198,
+      "relative_error": 6.44702361060698e-06
+    },
+    "rectangular_developed_drop_pa": {
+      "exact": 5.1078859016851075,
+      "pass": true,
+      "prediction": 5.1087310663232115,
+      "relative_error": 0.0001654627089115677
+    },
+    "slab_heat_w": {
+      "exact": 512.5,
+      "pass": true,
+      "prediction": 512.5,
+      "relative_error": 0.0
+    }
+  },
+  "counts": {
+    "all": 36,
+    "combined_off_design_pass": 0,
+    "pareto": 32,
+    "screen_pass": 32,
+    "stress_and_screen_pass": 32,
+    "within_thermal_domain": 32
+  },
+  "evidence": "reduced-order analytical predictions",
+  "fan_comparison": [
+    {
+      "catalog_max_w": 3.84,
+      "catalog_typical_w": 2.52,
+      "core_drop_pa": 9.478086066576461,
+      "core_flow_m3_s": 0.002092150558380139,
+      "fan_air_power_w": 0.14156962319289063,
+      "nominal_limiting_margin_k": 15.643634690124987,
+      "part": "Delta BFB0512HH-F00",
+      "rise_20w_k": 22.072083759001533,
+      "scenario": "nominal",
+      "source_url": "https://www.delta-fan.com/Download/Spec/BFB0512HH-F00.pdf",
+      "status": "screen-pass",
+      "total_flow_m3_s": 0.0021080844195249014,
+      "warnings": ""
+    },
+    {
+      "catalog_max_w": 3.84,
+      "catalog_typical_w": 2.52,
+      "core_drop_pa": 5.590603860676033,
+      "core_flow_m3_s": 0.0011514961427468017,
+      "fan_air_power_w": 0.09412626930925244,
+      "nominal_limiting_margin_k": -8.63824922989634,
+      "part": "Delta BFB0512HH-F00",
+      "rise_20w_k": 45.60516853642806,
+      "scenario": "combined-off-design",
+      "source_url": "https://www.delta-fan.com/Download/Spec/BFB0512HH-F00.pdf",
+      "status": "screen-fail",
+      "total_flow_m3_s": 0.001641260782742575,
+      "warnings": ""
+    },
+    {
+      "catalog_max_w": 1.8,
+      "catalog_typical_w": 1.2,
+      "core_drop_pa": 5.764284718382128,
+      "core_flow_m3_s": 0.001433410722914129,
+      "fan_air_power_w": 0.047325081217888434,
+      "nominal_limiting_margin_k": 12.534596160732681,
+      "part": "Delta BFB0512M-F00",
+      "rise_20w_k": 25.104144600986174,
+      "scenario": "nominal",
+      "source_url": "https://www.delta-fan.com/Download/Spec/BFB0512M-F00.pdf",
+      "status": "screen-pass",
+      "total_flow_m3_s": 0.0014431195753067299,
+      "warnings": ""
+    },
+    {
+      "catalog_max_w": 1.8,
+      "catalog_typical_w": 1.2,
+      "core_drop_pa": 3.3261959135547756,
+      "core_flow_m3_s": 0.0007854044663246165,
+      "fan_air_power_w": 0.03065696550479895,
+      "nominal_limiting_margin_k": -16.63008071052181,
+      "part": "Delta BFB0512M-F00",
+      "rise_20w_k": 53.2981543686353,
+      "scenario": "combined-off-design",
+      "source_url": "https://www.delta-fan.com/Download/Spec/BFB0512M-F00.pdf",
+      "status": "screen-fail",
+      "total_flow_m3_s": 0.0011191577511208016,
+      "warnings": ""
+    }
+  ],
+  "flow": {
+    "branch_pressure_residual_pa": 1.020739048840369e-09,
+    "bypass_flow_m3_s": 1.5933861144762274e-05,
+    "common_face_loss_pa": 1.5594499844323066,
+    "core_apparent_friction_pa": 6.810535302513177,
+    "core_drop_pa": 9.478086066576461,
+    "core_flow_m3_s": 0.002092150558380139,
+    "core_fully_developed_pa": 6.0676958639554845,
+    "core_local_loss_pa": 2.667550764063284,
+    "core_re": 531.8290481729185,
+    "entrance_length_estimate_m": 0.014291119499810542,
+    "fan_air_power_w": 0.14156962319289063,
+    "fan_static_pa": 11.037536051008752,
+    "fan_total_pa": 67.15557587812168,
+    "flow_residual_m3_s": 8.809142651444724e-20,
+    "hydraulic_diameter_m": 0.003947495961227786,
+    "jet_dynamic_pa": 56.11803982711292,
+    "jet_loss_pa": 56.11803982711292,
+    "pressure_residual_pa": -1.4210854715202004e-14,
+    "system_total_pa": 67.1555758781217,
+    "total_flow_m3_s": 0.0021080844195249014
+  },
+  "flow_validation_diagnostic": {
+    "10": {
+      "best_centered_half_width_plus_2k": 3.438880783593911,
+      "flow_scenario_m3_s": [
+        0.0011514961427468017,
+        0.0022011765096446854
+      ],
+      "minimum_v14_tolerance_k": 4,
+      "predicted_rise_k": [
+        10.87179572603138,
+        13.749557293219201
+      ],
+      "span_k": 2.8777615671878216,
+      "v14_tolerance_using_nominal_rise_as_proxy_k": 4
+    },
+    "20": {
+      "best_centered_half_width_plus_2k": 4.877761567187822,
+      "flow_scenario_m3_s": [
+        0.0011514961427468017,
+        0.0022011765096446854
+      ],
+      "minimum_v14_tolerance_k": 4,
+      "predicted_rise_k": [
+        21.74359145206276,
+        27.499114586438402
+      ],
+      "span_k": 5.755523134375643,
+      "v14_tolerance_using_nominal_rise_as_proxy_k": 4.414416751800307
+    }
+  },
+  "gap_m": 0.0021294117647058823,
+  "geometry": {
+    "base_thickness_m": 0.005,
+    "fin_count": 18,
+    "fin_height_m": 0.027,
+    "fin_thickness_m": 0.0016,
+    "length_m": 0.055,
+    "side_clearance_m": 0.0005,
+    "source_length_m": 0.04,
+    "source_width_m": 0.019,
+    "tip_gap_m": 0.0006,
+    "width_m": 0.065
+  },
+  "guard": {
+    "20": {
+      "guard_pass": true,
+      "limiting_margin_k": 15.643634690124987,
+      "resistance_margin_k_w": 0.7821817345062494,
+      "temperature_margin_k": 15.927916240998456
+    },
+    "22": {
+      "guard_pass": true,
+      "limiting_margin_k": 13.72070786509829,
+      "resistance_margin_k_w": 0.7900505332686361,
+      "temperature_margin_k": 13.72070786509829
+    }
+  },
+  "literature_comparison_rms_relative": 0.022968150691694243,
+  "package": {
+    "blank_mass_kg": 0.30888,
+    "exchanger_mass_kg": 0.1637361,
+    "fan_catalog_screen": true,
+    "fits_package_allowance": true,
+    "machining_depth_to_gap": 12.679558011049725,
+    "nominal_allowance_usd": 129.0,
+    "package_height_m": 0.05360000000000001,
+    "package_length_m": 0.119,
+    "package_width_m": 0.07400000000000001,
+    "paid_shop_scenario_usd": 154.0,
+    "removed_stock_m3": 5.3757e-05,
+    "slots": 17
+  },
+  "spreading_convergence_k_w": {
+    "160": 0.0785632818671413,
+    "20": 0.07851995568240376,
+    "40": 0.07855273096493509,
+    "80": 0.07856110732753627
+  },
+  "thermal": {
+    "10": {
+      "apparent_r_k_w": 1.1036041879500766,
+      "base_r_k_w": 0.00837485867425987,
+      "capacity_limited": false,
+      "case_r_k_w": 0.15,
+      "contact_r_k_w": 0.2236842105263158,
+      "core_capacity_utilization": 0.6167908492476445,
+      "core_heat_w": 9.834459371807487,
+      "core_outlet_k": 307.162897681584,
+      "core_r_k_w": 0.6615606635430632,
+      "fin_efficiency": 0.9461632751125242,
+      "heat_residual_w": 1.6375789613221059e-15,
+      "heater_w": 10,
+      "inlet_k": 303.15,
+      "inlet_nu_ideal": 2.5619035102122454,
+      "main_r_k_w": 1.122180840071175,
+      "mean_fin_base_k": 309.6560914676002,
+      "modified_re": 11.10726079307411,
+      "parasitic_heat_w": 0.1655406281925115,
+      "rise_k": 11.036041879500766,
+      "source_k": 314.18604187950075,
+      "spreading_r_k_w": 0.07856110732753627
+    },
+    "20": {
+      "apparent_r_k_w": 1.1036041879500766,
+      "base_r_k_w": 0.00837485867425987,
+      "capacity_limited": false,
+      "case_r_k_w": 0.15,
+      "contact_r_k_w": 0.2236842105263158,
+      "core_capacity_utilization": 0.6167908492476445,
+      "core_heat_w": 19.668918743614974,
+      "core_outlet_k": 311.175795363168,
+      "core_r_k_w": 0.6615606635430632,
+      "fin_efficiency": 0.9461632751125242,
+      "heat_residual_w": 3.2751579226442118e-15,
+      "heater_w": 20,
+      "inlet_k": 303.15,
+      "inlet_nu_ideal": 2.5619035102122454,
+      "main_r_k_w": 1.122180840071175,
+      "mean_fin_base_k": 316.1621829352005,
+      "modified_re": 11.10726079307411,
+      "parasitic_heat_w": 0.331081256385023,
+      "rise_k": 22.072083759001533,
+      "source_k": 325.2220837590015,
+      "spreading_r_k_w": 0.07856110732753627
+    },
+    "22": {
+      "apparent_r_k_w": 1.1036041879500766,
+      "base_r_k_w": 0.00837485867425987,
+      "capacity_limited": false,
+      "case_r_k_w": 0.15,
+      "contact_r_k_w": 0.2236842105263158,
+      "core_capacity_utilization": 0.6167908492476445,
+      "core_heat_w": 21.635810617976475,
+      "core_outlet_k": 311.97837489948483,
+      "core_r_k_w": 0.6615606635430632,
+      "fin_efficiency": 0.9461632751125242,
+      "heat_residual_w": 5.551115123125783e-17,
+      "heater_w": 22,
+      "inlet_k": 303.15,
+      "inlet_nu_ideal": 2.5619035102122454,
+      "main_r_k_w": 1.122180840071175,
+      "mean_fin_base_k": 317.46340122872056,
+      "modified_re": 11.10726079307411,
+      "parasitic_heat_w": 0.3641893820235253,
+      "rise_k": 24.279292134901688,
+      "source_k": 327.4292921349017,
+      "spreading_r_k_w": 0.07856110732753627
+    }
+  },
+  "warnings": []
+}

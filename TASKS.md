@@ -1,6 +1,6 @@
 # Work breakdown and development roadmap
 
-**Revision 0.2 · 2026-11-26 · M0 proposal.** Sequence M0 → M1 → M2 → M3 → M4 → M5 → M6 → M7. Inventory, literature review, and bench procedure drafting can proceed alongside digital work once authorized. Take required approval and readiness checks before physical work and installations. Use [DELIVERABLES.md](DELIVERABLES.md) for release checklists.
+**Revision 0.2 · 2026-11-26 · Approved baseline for M1.** Sequence M0 → M1 → M2 → M3 → M4 → M5 → M6 → M7. Inventory, literature review, and bench procedure drafting can proceed alongside digital work once authorized. Take required approval and readiness checks before physical work and installations. Use [DELIVERABLES.md](DELIVERABLES.md) for release checklists.
 
 | Gate | Work package | Objective completion criteria |
 | --- | --- | --- |
@@ -23,6 +23,6 @@ Before tool provisioning check [resource limits](COMPUTE_POLICY.md) and obtain a
 
 ## Open dependencies
 
-- For M1, identify authoritative thermal and pressure-loss sources, define reference cases, and obtain available fan curve data when components are considered. Core calculations are local.
+- M1 is complete. The [results](results/README.md) support nominal feasibility and leave joint quality, installed flow and manufacturability open for M2–M4. Advance to the generic M2 tool qualification with the approval boundary in the [resource policy](COMPUTE_POLICY.md).
 - Before M2, check host storage, guest setup permissions, CAD dependencies, vector PDF production, and named solid/fluid interfaces.
 - Before M4, confirm supply, meter and probe availability, uncertainty, shop access, stock and charges, and the protection and test plan. Flow and pressure instrumentation are conditional. Before M6, justify the model airflow range independently of validation temperatures.

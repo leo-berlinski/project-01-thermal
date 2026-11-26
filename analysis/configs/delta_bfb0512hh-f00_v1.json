@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "part": "Delta BFB0512HH-F00",
+  "source_url": "https://www.delta-fan.com/Download/Spec/BFB0512HH-F00.pdf",
+  "curve_provenance": "Typical 12 V static curve, read from manufacturer metric chart. Estimated reading resolution ±0.002 m³/min and ±0.4 mm water. See researcher evidence.",
+  "flow_m3_min": [0, 0.02, 0.04, 0.06, 0.073, 0.08, 0.095, 0.10, 0.12, 0.13],
+  "pressure_mm_water": [22.0, 21.0, 20.1, 18.1, 16.9, 15.0, 11.5, 10.0, 3.3, 0],
+  "outlet_area_m2": 0.00021472,
+  "reference_density_kg_m3": 1.2,
+  "voltage_v": 12,
+  "typical_electric_w": 2.52,
+  "upper_catalog_electric_w": 3.84
+}

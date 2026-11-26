@@ -1,0 +1,52 @@
+{
+  "base_git_head": "95abf55c9b1c54d02b4371d44bfd19b1e8a7aa2e",
+  "command_arguments": [
+    "python",
+    "-m",
+    "analysis",
+    "m1",
+    "--config",
+    "analysis/configs/m1_v1.json",
+    "--output",
+    "results/m1"
+  ],
+  "configuration_id": "M1-reference-01",
+  "input_sha256": {
+    "analysis/M1_CRITERIA.md": "65d056edd56e65f732838752b4f92c12395a5290eb5816862f96736a52ef78f8",
+    "analysis/configs/delta_bfb0512hh-f00_v1.json": "b74c5b66d9846b96c3e4e5fafb0ac45e4cbb55ba3dc19a09a7d7342e74a6b5ff",
+    "analysis/configs/delta_bfb0512m-f00_v1.json": "4d2a04a76ec1405f1afdeabf279ca518254db35970055413fd9bbb59ec8aa50e",
+    "analysis/configs/m1_v1.json": "2024b5435bcbc5eb53ef3fdc9391be1593c2c756837b909e2f19510fb9f32e17",
+    "analysis/configs/teertstra_fig7_v1.json": "b9c6f01a3cdee22621d8c3f35756f29801b9d6acb6ba54bb0bb534517fc12a7d",
+    "uv.lock": "88d6b51ac81f3e64a8b36c7dc7cde0a656ebe07751b3ef265edb1c8ed2db2e57"
+  },
+  "outputs_sha256": {
+    "design_grid.csv": "f1096b8d41487dc42d7b3f1487068a3d988977831cac96595924987df3f08a97",
+    "design_trade_space.png": "756a8fa3368fac8c178451335f2c270c625dda38f56246b8447696f222f27b03",
+    "fan_comparison.csv": "067ba4bbdb99f470bbed881f83697138f96aa235f9632ee0ddc470782a5a5b77",
+    "fan_operating_point.png": "0d7803c62e2d3b1af27ab8d18de98092fc310bc629448c20788f7e0123df6dd8",
+    "published_heat_transfer_check.png": "ff81ce8f547df5927975232298adc60b65dc52cdd7338c56833f081df5e6527c",
+    "published_thermal_comparison.csv": "dfb586a13c0442dd3dbd54c2bb5d51686902648b6235548ce87e1c910192c317",
+    "reference_sensitivity.png": "3158654d1abbfc60d6f1ea7f3d554e634f63b64e3b7d4ad60351af57d3cf35a1",
+    "sensitivity.csv": "033f1560c20696cc5213bc523557f3db67ed349c14292aae35a5428a819205e1",
+    "summary.json": "c74b7914b4c12a7971e70bda48b656f88471a43b46f5cfe4bb050357d524dc81"
+  },
+  "requirements_revision": "0.2",
+  "schema_version": 1,
+  "software": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "scipy": "1.18.1"
+  },
+  "source_sha256": {
+    "analysis/__init__.py": "542df046d06d464b3b8692b3eb9f5cd9e6dedb7da6cc9e2d59fddca4e22a33f5",
+    "analysis/__main__.py": "1d2dac0b79ed71ef11ef51424e2849cb2e8b9053a2497945ce6c8df469e5ce14",
+    "analysis/config.py": "04eb29f70f0cf99b1ad9bea509d6bb5f4d5082d855854e53b5045ce9d7836234",
+    "analysis/model.py": "f3c8588408e6c9fba99a20fee068d4b0ea6691884d530fbe9edc420576f2856a",
+    "analysis/plots.py": "e3c00aae078108db2127a53a034bd8ab3b72bc00a76092deb100a689f40ac301",
+    "analysis/render_m1.py": "9c6fbd15460154e3aa4beb24e7621b3729aa5d3c90895f7f30f7f6c10ebca0b4",
+    "analysis/study.py": "47c96fd3b3d5cc83722c9e84f751d06d28b13c2e352474ee834a49acb78a67e3"
+  },
+  "stage": "m1-reduced-order",
+  "stage_status": "complete"
+}

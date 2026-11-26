@@ -1,0 +1,92 @@
+M1 execution and verification · 2026-11-26 · requirements 0.2
+Base checkout: 95abf55c9b1c54d02b4371d44bfd19b1e8a7aa2e
+UV_CACHE_DIR and MPLCONFIGDIR were inside the repository environment.
+OPENBLAS_NUM_THREADS=1 and VECLIB_MAXIMUM_THREADS=1.
+
+$ uv --version
+uv 0.13.10 (Homebrew 2026-11-24 aarch64-apple-darwin)
+Exit 0; 0.03 s.
+
+$ uv lock --check --offline
+
+Resolved 18 packages in 16ms
+Exit 0; 0.06 s.
+
+$ uv pip check --python .venv/bin/python
+
+Checked 16 packages in 3ms
+All installed packages are compatible
+Exit 0; 0.02 s.
+
+$ uv run --offline --no-sync python -m analysis m1
+M1-reference-01 exported to results/m1
+36 designs evaluated, 32 nominal screens passed
+Exit 0; 0.98 s.
+
+$ uv run --offline --no-sync python -m analysis m1
+M1-reference-01 exported to results/m1
+36 designs evaluated, 32 nominal screens passed
+Exit 0; 0.73 s.
+
+The two canonical runs emitted identical manifests, metrics, tables and plot bytes.
+Recomputed all listed source, input and output SHA-256 hashes.
+
+$ uv run --offline --no-sync python -m pytest -q -p no:cacheprovider --basetemp /Users/leonardoberlinski/Engineering/project-01-thermal/.venv/m1-test-tmp
+...................                                                      [100%]
+19 passed in 2.21s
+Exit 0; 2.41 s.
+
+$ zsh -c [standard-library replay]
+total 0.002108094856286 m³/s, core 0.002092161944291 m³/s, rise 22.07208980261 K
+Exit 0; 0.35 s.
+
+$ /Users/leonardoberlinski/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 analysis/render_m1.py
+
+Exit 0; 0.23 s.
+
+$ /Users/leonardoberlinski/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 analysis/render_m1.py
+
+Exit 0; 0.21 s.
+
+PDF renderer: ReportLab 4.4.9; bundled Python 3.12.14.
+Report rerender reproduced both Markdown and PDF bytes.
+Eight PDF pages rendered using bundled PDFium; checked full-page layout, plots and headings.
+Report SHA-256: c8a032bfc4360a1fc7bc6865a930519da218bf819c6a8e365f7a96029a41198c
+Largest observed child RSS from resource accounting: 127 MiB.
+Generated analysis/report data and superseded grid: 0.66 MiB.
+Single local lightweight execution. No new software or physical activity.
+M1 CLI follow-up · 2026-11-26 · requirements 0.2
+
+Director reproduction before correction: 18 passed, 1 failed. The invalid
+configuration subprocess exited 2. Its stderr contained a Matplotlib font-cache
+notice followed by the JSON failure record, so parsing the entire stream failed.
+
+Local reproduction before correction: set the test subprocess MPLCONFIGDIR to
+an empty repository-local directory. The new cold-cache test failed with the
+same font-cache notice and JSONDecodeError (1 failed, 19 deselected). Eager
+import of analysis.plots imported pyplot before config validation ran.
+
+Correction: load the renderer only after the configuration and analytical
+benchmarks pass. The CLI routes Python stage stderr to the human progress
+stream on stdout and prints the single handled failure record outside that
+redirection. The regression checks the whole stderr document, exit 2, no output
+directory, and an untouched cold cache. A separate test checks a noisy stage
+that subsequently raises a handled exception.
+
+$ export UV_CACHE_DIR="$PWD/.venv/.uv-cache" OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+$ MPLCONFIGDIR="$(mktemp -d "$PWD/.venv/m1-fonts-after.XXXXXX")" uv run --offline --no-sync python -m pytest -q -p no:cacheprovider --basetemp "$PWD/.venv/m1-cli-test-tmp"
+.....................                                                    [100%]
+21 passed in 13.15s
+
+Replayed the valid M1 configuration with another empty MPLCONFIGDIR and a
+scratch output directory. Matplotlib reported the font-cache build on stdout,
+and stderr was empty. Compared all nine actual file hashes with the existing
+manifest, then regenerated the canonical outputs using the warmed cache.
+All nine result and plot digests matched before and after. The Markdown and PDF
+report digests were unchanged. Only the CLI source hash changed in the canonical
+manifest. The 36 evaluated designs and 32 nominal passes were preserved.
+
+Future CAD/CFD risk: Python stream redirection does not intercept raw native
+file-descriptor writes or external processes. Capture native CAD worker, mesh,
+solver, MPI, and guest output to stage logs and exercise a noisy failure in
+adapter qualification. No CAD/CFD tools were run in this follow-up.

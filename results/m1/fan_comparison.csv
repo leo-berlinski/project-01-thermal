@@ -1,0 +1,5 @@
+part,scenario,source_url,catalog_typical_w,catalog_max_w,total_flow_m3_s,core_flow_m3_s,core_drop_pa,fan_air_power_w,rise_20w_k,nominal_limiting_margin_k,status,warnings
+Delta BFB0512HH-F00,nominal,https://www.delta-fan.com/Download/Spec/BFB0512HH-F00.pdf,2.52,3.84,0.0021080844195249014,0.002092150558380139,9.478086066576461,0.14156962319289063,22.072083759001533,15.643634690124987,screen-pass,
+Delta BFB0512HH-F00,combined-off-design,https://www.delta-fan.com/Download/Spec/BFB0512HH-F00.pdf,2.52,3.84,0.001641260782742575,0.0011514961427468017,5.590603860676033,0.09412626930925244,45.60516853642806,-8.63824922989634,screen-fail,
+Delta BFB0512M-F00,nominal,https://www.delta-fan.com/Download/Spec/BFB0512M-F00.pdf,1.2,1.8,0.0014431195753067299,0.001433410722914129,5.764284718382128,0.047325081217888434,25.104144600986174,12.534596160732681,screen-pass,
+Delta BFB0512M-F00,combined-off-design,https://www.delta-fan.com/Download/Spec/BFB0512M-F00.pdf,1.2,1.8,0.0011191577511208016,0.0007854044663246165,3.3261959135547756,0.03065696550479895,53.2981543686353,-16.63008071052181,screen-fail,

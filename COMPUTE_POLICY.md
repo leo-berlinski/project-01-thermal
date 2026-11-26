@@ -1,6 +1,6 @@
 # Local computational resource policy
 
-**Revision 0.2 · 2026-11-26 · Proposed initial limits.** Use local compute and the existing Codex subscription. Storage is the tightest observed resource.
+**Revision 0.2 · 2026-11-26 · Approved initial limits.** Use local compute and the existing Codex subscription. Storage is the tightest observed resource.
 
 | Host capacity | Observed on 2026-11-26 |
 | --- | --- |

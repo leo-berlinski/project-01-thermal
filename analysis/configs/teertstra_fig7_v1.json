@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_url": "https://www.mhtlab.uwaterloo.ca/pdf_papers/mhtl02-1.pdf",
+  "source_location": "Figures 6 and 7; manually digitized experimental square centers, not raw measurements",
+  "manual_read_relative_estimate": 0.015,
+  "paper_re_relative_uncertainty": 0.025,
+  "paper_nu_relative_uncertainty": 0.02,
+  "gap_m": 0.00218,
+  "fin_height_m": 0.049,
+  "fin_thickness_m": 0.00125,
+  "length_m": 0.115,
+  "fin_k_w_mk": 200,
+  "air_k_w_mk": 0.0262,
+  "prandtl": 0.708,
+  "observations": [[8.20,1.830],[9.32,1.969],[13.85,2.290],[17.61,2.542],
+                   [21.93,2.777],[27.89,3.066],[33.05,3.350],[38.34,3.548]]
+}
