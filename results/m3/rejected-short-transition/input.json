@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "requirements_revision": "0.3",
+  "design_id": "skived-axial-60-18-0.9",
+  "family": "skived-axial",
+  "length_mm": 60,
+  "plenum_mm": 18,
+  "tip_gap_mm": 0.9,
+  "side_leak_mm": 0.2
+}

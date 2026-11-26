@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "part": "Delta AFB0612SH-AF00",
+  "source_url": "https://www.delta-fan.com/Download/Spec/AFB0612SH-AF00.pdf",
+  "curve_provenance": "Typical 12 V static curve manually digitized by researcher. Estimated chart reading resolution +/-0.01 m3/min and +/-0.2 mmH2O. Installation and manufacturing spread are separate scenarios.",
+  "flow_m3_min": [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.967],
+  "pressure_mm_water": [10.73, 9.32, 8.00, 6.34, 4.57, 3.55, 3.40, 2.98, 2.04, 0.91, 0],
+  "outlet_area_m2": 0.00175,
+  "reference_density_kg_m3": 1.20,
+  "voltage_v": 12,
+  "typical_electric_w": 3.24,
+  "upper_catalog_electric_w": 3.84
+}

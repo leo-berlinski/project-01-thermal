@@ -1,0 +1,49 @@
+{
+  "fixture_log": "timeout fixture worker PID 25726\n",
+  "heartbeat_stopped": true,
+  "invalid_diagnostic": "{\"status\": \"error\", \"message\": \"tip_gap_mm outside (0.15, 2.5) mm\"}",
+  "invalid_input": {
+    "attempts": [],
+    "completed": {},
+    "error": "tip_gap_mm outside (0.15, 2.5) mm",
+    "input_path": "/Users/leonardoberlinski/Engineering/project-01-thermal/simulation/m3/configs/invalid_v1.json",
+    "status": "invalid_input"
+  },
+  "replayed_and_matched_artifact_counts": {
+    "analysis_artifacts": 10,
+    "assembly_geometry_and_measurements_match": true,
+    "assembly_presentation_order_differs": true,
+    "byte_identical": 42,
+    "cad_artifacts": 33
+  },
+  "resumed_status": "passed",
+  "status": "passed",
+  "tamper_diagnostic": "{\"status\": \"error\", \"message\": \"M3 complete cad checkpoint changed\"}",
+  "timeout": {
+    "action": "fixture",
+    "all_group_members_stopped": true,
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "simulation.m3",
+      "_stage",
+      "fixture",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m3-recovery-final/restart/input.json",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m3-recovery-final/restart/attempts/02-fixture/products"
+    ],
+    "exit_code": -15,
+    "free_bytes": 24834834432,
+    "log": "attempts/02-fixture/stage.log",
+    "log_sha256": "73451b3045194da42e28759a751a2790fba1473f452e5730fb35292d79f9090e",
+    "output_size_bytes": 9143165,
+    "peak_sampled_aggregate_rss_bytes": 92651520,
+    "peak_sampled_cpu_seconds": 0.26549758,
+    "reason": "timeout",
+    "stage": "analysis",
+    "started_unix_time": 1795736261.178175,
+    "timeout_seconds": 1.5,
+    "wall_seconds": 1.5216080420650542,
+    "warnings": []
+  },
+  "timeout_diagnostic": "{\"status\": \"error\", \"message\": \"M3 analysis timeout. See /Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m3-recovery-final/restart/attempts/02-fixture/stage.log.\"}"
+}

@@ -1,0 +1,454 @@
+{
+  "parts": {
+    "heatsink": {
+      "bounds_mm": [
+        [
+          0.0,
+          -44.45,
+          0.0
+        ],
+        [
+          48.0,
+          44.45,
+          26.67
+        ]
+      ],
+      "volume_mm3": 47146.463999999985,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "HeatSinkUSA 3.5, die 24601, straight-fin nominal envelope proxy"
+    },
+    "edge_seal_L": {
+      "bounds_mm": [
+        [
+          0.0,
+          -44.45,
+          7.62
+        ],
+        [
+          48.0,
+          -39.1,
+          26.970000000000002
+        ]
+      ],
+      "volume_mm3": 4969.080000000002,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "5.35 mm nominal side filler. Compliant seam effective leakage modeled separately."
+    },
+    "edge_seal_R": {
+      "bounds_mm": [
+        [
+          0.0,
+          39.1,
+          7.62
+        ],
+        [
+          48.0,
+          44.45,
+          26.970000000000002
+        ]
+      ],
+      "volume_mm3": 4969.080000000002,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "5.35 mm nominal side filler. Compliant seam effective leakage modeled separately."
+    },
+    "core_shroud": {
+      "bounds_mm": [
+        [
+          0.0,
+          -45.95,
+          7.62
+        ],
+        [
+          48.0,
+          45.95,
+          28.470000000000002
+        ]
+      ],
+      "volume_mm3": 9403.2,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Removable U-section, separate from the gasket rails"
+    },
+    "exhaust_guard": {
+      "bounds_mm": [
+        [
+          50.5,
+          -45.95,
+          6.12
+        ],
+        [
+          51.5,
+          45.95,
+          28.470000000000002
+        ]
+      ],
+      "volume_mm3": 965.9649999999981,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "1 mm grille, 4 mm squares, 1088 mm2 opening"
+    },
+    "exhaust_frame": {
+      "bounds_mm": [
+        [
+          48.0,
+          -45.95,
+          6.12
+        ],
+        [
+          52.0,
+          45.95,
+          28.470000000000002
+        ]
+      ],
+      "volume_mm3": 1622.385000000001,
+      "solid_count": 2,
+      "valid": true,
+      "closed": true,
+      "description": "Captured exhaust grille rim with 2.5 mm setback"
+    },
+    "air_mover": {
+      "bounds_mm": [
+        [
+          -64.0,
+          -9.8,
+          9.795000000000002
+        ],
+        [
+          -13.0,
+          41.5,
+          24.795
+        ]
+      ],
+      "volume_mm3": 35999.49398190935,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Delta BFB0512HH-F00 rectangular worst-case housing and port proxy"
+    },
+    "intake_guard": {
+      "bounds_mm": [
+        [
+          -64.0,
+          -9.8,
+          24.795
+        ],
+        [
+          -13.0,
+          41.5,
+          27.795
+        ]
+      ],
+      "volume_mm3": 7209.098948133173,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Top guard, 3.8 mm apertures over blower intake"
+    },
+    "blower_bridge": {
+      "bounds_mm": [
+        [
+          -64.0,
+          -9.8,
+          7.795000000000002
+        ],
+        [
+          -13.0,
+          41.5,
+          9.795000000000002
+        ]
+      ],
+      "volume_mm3": 5168.982748764805,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Drill flat sheet mounting bridge across blower body"
+    },
+    "inlet_transition": {
+      "bounds_mm": [
+        [
+          -13.0000001,
+          -45.950000100000004,
+          6.119999900000001
+        ],
+        [
+          1e-07,
+          45.950000100000004,
+          28.470000100000004
+        ]
+      ],
+      "volume_mm3": 2751.2983333333304,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Smooth transition with apertures at fan and shroud faces"
+    },
+    "terminal_boot_left": {
+      "bounds_mm": [
+        [
+          21.29999999999999,
+          -36.45,
+          -9.0
+        ],
+        [
+          26.699999999999996,
+          -24.6,
+          -5.5
+        ]
+      ],
+      "volume_mm3": 164.55000000000004,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Insulating lug boot envelope, confirm hot rating and wire closure at M4"
+    },
+    "terminal_boot_right": {
+      "bounds_mm": [
+        [
+          21.300000000000008,
+          24.599999999999998,
+          -9.0
+        ],
+        [
+          26.70000000000001,
+          36.45,
+          -5.5
+        ]
+      ],
+      "volume_mm3": 164.55000000000004,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Insulating lug boot envelope, confirm hot rating and wire closure at M4"
+    },
+    "heater_case": {
+      "bounds_mm": [
+        [
+          9.999999999999993,
+          -36.25,
+          -14.9
+        ],
+        [
+          38.00000000000001,
+          36.25,
+          -0.10000000000000009
+        ]
+      ],
+      "volume_mm3": 11174.25,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Ohmite/ARCOL HS50 mounting and terminal envelope"
+    },
+    "thermal_interface": {
+      "bounds_mm": [
+        [
+          14.0,
+          -20.000000000000004,
+          -0.1
+        ],
+        [
+          34.00000000000001,
+          20.000000000000004,
+          0.0
+        ]
+      ],
+      "volume_mm3": 80.0,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Grease effective footprint, 40 \u00d7 20 mm and nominal 0.10 mm bond line"
+    },
+    "overtemp_switch": {
+      "bounds_mm": [
+        [
+          3.9999999999999982,
+          -9.999999999999998,
+          -14.0
+        ],
+        [
+          16.900000000000002,
+          10.000000000000005,
+          -3.0
+        ]
+      ],
+      "volume_mm3": 2838.0,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Cantherm CS-7 body/terminal keep-out beside case. Spring saddle and lag require M4."
+    },
+    "heater_bridge_1": {
+      "bounds_mm": [
+        [
+          3.5,
+          -18.000000000000004,
+          -17.8
+        ],
+        [
+          44.5,
+          -9.999999999999993,
+          -15.8
+        ]
+      ],
+      "volume_mm3": 656.0,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Spring clamp strap with separate thermal and electrical stand-off pad"
+    },
+    "heater_pad_1": {
+      "bounds_mm": [
+        [
+          15.0,
+          -18.000000000000004,
+          -15.8
+        ],
+        [
+          33.0,
+          -10.0,
+          -14.9
+        ]
+      ],
+      "volume_mm3": 129.60000000000005,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Electrically insulating clamp cushion"
+    },
+    "heater_bridge_2": {
+      "bounds_mm": [
+        [
+          3.5,
+          9.999999999999995,
+          -17.8
+        ],
+        [
+          44.5,
+          18.000000000000004,
+          -15.8
+        ]
+      ],
+      "volume_mm3": 656.0,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Spring clamp strap with separate thermal and electrical stand-off pad"
+    },
+    "heater_pad_2": {
+      "bounds_mm": [
+        [
+          15.0,
+          9.999999999999998,
+          -15.8
+        ],
+        [
+          33.0,
+          18.000000000000004,
+          -14.9
+        ]
+      ],
+      "volume_mm3": 129.60000000000002,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Electrically insulating clamp cushion"
+    },
+    "heater_guard": {
+      "bounds_mm": [
+        [
+          0.0,
+          -45.95,
+          -22.0
+        ],
+        [
+          48.0,
+          45.95,
+          -2.5
+        ]
+      ],
+      "volume_mm3": 13934.399999999994,
+      "solid_count": 1,
+      "valid": true,
+      "closed": true,
+      "description": "Bent aluminum terminal shield with deburred grommet slot; corner closures require M4"
+    },
+    "base_ledge_L": {
+      "bounds_mm": [
+        [
+          0.0,
+          -45.95,
+          -2.5
+        ],
+        [
+          48.0,
+          -42.45,
+          0.0
+        ]
+      ],
+      "volume_mm3": 315.0,
+      "solid_count": 2,
+      "valid": true,
+      "closed": true,
+      "description": "Edge support rail, mates guard and underside of sink"
+    },
+    "base_ledge_R": {
+      "bounds_mm": [
+        [
+          0.0,
+          42.45,
+          -2.5
+        ],
+        [
+          48.0,
+          45.95,
+          0.0
+        ]
+      ],
+      "volume_mm3": 315.0,
+      "solid_count": 2,
+      "valid": true,
+      "closed": true,
+      "description": "Edge support rail, mates guard and underside of sink"
+    },
+    "assembly": {
+      "bounds_mm": [
+        [
+          -64.0,
+          -45.950000100000004,
+          -22.0
+        ],
+        [
+          52.0,
+          45.950000100000004,
+          28.470000100000004
+        ]
+      ],
+      "volume_mm3": 150761.99801214063,
+      "solid_count": 25,
+      "valid": true,
+      "closed": true,
+      "description": "Installed configuration. Loose leads and external bench equipment omitted."
+    }
+  },
+  "step_unit": "mm",
+  "envelope_mm": [
+    116.0,
+    91.90000020000001,
+    50.47000010000001
+  ],
+  "fit_with_allowance": true,
+  "dimensional_allowance_mm": [
+    1.5,
+    1.0,
+    1.0
+  ],
+  "unintended_interferences": []
+}

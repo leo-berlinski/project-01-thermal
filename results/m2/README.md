@@ -15,4 +15,4 @@
 | [Criteria revision 2](../../simulation/m2/M2_CRITERIA.md) · [Original conditions](../../simulation/m2/M2_CRITERIA_INITIAL.md) | Frozen acceptance contract and archived Dirichlet-inlet specification |
 | [Reproduction guide](../../simulation/m2/README.md) | Installation, stable commands, output contracts and recovery |
 
-The case folders contain three actual MSH files, three compact NPZ fields and five generated figures each. These are retained as numerical evidence for verification and replay. Generic native M2 evidence precedes general CFD qualification for design selection.
+The case folders contain three actual MSH files, three compact NPZ fields and five generated figures each. These are retained as numerical evidence for verification and replay. The M3 director accepted the native scope and adopted a decision-specific numerical path for the actual module. See the [active M3 package](../m3/README.md). The report citation for P. V. Danckwerts was corrected during M3. The original M2 numerical results are retained.

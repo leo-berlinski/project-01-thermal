@@ -1,0 +1,377 @@
+{
+  "analysis": {
+    "flow": {
+      "total_flow_m3_s": 0.003625027790789694,
+      "core_flow_m3_s": 0.0035747632011693987,
+      "bypass_flow_m3_s": 5.026458962029518e-05,
+      "core_drop_pa": 56.556883105486094,
+      "core_fully_developed_pa": 29.21301836053664,
+      "core_apparent_friction_pa": 40.840791552597075,
+      "core_local_loss_pa": 15.716091552889011,
+      "common_face_loss_pa": 16.679265096921252,
+      "fan_static_pa": 73.36105557717507,
+      "jet_dynamic_pa": 2.498147495354358,
+      "jet_loss_pa": 2.623054870122076,
+      "fan_total_pa": 75.85920307252943,
+      "system_total_pa": 75.85920307252943,
+      "pressure_residual_pa": 0.0,
+      "branch_pressure_residual_pa": 8.311928922921652e-11,
+      "core_re": 815.7982644032551,
+      "hydraulic_diameter_m": 0.0027715736040609135
+    },
+    "thermal": {
+      "10": {
+        "heater_w": 10,
+        "inlet_k": 303.15,
+        "source_k": 312.60412913078943,
+        "rise_k": 9.454129130789427,
+        "core_outlet_k": 305.5381040877951,
+        "mean_fin_base_k": 307.2255096974939,
+        "apparent_r_k_w": 0.9454129130789427,
+        "main_r_k_w": 0.9454129130789426,
+        "contact_r_k_w": 0.2125,
+        "base_r_k_w": 0.004945860491406568,
+        "spreading_r_k_w": 0.10041608283814316,
+        "case_r_k_w": 0.22,
+        "core_r_k_w": 0.4075509697493928,
+        "core_heat_w": 10.000000000000002,
+        "parasitic_heat_w": 0.0,
+        "heat_residual_w": -1.7763568394002505e-15,
+        "core_capacity_utilization": 0.5859645210177226,
+        "inlet_nu_ideal": 2.5531804455617926,
+        "fin_efficiency": 0.8963165278137414,
+        "modified_re": 11.037929813697888,
+        "capacity_limited": false
+      },
+      "20": {
+        "heater_w": 20,
+        "inlet_k": 303.15,
+        "source_k": 322.0582582615788,
+        "rise_k": 18.908258261578855,
+        "core_outlet_k": 307.9262081755902,
+        "mean_fin_base_k": 311.30101939498786,
+        "apparent_r_k_w": 0.9454129130789427,
+        "main_r_k_w": 0.9454129130789426,
+        "contact_r_k_w": 0.2125,
+        "base_r_k_w": 0.004945860491406568,
+        "spreading_r_k_w": 0.10041608283814316,
+        "case_r_k_w": 0.22,
+        "core_r_k_w": 0.4075509697493928,
+        "core_heat_w": 20.000000000000004,
+        "parasitic_heat_w": 0.0,
+        "heat_residual_w": -3.552713678800501e-15,
+        "core_capacity_utilization": 0.5859645210177226,
+        "inlet_nu_ideal": 2.5531804455617926,
+        "fin_efficiency": 0.8963165278137414,
+        "modified_re": 11.037929813697888,
+        "capacity_limited": false
+      },
+      "22": {
+        "heater_w": 22,
+        "inlet_k": 303.15,
+        "source_k": 323.9490840877367,
+        "rise_k": 20.79908408773674,
+        "core_outlet_k": 308.4038289931492,
+        "mean_fin_base_k": 312.1161213344866,
+        "apparent_r_k_w": 0.9454129130789427,
+        "main_r_k_w": 0.9454129130789426,
+        "contact_r_k_w": 0.2125,
+        "base_r_k_w": 0.004945860491406568,
+        "spreading_r_k_w": 0.10041608283814316,
+        "case_r_k_w": 0.22,
+        "core_r_k_w": 0.4075509697493928,
+        "core_heat_w": 22.000000000000004,
+        "parasitic_heat_w": 0.0,
+        "heat_residual_w": -3.552713678800501e-15,
+        "core_capacity_utilization": 0.5859645210177226,
+        "inlet_nu_ideal": 2.5531804455617926,
+        "fin_efficiency": 0.8963165278137414,
+        "modified_re": 11.037929813697888,
+        "capacity_limited": false
+      }
+    },
+    "correlation_within_m1_screen_domain": true,
+    "within_screen_domain": true,
+    "thermal_closure": "plate-fin",
+    "optimistic_floor_case_20_c": null,
+    "exhaust_grille_open_fraction": 0.7230276784033138,
+    "exhaust_grille_loss_k_estimate": 0.7947266642252606,
+    "gap_height_ratio": 0.08241758241758242,
+    "fan_typical_electric_w": 3.24,
+    "fan_upper_catalog_electric_w": 3.84,
+    "heater_contact_case_r_k_w": 0.4325,
+    "assumed_channel_local_k": 1.234297520661157
+  },
+  "benchmarks": {
+    "slab": {
+      "exact": 18.0,
+      "model": 18.000000000000007,
+      "relative_error": 4.440892098500626e-16
+    },
+    "plug": {
+      "exact": 0.7134952031398099,
+      "model": 0.7126223688278323,
+      "relative_error": 0.0012233219062113276
+    },
+    "friction": {
+      "0.08": {
+        "exact": 86.6746550655377,
+        "model": 86.70741200830464,
+        "relative_error": 0.0003779298889874383
+      },
+      "0.12": {
+        "exact": 82.79217313481207,
+        "model": 82.81428601307135,
+        "relative_error": 0.0002670889943094945
+      },
+      "0.25": {
+        "exact": 72.9311073228399,
+        "model": 72.936065625,
+        "relative_error": 6.798610828906426e-05
+      },
+      "0.5": {
+        "exact": 62.19222458629292,
+        "model": 62.22930000000001,
+        "relative_error": 0.0005961422662352778
+      },
+      "1.0": {
+        "exact": 56.9083075387112,
+        "model": 56.91840000000002,
+        "relative_error": 0.0001773460101928137
+      }
+    }
+  },
+  "levels": [
+    {
+      "refinement": 1,
+      "solid_cells": 1872,
+      "fluid_cells": 224,
+      "minimum_cell_volume_m3": 5.2500000000000015e-09,
+      "solid_volume_m3": 2.5914000000000017e-05,
+      "source_area_m2": 0.0007999999999999999,
+      "inner_fin_area_m2": 0.061152000000000005,
+      "linear_relative_residual": 2.1339548959059774e-15,
+      "heat_in_w": 20.0,
+      "heat_out_w": 19.999999999998984,
+      "relative_energy_defect": 5.0803805606847166e-14,
+      "relative_airflow_defect": 2.4263473947160104e-16,
+      "heater_case_rise_k": 18.953952675595772,
+      "source_base_rise_k": 10.30395267559577,
+      "solid_max_cell_rise_k": 11.10172546221779,
+      "outlet_mixed_core_rise_k": 4.776208175589982,
+      "local_h_w_m2k_min_max": [
+        72.62433365462472,
+        72.62433365462472
+      ],
+      "local_modified_re_min_max": [
+        11.037929813697888,
+        11.037929813697888
+      ]
+    },
+    {
+      "refinement": 2,
+      "solid_cells": 14976,
+      "fluid_cells": 448,
+      "minimum_cell_volume_m3": 6.562499999999993e-10,
+      "solid_volume_m3": 2.5914000000000013e-05,
+      "source_area_m2": 0.0007999999999999999,
+      "inner_fin_area_m2": 0.061152000000000005,
+      "linear_relative_residual": 4.444646767203087e-15,
+      "heat_in_w": 20.0,
+      "heat_out_w": 19.99999999996098,
+      "relative_energy_defect": 1.950972716713295e-12,
+      "relative_airflow_defect": 2.4263473947160104e-16,
+      "heater_case_rise_k": 18.760591049442162,
+      "source_base_rise_k": 10.11059104944216,
+      "solid_max_cell_rise_k": 10.947033908600433,
+      "outlet_mixed_core_rise_k": 4.776208175580907,
+      "local_h_w_m2k_min_max": [
+        72.62433365462472,
+        72.62433365462472
+      ],
+      "local_modified_re_min_max": [
+        11.037929813697888,
+        11.037929813697888
+      ]
+    },
+    {
+      "refinement": 4,
+      "solid_cells": 119808,
+      "fluid_cells": 896,
+      "minimum_cell_volume_m3": 8.203124999999966e-11,
+      "solid_volume_m3": 2.5914000000000013e-05,
+      "source_area_m2": 0.0007999999999999999,
+      "inner_fin_area_m2": 0.061152000000000005,
+      "linear_relative_residual": 1.0146936043737644e-14,
+      "heat_in_w": 20.0,
+      "heat_out_w": 19.99999999984571,
+      "relative_energy_defect": 7.714540117831347e-12,
+      "relative_airflow_defect": 2.4263473947160104e-16,
+      "heater_case_rise_k": 18.66752868272373,
+      "source_base_rise_k": 10.01752868272373,
+      "solid_max_cell_rise_k": 10.877436741968145,
+      "outlet_mixed_core_rise_k": 4.7762081755533785,
+      "local_h_w_m2k_min_max": [
+        72.62433365462472,
+        72.62433365462472
+      ],
+      "local_modified_re_min_max": [
+        11.037929813697888,
+        11.037929813697888
+      ]
+    }
+  ],
+  "convergence": {
+    "fine_pair_relative_change": 0.0049852537151614485,
+    "observed_order": 1.0550317285831452,
+    "fine_gci_fraction": 0.005781940864237025
+  },
+  "stress_scenarios": {
+    "nominal": {
+      "case_22_c": 50.63665015438638,
+      "analytical_case_22_c": 50.79908408773673,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {}
+    },
+    "low installed fan": {
+      "case_22_c": 51.53829244718639,
+      "analytical_case_22_c": 51.72072211881266,
+      "core_l_s": 2.964094237513803,
+      "bypass_fraction": 0.012928012017749221,
+      "inputs": {
+        "losses": {
+          "fan_pressure_factor": 0.75,
+          "fan_flow_factor": 0.82
+        }
+      }
+    },
+    "lossy transition and guards": {
+      "case_22_c": 51.959824864065865,
+      "analytical_case_22_c": 52.15304295813644,
+      "core_l_s": 2.744015935309717,
+      "bypass_fraction": 0.018872762992195667,
+      "inputs": {
+        "losses": {
+          "channel_local_k": 4.0,
+          "common_k": 5.0,
+          "jet_k": 1.5
+        }
+      }
+    },
+    "seal misses": {
+      "case_22_c": 51.14374654892943,
+      "analytical_case_22_c": 51.3168756942585,
+      "core_l_s": 3.2043212088884676,
+      "bypass_fraction": 0.2680360387022628,
+      "inputs": {
+        "geometry": {
+          "tip_gap_m": 0.0025,
+          "side_clearance_m": 0.002
+        }
+      }
+    },
+    "thick interface": {
+      "case_22_c": 57.649150154386376,
+      "analytical_case_22_c": 57.81158408773672,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {
+        "solid": {
+          "film_thickness_m": 0.00025,
+          "dry_contact_m2k_w": 0.0003
+        }
+      }
+    },
+    "case path": {
+      "case_22_c": 53.49665015438638,
+      "analytical_case_22_c": 53.659084087736744,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {
+        "solid": {
+          "case_to_footprint_k_w": 0.35
+        }
+      }
+    },
+    "material and film": {
+      "case_22_c": 53.86309428974949,
+      "analytical_case_22_c": 54.048850037439536,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {
+        "solid": {
+          "conductivity_w_mk": 120.0,
+          "airside_factor": 0.8
+        }
+      }
+    },
+    "slot tolerance": {
+      "case_22_c": 50.50878738907687,
+      "analytical_case_22_c": 50.71804745337283,
+      "core_l_s": 3.327032987985041,
+      "bypass_fraction": 0.01599299869633479,
+      "inputs": {
+        "geometry": {
+          "fin_thickness_m": 0.0006000000000000001
+        }
+      }
+    },
+    "bank bias": {
+      "case_22_c": 51.04921472767433,
+      "analytical_case_22_c": 50.79908408773673,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {
+        "bank_imbalance": 0.65
+      }
+    },
+    "hub shadow": {
+      "case_22_c": 51.647067743662745,
+      "analytical_case_22_c": 50.79908408773673,
+      "core_l_s": 3.574763201169399,
+      "bypass_fraction": 0.013865987385808508,
+      "inputs": {
+        "center_depletion": 0.75
+      }
+    },
+    "combined adverse": {
+      "case_22_c": 71.14989870416888,
+      "analytical_case_22_c": 68.24961499458948,
+      "core_l_s": 2.0240943056309133,
+      "bypass_fraction": 0.32929112166459706,
+      "inputs": {
+        "geometry": {
+          "tip_gap_m": 0.0025,
+          "side_clearance_m": 0.002
+        },
+        "losses": {
+          "fan_pressure_factor": 0.75,
+          "fan_flow_factor": 0.82,
+          "channel_local_k": 4.0,
+          "common_k": 5.0,
+          "jet_k": 1.5
+        },
+        "solid": {
+          "film_thickness_m": 0.00025,
+          "dry_contact_m2k_w": 0.0003,
+          "case_to_footprint_k_w": 0.35,
+          "conductivity_w_mk": 120.0,
+          "airside_factor": 0.8
+        },
+        "bank_imbalance": 0.65,
+        "center_depletion": 0.75
+      },
+      "fine_case_22_c": 70.9606685961252
+    }
+  },
+  "combined_adverse_minimum_core_l_s_for_70_c": 2.2318225845481914,
+  "numerical_case_c": {
+    "10": 39.333764341361864,
+    "20": 48.66752868272373,
+    "22": 50.534281550996106
+  },
+  "numerical_apparent_k_w": 0.9333764341361865,
+  "numerical_20_w_pass": true,
+  "numerical_22_w_stress_pass": true
+}

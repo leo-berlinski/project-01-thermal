@@ -1,0 +1,72 @@
+{
+  "attempts": [
+    {
+      "action": "cad",
+      "all_group_members_stopped": true,
+      "command": [
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+        "-m",
+        "simulation.m3",
+        "_stage",
+        "cad",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m3/variant/input.json",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m3/variant/attempts/01-cad/products"
+      ],
+      "exit_code": 2,
+      "free_bytes": 26018324480,
+      "log": "attempts/01-cad/stage.log",
+      "log_sha256": "7274acb572ed2c1fbba4cc1d3457b82f7db2c6983eede972feb47a81e7d5d0c1",
+      "output_size_bytes": 8718907,
+      "peak_sampled_aggregate_rss_bytes": 644284416,
+      "peak_sampled_cpu_seconds": 9.695344832,
+      "reason": "failed",
+      "stage": "cad",
+      "started_unix_time": 1795735792.9606411,
+      "timeout_seconds": 100,
+      "wall_seconds": 9.1501332919579,
+      "warnings": []
+    }
+  ],
+  "completed": {},
+  "contract": {
+    "configuration_sha256": "321520f85b058f3fd0b3e52d97964af91c54ec0bac81d1b5ff18920208948f78",
+    "design_id": "skived-axial-60-18-0.9",
+    "platform": "macOS-26.0-arm64-arm-64bit",
+    "python": "3.12.16",
+    "requirements_revision": "0.3",
+    "source_sha256": {
+      "analysis/config.py": "04eb29f70f0cf99b1ad9bea509d6bb5f4d5082d855854e53b5045ce9d7836234",
+      "analysis/configs/m1_v1.json": "2024b5435bcbc5eb53ef3fdc9391be1593c2c756837b909e2f19510fb9f32e17",
+      "analysis/model.py": "f3c8588408e6c9fba99a20fee068d4b0ea6691884d530fbe9edc420576f2856a",
+      "simulation/m2/__main__.py": "5fb28fb64aed2095172cd0478986760d793585d89a3e23c4b7c73ef0edec72f0",
+      "simulation/m2/cad.py": "44e047f88b19def81ca285f799e0bd5e8dd68d3e53ac527e0218dba658ed598f",
+      "simulation/m3/M3_CRITERIA.md": "b12242696ff66842d3755cf8f69a1cbf480b8ec0bac8318ae24fe33f73f874c5",
+      "simulation/m3/__main__.py": "7ec82851a5c468e0cb2233957464b52be99ef0bab6ac753b33cfcf93789cadc2",
+      "simulation/m3/analysis_run.py": "028dd61791a631b4dad8b7062ec3081af2a0f8ed393cc4ee2d5725d6c3f1c82a",
+      "simulation/m3/cad.py": "9504e1f33b3a6e470e2d56352379012d1c8e12b1b8055cf8401c6a6cba4a5bb4",
+      "simulation/m3/configs/catalog_v1.json": "620d7086316df3d8784759e09e58ca0e2e9210e30a5f4c9051931aff5c627ec2",
+      "simulation/m3/configs/common_bom_v1.json": "da2657ea912fdf371b289290f536fb7da30773e3c0cec530b6a56442fa3d32aa",
+      "simulation/m3/configs/delta_axial_v1.json": "09e0a974878672d94b12298ce0e52fc10ce3d894a4933a4bba776f9df0eae66c",
+      "simulation/m3/configs/invalid_v1.json": "e8e23bde25ab9baac7b721fcfe536b445763f072488c0090a91550bc371b6a9d",
+      "simulation/m3/configs/reference_v1.json": "7380d8768ebd447c9cbcf62916aa922ba372f9697f3fe26e5777aeeb873c868b",
+      "simulation/m3/configs/selected_v1.json": "6cf69fdab9519b494854cf84e245f318fd68ae5ae875567f8aad1da39586185f",
+      "simulation/m3/configs/variant_v1.json": "321520f85b058f3fd0b3e52d97964af91c54ec0bac81d1b5ff18920208948f78",
+      "simulation/m3/correlations.py": "8c0bf15f5475a5e502c39e457c76a5e4e2c6fd0b00953b62cf6a0a199a12406d",
+      "simulation/m3/design.py": "588124b2b6ab6883fd20c303dc9561d1558887b891ab1052aacf84f710603777",
+      "simulation/m3/figures.py": "eafa7c1f44d3ca52ded736307966af39b9b9b5925ca5783568758f3e45f2b3f8",
+      "simulation/m3/hydraulics.py": "411dd897cc3853aeae3161bcb179d81781e2e8678a7f4d9489c29b88714b1078",
+      "simulation/m3/thermal.py": "52ec2f11233bab9fe8835a7b30ddaff6b9833a8837fe961d31265c828358a929"
+    },
+    "tools": {
+      "build123d": "0.13.0",
+      "cadquery-ocp-novtk": "8.0.1.1.0",
+      "gmsh": "4.15.2",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "psutil": "7.2.2",
+      "reportlab": "4.5.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "status": "failed"
+}

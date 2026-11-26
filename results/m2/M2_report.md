@@ -155,7 +155,7 @@ The proposed general CFD path is Multipass 1.17.2 on macOS with Ubuntu 24.04 LTS
 
 [1] build123d 0.13.0, [STEP import and export](https://build123d.readthedocs.io/en/stable/import_export.html). Gmsh, [reference manual](https://gmsh.info/doc/texinfo/gmsh.html).
 
-[2] NASA NPARC, [verification assessment](https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html) and [spatial grid convergence](https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html). Danckwerts, “Continuous flow systems,” [Chem. Eng. Sci. 2, 1–13](https://doi.org/10.1016/0009-2509(53)80001-1).
+[2] NASA NPARC, [verification assessment](https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html) and [spatial grid convergence](https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html). P. V. Danckwerts, “Continuous flow systems: Distribution of residence times,” [Chemical Engineering Science 2(1), 1–13 (1953)](https://www.sciencedirect.com/science/article/abs/pii/0009250953800011), DOI 10.1016/0009-2509(53)80001-1.
 
 [3] Muzychka and Yovanovich, [developing duct pressure loss](https://fluidi.mas.bg.ac.rs/mfPhD/jupyter/lesson-1/links/JFG111105.pdf). Miyoshi et al., [shrouded fin arrays](https://doi.org/10.1017/jfm.2024.505). Hossain et al., [plate-fin bypass comparison](https://www.mhtlab.uwaterloo.ca/pdf_papers/mhtl07-8.pdf).
 

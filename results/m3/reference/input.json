@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "requirements_revision": "0.3",
+  "design_id": "extrusion-blower-48-13-0.3",
+  "family": "extrusion-blower",
+  "length_mm": 48,
+  "plenum_mm": 13,
+  "tip_gap_mm": 0.3,
+  "side_leak_mm": 0.2
+}

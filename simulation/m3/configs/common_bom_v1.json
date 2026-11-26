@@ -1,0 +1,11 @@
+[
+  {"item": "Heater", "usd": 8.01, "basis": "Ohmite HS50 6R8 J, DigiKey US snapshot"},
+  {"item": "Independent thermostat", "usd": 5.59, "basis": "Cantherm CS707025Z, DigiKey US snapshot"},
+  {"item": "Seal-in relay", "usd": 6.26, "basis": "G2R-2 DC12, DigiKey US snapshot"},
+  {"item": "Fuse, manual disconnect, wiring, connectors, reset interlock and circuit board", "usd": 10, "basis": "Engineering allowance, confirm actual DC ratings and local supply"},
+  {"item": "Printed or formed ducts, grille, shield, seal stock, straps, clips and hardware", "usd": 16, "basis": "Engineering allowance, assumes no shop charges and existing tooling"},
+  {"item": "Thermal compound and mounting consumables", "usd": 5, "basis": "Engineering allowance"},
+  {"item": "Probes and simple airflow fixture consumables", "usd": 18, "basis": "Allowance conditional on suitable meters, calibrator and supplies already available or borrowed"},
+  {"item": "Combined freight and tax", "usd": 22, "basis": "Allowance; actual cart and taxes open"},
+  {"item": "Contingency", "usd": 18, "basis": "Planning reserve"}
+]

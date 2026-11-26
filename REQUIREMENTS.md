@@ -1,6 +1,6 @@
 # Requirements
 
-**Revision 0.2 · 2026-11-26 · Active approved baseline.** Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
+**Revision 0.3 · 2026-11-26 · Active baseline.** The M3 director brief authorizes minimum sufficient model fidelity. Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
 
 ## Hard constraints
 
@@ -43,8 +43,8 @@ Secondary measurements are outlet temperature, tachometer speed, differential pr
 | --- | --- | --- | --- |
 | ENG-01 | Deliver a scripted thermal-resistance and pressure-loss model with physical derivations, cited correlation limits, operating-point and sensitivity calculations, and automated analytical checks. | V-10 | M1 |
 | ENG-02 | Generate two parameter variants as valid solids with a repeatable CLI workflow. Release editable parametric source, component and assembly CAD and STEP, and manufacturing-ready PDF drawings with editable or regenerable drawing source. Use [the mechanical release checklist](DELIVERABLES.md) and record any human CAD or drawing intervention. | V-11 | M3/M4 |
-| ENG-03 | Deliver a reproducible conjugate heat transfer (CHT) CFD workflow that passes the analytical benchmarks and mesh, conservation, and convergence checks before its predictions inform release. | V-12 | M2/M3 |
-| ENG-04 | Use a deterministic constrained sweep or optimizer. Initially screen at least 12 candidates across at least two geometry variables with inexpensive models. Compare a baseline and shortlisted candidate with verified CFD and document performance, manufacturability, uncertainty, and cost tradeoffs. | V-13 | M3 |
+| ENG-03 | Deliver reproducible numerical conjugate heat transfer sufficient for the design decisions, with independently checked analytical references and mesh, conservation and convergence evidence. Use the M2 planar CFD qualification within its stated scope. | V-12 | M2/M3 |
+| ENG-04 | Use a deterministic constrained sweep or optimizer. Initially screen at least 12 candidates across at least two geometry variables with inexpensive models. Compare a baseline and shortlisted candidate with verified decision-specific numerical heat transfer and document performance, manufacturability, uncertainty, and cost tradeoffs. | V-13 | M3 |
 | ENG-05 | Compare frozen analytical and numerical thermal predictions at two held-out operating points using the measured conditions and documented flow inputs. Report the model-agreement criteria and limitations in [VERIFICATION.md](VERIFICATION.md). Preserve inconclusive and discrepant results. | V-14 | M6 |
 | ENG-06 | Reproduce the selected numerical case, benchmark summaries, and bench plots from versioned inputs. Release the scientific report, manufacturing and operating manual, methodology assessment, and evidence-indexed as-built package in [DELIVERABLES.md](DELIVERABLES.md). | V-15 | M7 |
 | ENG-07 | Deliver a small set of documented CLI commands that takes versioned parameters through geometry generation and checks, mesh, analytical and numerical execution, extraction, requirements evaluation, logs, plots, and structured reporting. Demonstrate unattended regeneration and traceable failure handling on a representative nominal case, a parameter variant, and invalid input. | V-16 | M1–M4/M7 |
@@ -53,7 +53,7 @@ Secondary measurements are outlet temperature, tachometer speed, differential pr
 
 ENG-01 is satisfied by the [M1 analytical package](results/README.md) under V-10. The M1 contribution to ENG-07 is complete. The [decision log](DECISIONS.md#m1-execution) records retaining the 0.2 criteria based on nominal feasibility and adverse-case findings. Later ENG-04 screening and confirmation, V-14 validation, and the SYS acceptance gates retain their existing criteria.
 
-The [M2 package](results/m2/README.md) satisfies the generic CAD demonstration for V-11 and the planar benchmark stage of ENG-03/V-12. It extends ENG-07/V-16 with verified nominal, variant, invalid-input and recovery runs. ENG-02 release documentation and general CFD for ENG-03/ENG-04 remain later work. The [M2 benchmark change record](DECISIONS.md#m2-execution) preserves the original inlet trial and revised frozen conditions. The project acceptance thresholds retain revision 0.2.
+The [M2 package](results/m2/README.md) satisfies the generic CAD demonstration for V-11 and the planar benchmark stage of ENG-03/V-12. It extends ENG-07/V-16 with verified nominal, variant, invalid-input and recovery runs. ENG-02 release documentation remains M4 work. M3 applies revision 0.3 decision-specific verification to the actual design. The [M2 benchmark change record](DECISIONS.md#m2-execution) preserves the original inlet trial and revised frozen conditions. M2 retained the revision 0.2 thresholds for its qualification.
 
 ## Delegated implementation decisions
 

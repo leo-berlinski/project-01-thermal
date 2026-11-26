@@ -1,6 +1,6 @@
 # Project status
 
-**2026-11-26 · Revision 0.2 approved · M1 and native M2 complete.**
+**2026-11-26 · Revision 0.3 active · M3 design selection complete.**
 
 The director activated the M0 baseline in the M1 execution brief. The planning package originated in commit 656bd59. Earlier criteria remain in the [0.1 archive](history/M0-0.1.md). M1 retained all 0.2 hard constraints, numerical criteria and physical acceptance rules. See the [decision log](DECISIONS.md#m1-execution).
 
@@ -16,16 +16,23 @@ The director activated the M0 baseline in the M1 execution brief. The planning p
 - Both parameter sets regenerated closed solids, two assemblies, dimensioned A4 PDF drawings and conformal STEP-derived meshes. The [M2 package](results/m2/README.md) contains the source, output fields, plots, logs, and reproducible report.
 - The fine-grid slab rates are 641.28 and 601.20 W. The computed pressure losses are 4.436149 and 4.074952 mPa, within 0.087% of the respective exact solutions. The planar CHT heated-face means are 18.183801 and 19.550363 K, with fine-pair changes of 0.00381% and 0.00278%. The [independent review](reviews/m2_verification.md) checked the actual files and confirmed a separate-method agreement within 0.00026 K.
 - Following the usage interruption, both production manifests matched the saved source. The verifier resumed from the prior review, audited both variants and replayed them. A drawing label-spacing correction was regenerated and checked. The final [recovery fixture](results/m2/automation/recovery.json) rejected invalid geometry, terminated the process group, rejected a changed checkpoint and recovered all nominal outputs byte-for-byte. The [M2 guide](simulation/m2/README.md#interfaces-checks-and-recovery) records restart procedures.
-- The qualified CFD scope is fully developed planar momentum plus steady solid/fluid heat transfer with ideal contact. The original cold-inlet corner pilot and revised condition are retained in [D-019](DECISIONS.md#m2-execution). General three-dimensional CFD and Fusion runtime handoff are pending.
+- The qualified CFD scope is fully developed planar momentum plus steady solid/fluid heat transfer with ideal contact. The original cold-inlet corner pilot and revised condition are retained in [D-019](DECISIONS.md#m2-execution). The director accepted this scope in the M3 brief. Fusion runtime handoff remains unverified.
+
+## M3 completion
+
+- Revision 0.3 adopted purpose-specific native numerical verification. Hard constraints, physical acceptance criteria and the 20 W objective remain unchanged. The M3 study screened 27 configurations and selected the Wakefield SKV606021-AL stock sink with Delta AFB0612SH-AF00, a 22 mm transition and 0.60 mm nominal tip gap. The rejected wide extrusion and 18 mm boot interference are retained in the [M3 package](results/m3/README.md).
+- The selected, reference and changed-tip-gap assemblies pass the CAD validity, STEP round-trip and digital interference checks. The selected CAD envelope is 118.4 × 63.0 × 61.0 mm. It leaves 1.6 mm longitudinal headroom to the fixed limit and 0.10 mm after the declared X allowance.
+- The nominal finite-volume 20 W and 22 W predictions at 30 °C inlet are 48.67 °C and 50.53 °C. The 20 W resistance is 0.933 K/W and estimated core flow is 3.575 L/s. The independent study reproduced 48.70 °C nominal and 70.97 °C combined adverse. The production adverse result is 70.96 °C at 22 W. The fit, pressure and convergence evidence and bounded workflow are linked from the [M3 report and archive](results/m3/README.md). The original M2 Danckwerts citation has been corrected.
+- The $138.72 preliminary build forecast includes contingency and assumes suitable existing supply/metrology and free shop access. The independent [research](reviews/m3_research.md) and [verification](reviews/m3_verification.md) record which assumptions can change this decision.
 
 ## Risks and next action
 
-| Item | Resolution point |
+| Item | M4 resolution |
 | --- | --- |
-| Installed flow and local maldistribution | M3 general CFD qualification, then guard, plenum and fin bank studies. One recovery scenario reaches the end of the catalog curve. Establish credible independent installed-flow bounds before V-14. |
-| Interface and heater datum | M3/M4 identify the heater and mount, establish usable bounds on contact and case-to-footprint resistance, and map the future case probe into the analysis and CFD. |
-| Shop and meter inventory | M4 confirm tools, available extrusion or machining, meter/probe calibration capability, facility charges and costed BOM below the cap. Resolve the 1 mm nominal length margin using actual guarding and service access. |
-| Cutoff and guard | M4/M5 define hottest protected point, probe lag, peak and reset evidence under the approved hazard procedure. |
-| Tooling and storage | The native CAD/drawing/mesh path is qualified. General CFD requires director approval for the pinned headless guest proposal and fresh disk checks. |
+| Installed airflow, bypass and center starvation | Plan a calibrated or independently characterized airflow check, grouped exhaust traverse and pressure taps. Target a preliminary through-core lower bound of 2.25 L/s with uncertainty. |
+| Interface and case datum | Fit the actual heater and positive clamp with documented preload, place a repeatable case/base pair and develop remount evidence. Use a preliminary joint plus case upper bound of 0.65 K/W. |
+| CAD tolerance and guarding | Verify the supplier profile and device outlines. Confirm length stack, fixed fasteners, support and boot access, guard reach and positive retention. |
+| Safety chain | Detail independent DC cutoff and manual disconnect, re-arm/held-reset and relay-contact fault dispositions, wiring, and probe/temperature lag plan. |
+| Shop and instrument inventory | Confirm stock, landed cost, available tools and metrology, and a detailed forecast below the cap. |
 
-The next technical task is the M3 general-solver qualification and matched developing-flow and bypass comparisons, before module geometry selection. Director approval is required for the [Multipass and OpenFOAM proposal](reviews/m2_research.md#candidate-approval-scope-and-commands). The [M3 risk plan](reviews/m2_research.md#m3-decision-plan) records airflow, pressure, interface, robustness, fabrication and metrology actions. Procurement, manufacture and physical testing each require separate director approval.
+The next task is M4 detailed engineering and a conditional manufacturing-release package from the [M3 mechanical, electrical and test handoff](hardware/M3_design_notes.md). Procurement, manufacture and physical testing each require separate director authorization.

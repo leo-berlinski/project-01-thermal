@@ -1,0 +1,25 @@
+configuration,item_for_single_unit,forecast_usd,basis
+extrusion-blower,"HeatSinkUSA 3.5, die 24601",4.58,https://www.heatsinkusa.com/3-500-wide-extruded-aluminum-heatsink/
+extrusion-blower,Delta BFB0512HH-F00,18.20,https://www.digikey.com/en/products/detail/delta-product-groups/BFB0512HH-F00/1014446
+extrusion-blower,Heater,8.01,"Ohmite HS50 6R8 J, DigiKey US snapshot"
+extrusion-blower,Independent thermostat,5.59,"Cantherm CS707025Z, DigiKey US snapshot"
+extrusion-blower,Seal-in relay,6.26,"G2R-2 DC12, DigiKey US snapshot"
+extrusion-blower,"Fuse, manual disconnect, wiring, connectors, reset interlock and circuit board",10.00,"Engineering allowance, confirm actual DC ratings and local supply"
+extrusion-blower,"Printed or formed ducts, grille, shield, seal stock, straps, clips and hardware",16.00,"Engineering allowance, assumes no shop charges and existing tooling"
+extrusion-blower,Thermal compound and mounting consumables,5.00,Engineering allowance
+extrusion-blower,Probes and simple airflow fixture consumables,18.00,"Allowance conditional on suitable meters, calibrator and supplies already available or borrowed"
+extrusion-blower,Combined freight and tax,22.00,Allowance; actual cart and taxes open
+extrusion-blower,Contingency,18.00,Planning reserve
+extrusion-blower,Forecast total,131.64,"Conditional on existing equipment, metrology and free shop access"
+skived-axial,Wakefield Thermal SKV606021-AL,11.35,https://www.digikey.com/en/products/detail/wakefield-thermal-solutions/SKV606021-AL/10108372
+skived-axial,Delta AFB0612SH-AF00,18.51,https://www.digikey.com/en/products/detail/delta-electronics/AFB0612SH-AF00/1014365
+skived-axial,Heater,8.01,"Ohmite HS50 6R8 J, DigiKey US snapshot"
+skived-axial,Independent thermostat,5.59,"Cantherm CS707025Z, DigiKey US snapshot"
+skived-axial,Seal-in relay,6.26,"G2R-2 DC12, DigiKey US snapshot"
+skived-axial,"Fuse, manual disconnect, wiring, connectors, reset interlock and circuit board",10.00,"Engineering allowance, confirm actual DC ratings and local supply"
+skived-axial,"Printed or formed ducts, grille, shield, seal stock, straps, clips and hardware",16.00,"Engineering allowance, assumes no shop charges and existing tooling"
+skived-axial,Thermal compound and mounting consumables,5.00,Engineering allowance
+skived-axial,Probes and simple airflow fixture consumables,18.00,"Allowance conditional on suitable meters, calibrator and supplies already available or borrowed"
+skived-axial,Combined freight and tax,22.00,Allowance; actual cart and taxes open
+skived-axial,Contingency,18.00,Planning reserve
+skived-axial,Forecast total,138.72,"Conditional on existing equipment, metrology and free shop access"

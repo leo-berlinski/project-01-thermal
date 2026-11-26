@@ -1,0 +1,18 @@
+# M3 cooling module design and optimization
+
+**Requirements 0.3 · Selected for M4 detailed engineering.** Wakefield SKV606021-AL with Delta AFB0612SH-AF00, a 22 mm inlet transition and 0.60 mm nominal tip clearance. At 20 W and 30 °C inlet, numerical heater-case temperature is 48.67 °C and apparent resistance is 0.933 K/W. The estimated through-core flow is 3.575 L/s. The nominal 22 W prediction is 50.53 °C. The combined adverse calculation predicts 70.96 °C at 22 W and 2.02 L/s. This scenario fails the 70 °C stress comparison. The manufacturing, protective commissioning and physical verification gates are open.
+
+| Evidence | Contents |
+| --- | --- |
+| [Technical report](M3_report.pdf) · [Report generator](../../simulation/render_m3.py) | Selection and limits, analytical and finite-volume methods, figures, budget, verification and next evidence |
+| [Selected drawings](selected/cad/module_drawings.pdf) · [Assembly STEP](selected/cad/step/assembly.step) · [Component STEP directory](selected/cad/step/) · [Parametric source](../../simulation/m3/cad.py) | Millimeter build123d master, two preliminary A3 drawing sheets and part-by-part interchange |
+| [Selected isometric](selected/cad/isometric.png) · [Exploded](selected/cad/exploded.png) · [CAD audit](selected/cad/cad.json) | Installed placement, component arrangement, envelope and valid closed STEP solids |
+| [Reference drawings](reference/cad/module_drawings.pdf) · [STEP](reference/cad/step/assembly.step) · [Numerical results](reference/analysis/case_results.json) | Commercial wide extrusion and centrifugal blower comparison. It misses the thermal screen. |
+| [Variant drawings](variant/cad/module_drawings.pdf) · [STEP](variant/cad/step/assembly.step) · [Numerical results](variant/analysis/case_results.json) | Same selected hardware with 0.90 mm tip gap, regenerated through the CLI |
+| [Selected numerical results](selected/analysis/case_results.json) · [Fields](selected/analysis/thermal_fields.png) · [Convergence](selected/analysis/convergence.png) · [Sensitivity](selected/analysis/sensitivity.png) | Three mesh levels, temperature fields, analytical benchmarks, nominal, stress and adverse cases |
+| [Trade-space data](trade_space.csv) · [Ranking](ranking.json) · [Trade-space figure](trade_space.png) · [Pilot dispositions](pilots.md) | Full 27-row sweep, clearance and cost screens, retained failures and rationale |
+| [Selected manifest](selected/manifest.json) · [Reference manifest](reference/manifest.json) · [Variant manifest](variant/manifest.json) · [Recovery evidence](automation/recovery.json) · [Final audit](automation/verification_run.txt) | Input, source, tools, artifact digests, resource records and unattended regeneration |
+| [M4 handoff](../../hardware/M3_design_notes.md) · [Costed BOM](costed_bom.csv) | Preliminary BOM, shop methods, instrumentation, independent protection and physical evidence plan |
+| [Researcher](../../reviews/m3_research.md) · [Verifier](../../reviews/m3_verification.md) · [Criteria](../../simulation/m3/M3_CRITERIA.md) · [Derivation](../../simulation/m3/METHODS.md) · [Execution guide](../../simulation/m3/README.md) | Primary sources, independent math and solid/energy checks, frozen thresholds and reproduction |
+
+The shortlisted manufacturing concept uses stock fins and removable clamped and formed parts. The $138.72 forecast includes $18 contingency and assumes available instruments, suitable DC sources and free shop access. The supplier STEP was unavailable through the download path, so the M3 stock part solids use documented nominal geometry. Detailed fit, fasteners, guarding, electrical release, procurement and later physical tests remain separately gated.

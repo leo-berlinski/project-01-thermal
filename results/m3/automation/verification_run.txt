@@ -1,0 +1,17 @@
+Project 01 M3 final package audit, 2026-11-26, requirements 0.3.
+
+Commands from the project root:
+  .venv/bin/python -m pytest -q
+  .venv-m2/bin/python -m unittest -q simulation.check_m2_qualification
+  .venv-m2/bin/python -m simulation.m3 screen results/m3
+  .venv-m2/bin/python -m simulation.m3 run simulation/m3/configs/selected_v1.json results/m3/selected
+  .venv-m2/bin/python -m simulation.m3 run simulation/m3/configs/reference_v1.json results/m3/reference
+  .venv-m2/bin/python -m simulation.m3 run simulation/m3/configs/variant_v1.json results/m3/variant
+  .venv-m2/bin/python -m simulation.check_m3_recovery .m2-work/m3-recovery-final --evidence results/m3/automation/recovery.json
+  .venv-m2/bin/python -m simulation.render_m3
+
+Regression results: 21 M1 tests and 5 M2 checks passed. Source, output and stage-log hashes matched all three final case manifests. CAD interference and envelope checks passed for all three production cases. Selected/reference/variant product counts were 43/37/43. Selected/reference/variant wall durations were 36.0/13.2/36.9 seconds, with peak sampled aggregate RSS 2841/899/2913 MiB. Archive size about 25 MiB and final observed free space 24,249,940 KiB, above the 20 GiB reserve.
+
+Recovery rejected invalid clearance, stopped the fixture and its descendant, refused a changed checkpoint and reproduced the restored run. See recovery.json for product identity and STEP presentation details. The test preserves failure reasons and the heartbeat evidence.
+
+Rendered and reviewed all eight M3 report pages, all six M3 drawing pages and the corrected M2 reference page using bundled Poppler. Scaled section labels, extension-line placement, the sight lines and part projections were visually inspected. The M2 bibliographic correction was isolated from its original numerical evidence.

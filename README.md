@@ -1,6 +1,6 @@
 # Project 01 - Avionics Thermal Management
 
-Project 01 has two equal objectives. Build and characterize a low-voltage aerospace-adjacent cooling demonstrator and develop a reusable, substantially autonomous AI engineering method. The physical concept is a resistive heater surrogate coupled to a compact, ducted forced-air exchanger. The computational work spans first-principles models, parametric CAD, dimensioned drawings, CFD, optimization, and reproducible comparison with bench data.
+Project 01 has two equal objectives. Build and characterize a low-voltage aerospace-adjacent cooling demonstrator and develop a reusable, substantially autonomous AI engineering method. The physical concept is a resistive heater surrogate coupled to a compact, ducted forced-air exchanger. The computational work spans first-principles models, parametric CAD, dimensioned drawings, numerical heat transfer, optimization, and reproducible comparison with bench data.
 
 ## Start here
 
@@ -18,7 +18,7 @@ Project 01 has two equal objectives. Build and characterize a low-voltage aerosp
 | [DELIVERABLES.md](DELIVERABLES.md) | Release checklists, technical report, operating manual, and methodology |
 | [DECISIONS.md](DECISIONS.md) | Decisions, rationale, change impacts, and [archived 0.1 baseline](history/M0-0.1.md) |
 
-The [M1 report and evidence](results/README.md#m1--first-principles-engineering) document the first-principles milestone. The [M2 package](results/m2/README.md) documents verified native CAD, mesh and planar CHT. Reproduce them with the [M1 analysis](analysis/README.md) and [M2 toolchain](simulation/m2/README.md) commands.
+The [M1 report and evidence](results/README.md#m1--first-principles-engineering) document the first-principles milestone. The [M2 package](results/m2/README.md) documents verified native CAD, mesh and planar CHT. The [M3 design package](results/m3/README.md) contains the selected cooling module, alternatives, verified numerical models, STEP and preliminary build handoff. Reproduce each milestone with the [M1 analysis](analysis/README.md), [M2 toolchain](simulation/m2/README.md) and [M3 workflow](simulation/m3/README.md) commands.
 
 ## Repository layout
 

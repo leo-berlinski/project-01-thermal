@@ -1,6 +1,6 @@
 # Verification and validation plan
 
-**Revision 0.2 · 2026-11-26 · Active approved baseline.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
+**Revision 0.3 · 2026-11-26 · Active baseline.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
 
 ## Evidence matrix
 
@@ -18,7 +18,7 @@
 | V-10 | ENG-01 | Analysis. Automated closed-form comparisons, derivations, baseline estimates and sensitivity, cited correlations, and validity limits. |
 | V-11 | ENG-02 | Demonstration and inspection. Generate two configurations from source via the CLI. Check solid validity, assembly interfaces, STEP round-trip, and released PDF drawings and regenerable sources. Review any recorded GUI release step and the revision mapping. |
 | V-12 | ENG-03 | Numerical verification. Preserve benchmark comparisons, model and mesh definitions, conservation, solution and grid convergence, run logs, and uncertainty. |
-| V-13 | ENG-04 | Analysis and review. Reproduce candidate screening and constraint checks. Compare baseline and shortlist with verified CFD and record the selection rationale. |
+| V-13 | ENG-04 | Analysis and review. Reproduce candidate screening and constraint checks. Compare baseline and shortlist with verified decision-specific numerical heat transfer and record the selection rationale. |
 | V-14 | ENG-05 | Experimental validation. Preserve the frozen model and comparison rules, held-out run IDs, as-tested input provenance, predictions and uncertainty, thermal observations, and discrepancies. |
 | V-15 | ENG-06 | Reproduction and release review. Demonstrate the reruns and review the [complete package](DELIVERABLES.md) against the closeout criteria. |
 | V-16 | ENG-07 | Pipeline demonstration. Replay a nominal design and parameter variant through the required stages from documented commands. Verify linked artifacts and explicit results. Run an invalid input and a controlled timeout/restart check. |
@@ -26,8 +26,10 @@
 ## Analytical and numerical verification
 
 - Benchmark steady conduction through a uniform slab with fixed face temperatures and insulated sides against heat rate `k A ΔT / L`. Benchmark fully developed laminar parallel-plate flow against a pressure gradient of magnitude `12 μ u / h²` for full gap `h` and bulk velocity `u`. Match the case to each benchmark. Retain 1% relative error limits for M1 analytical checks and 2% for M2 numerical benchmarks.
-- For the coupled example and CFD used for geometry selection, begin with three systematically refined meshes and compare the engineering quantities on the two finest meshes. The initial limits are ≤3% change in source temperature rise and ≤5% in exchanger pressure drop. Document representative sizes, refinement ratios, quality and interface pairing. Investigate irregular convergence before relying on the result. Estimate discretization uncertainty and use a grid convergence index when applicable.
+- For the M2 coupled example and any future general CFD used for geometry selection, begin with three systematically refined meshes and compare the engineering quantities on the two finest meshes. The initial limits are ≤3% change in source temperature rise and ≤5% in exchanger pressure drop. Document representative sizes, refinement ratios, quality and interface pairing. Investigate irregular convergence before relying on the result. Estimate discretization uncertainty and use a grid convergence index when applicable.
 - For steady CFD, require ≤1% mass imbalance relative to inlet mass flow, ≤2% thermal energy imbalance relative to imposed heater power, and ≤0.5% relative variation in each monitored output over the final 200 iterations for iterative cases. State the governing equations, boundary and interface conditions, properties, numerical methods, mesh quality, balances, monitored quantities, convergence, uncertainty, and limitations. Address solver warnings and retain useful failed cases. [NASA NPARC verification guidance](https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html) · [NASA NPARC spatial convergence](https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html)
+
+For the actual M3 geometry use the [frozen M3 criteria](simulation/m3/M3_CRITERIA.md). The [M3 evidence](results/m3/README.md) closes ENG-04/V-13 and the preliminary M3 portions of V-11, V-12 and V-16. M4 manufacturing release and M6 quantitative validation retain their own gates.
 
 ## Minimum bench program
 
@@ -64,4 +66,4 @@ The director's cold-cache replay exposed a V-16 diagnostic defect. The [M1 follo
 
 The [frozen M2 criteria](simulation/m2/M2_CRITERIA.md) specify the benchmark boundary conditions and engineering checks used on two generic coupons. The [original condition](simulation/m2/M2_CRITERIA_INITIAL.md) and its exploratory result remain available. Both production inputs passed the native V-11 demonstration, V-12 planar numerical benchmarks and the M2 V-16 workflow checks. The [independent verification](reviews/m2_verification.md) inspected actual solids, drawings, MSH connectivity and output fields, compared a separate continuous finite-element solution, and verified replay and recovery. See [the retained run artifacts](results/m2/README.md).
 
-The fully developed model imposes a cross-sectionally invariant velocity and fluid properties. The resulting equal inlet and outlet mass rates are a structural consistency check. General CFD for later design decisions requires separate mesh, conservation, iteration and convergence evidence at M3.
+The fully developed model imposes a cross-sectionally invariant velocity and fluid properties. The resulting equal inlet and outlet mass rates are a structural consistency check. M3 uses a 3D solid and channel-energy solution with separate hydraulic estimates. The [M3 criteria](simulation/m3/M3_CRITERIA.md) define the applicable convergence, benchmarks and conservation checks. A future general CFD case requires its own verification.

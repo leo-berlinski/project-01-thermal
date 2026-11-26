@@ -1,0 +1,40 @@
+{
+  "extrusion-blower": {
+    "sink": "HeatSinkUSA 3.5, die 24601",
+    "width_mm": 88.9,
+    "edge_mm": 5.35,
+    "height_mm": 19.05,
+    "fin_mm": 2.0,
+    "base_mm": 7.62,
+    "count": 8,
+    "conductivity_w_mk": 200,
+    "density_kg_m3": 2700,
+    "fan": "delta_bfb0512hh-f00_v1.json",
+    "air_mover": "centrifugal",
+    "fan_length_mm": 51.0,
+    "fan_mass_g": 28.1,
+    "entry_scale": 0.8,
+    "jet_k": 1.05,
+    "fan_cost_usd": 18.2,
+    "sink_cost_usd": 4.58
+  },
+  "skived-axial": {
+    "sink": "Wakefield Thermal SKV606021-AL",
+    "width_mm": 60,
+    "edge_mm": 1.75,
+    "height_mm": 18.2,
+    "fin_mm": 0.5,
+    "base_mm": 2.8,
+    "count": 29,
+    "conductivity_w_mk": 167,
+    "density_kg_m3": 2700,
+    "fan": "delta_axial_v1.json",
+    "air_mover": "axial",
+    "fan_length_mm": 25.4,
+    "fan_mass_g": 80,
+    "entry_scale": 0.35,
+    "jet_k": 1.05,
+    "fan_cost_usd": 18.51,
+    "sink_cost_usd": 11.35
+  }
+}
