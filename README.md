@@ -18,7 +18,7 @@ Project 01 has two equal objectives. Build and characterize a low-voltage aerosp
 | [DELIVERABLES.md](DELIVERABLES.md) | Release checklists, technical report, operating manual, and methodology |
 | [DECISIONS.md](DECISIONS.md) | Decisions, rationale, change impacts, and [archived 0.1 baseline](history/M0-0.1.md) |
 
-The [M1 report and evidence](results/README.md) document the first-principles milestone. [Run the analysis](analysis/README.md) in the locked local environment.
+The [M1 report and evidence](results/README.md#m1--first-principles-engineering) document the first-principles milestone. The [M2 package](results/m2/README.md) documents verified native CAD, mesh and planar CHT. Reproduce them with the [M1 analysis](analysis/README.md) and [M2 toolchain](simulation/m2/README.md) commands.
 
 ## Repository layout
 

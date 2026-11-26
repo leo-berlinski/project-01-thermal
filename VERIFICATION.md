@@ -1,6 +1,6 @@
 # Verification and validation plan
 
-**Revision 0.2 · 2026-11-26 · Approved baseline for M1.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
+**Revision 0.2 · 2026-11-26 · Active approved baseline.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
 
 ## Evidence matrix
 
@@ -59,3 +59,9 @@ Use the [frozen M1 analysis criteria](analysis/M1_CRITERIA.md) for V-10 and prel
 V-10 passed. The three benchmark errors were 0%, 0.000645%, and 0.01655%. The [independent exact series and modal replay](reviews/m1_verification.md) matched reference flow and rise within 0.00055%. The [verification run](results/m1/verification_run.txt) records the full automated tests and pipeline replay. The V-13 and V-16 M1 contributions are preliminary grid screening and the analytical stage, respectively. Flow scenarios are insufficient to serve as independent bounds for V-14.
 
 The director's cold-cache replay exposed a V-16 diagnostic defect. The [M1 follow-up record](results/m1/verification_run.txt) preserves the reproduction and correction. Replay invalid input with an empty cache and require one parseable JSON object on stderr, exit 2, and no renderer initialization. When qualifying a future tool adapter, also exercise a noisy controlled failure and check that native tool output is available in logs and the structured diagnostic still parses.
+
+## M2 numerical and automation record
+
+The [frozen M2 criteria](simulation/m2/M2_CRITERIA.md) specify the benchmark boundary conditions and engineering checks used on two generic coupons. The [original condition](simulation/m2/M2_CRITERIA_INITIAL.md) and its exploratory result remain available. Both production inputs passed the native V-11 demonstration, V-12 planar numerical benchmarks and the M2 V-16 workflow checks. The [independent verification](reviews/m2_verification.md) inspected actual solids, drawings, MSH connectivity and output fields, compared a separate continuous finite-element solution, and verified replay and recovery. See [the retained run artifacts](results/m2/README.md).
+
+The fully developed model imposes a cross-sectionally invariant velocity and fluid properties. The resulting equal inlet and outlet mass rates are a structural consistency check. General CFD for later design decisions requires separate mesh, conservation, iteration and convergence evidence at M3.

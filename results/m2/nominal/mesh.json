@@ -1,0 +1,134 @@
+{
+  "1": {
+    "boundary_area_m2": {
+      "heater": 0.0011519999999999996,
+      "inlet": 0.000144,
+      "interface": 0.0011519999999999996,
+      "outlet": 0.000144,
+      "solid_left": 7.2e-05,
+      "solid_right": 7.2e-05,
+      "span_fluid": 0.0005759999999999949,
+      "span_solid": 0.00028799999999999827,
+      "wall": 0.0011519999999999996
+    },
+    "boundary_quads": {
+      "heater": 32,
+      "inlet": 12,
+      "interface": 32,
+      "outlet": 12,
+      "solid_left": 6,
+      "solid_right": 6,
+      "span_fluid": 768,
+      "span_solid": 384,
+      "wall": 32
+    },
+    "cells": 576,
+    "counts_x_fluid_solid": [
+      32,
+      12,
+      6
+    ],
+    "format": "Gmsh MSH 4.1 (coordinates in m)",
+    "maximum_aspect_ratio_bound": 48.00000000000004,
+    "min_scaled_jacobian": 0.9999999999999845,
+    "nodes": 1254,
+    "region_volume_m3": {
+      "fluid": 6.911999999999953e-06,
+      "solid": 3.45600000000001e-06
+    },
+    "x_width_m": 0.0015000000000000013,
+    "y_width_range_m": [
+      0.0004999999999999996,
+      0.0005000000000000004
+    ],
+    "z_width_m": 0.024
+  },
+  "2": {
+    "boundary_area_m2": {
+      "heater": 0.0011519999999999994,
+      "inlet": 0.00014400000000000003,
+      "interface": 0.0011519999999999994,
+      "outlet": 0.00014400000000000003,
+      "solid_left": 7.199999999999999e-05,
+      "solid_right": 7.199999999999999e-05,
+      "span_fluid": 0.0005760000000000162,
+      "span_solid": 0.00028800000000000337,
+      "wall": 0.0011519999999999994
+    },
+    "boundary_quads": {
+      "heater": 64,
+      "inlet": 24,
+      "interface": 64,
+      "outlet": 24,
+      "solid_left": 12,
+      "solid_right": 12,
+      "span_fluid": 3072,
+      "span_solid": 1536,
+      "wall": 64
+    },
+    "cells": 2304,
+    "counts_x_fluid_solid": [
+      64,
+      24,
+      12
+    ],
+    "format": "Gmsh MSH 4.1 (coordinates in m)",
+    "maximum_aspect_ratio_bound": 96.00000000000026,
+    "min_scaled_jacobian": 0.9999999999999578,
+    "nodes": 4810,
+    "region_volume_m3": {
+      "fluid": 6.911999999999833e-06,
+      "solid": 3.4560000000000284e-06
+    },
+    "x_width_m": 0.0007500000000000007,
+    "y_width_range_m": [
+      0.00024999999999999935,
+      0.0002500000000000002
+    ],
+    "z_width_m": 0.024
+  },
+  "4": {
+    "boundary_area_m2": {
+      "heater": 0.0011520000000000013,
+      "inlet": 0.00014399999999999998,
+      "interface": 0.0011520000000000013,
+      "outlet": 0.00014399999999999998,
+      "solid_left": 7.200000000000002e-05,
+      "solid_right": 7.200000000000002e-05,
+      "span_fluid": 0.0005760000000000377,
+      "span_solid": 0.0002879999999999813,
+      "wall": 0.0011520000000000013
+    },
+    "boundary_quads": {
+      "heater": 128,
+      "inlet": 48,
+      "interface": 128,
+      "outlet": 48,
+      "solid_left": 24,
+      "solid_right": 24,
+      "span_fluid": 12288,
+      "span_solid": 6144,
+      "wall": 128
+    },
+    "cells": 9216,
+    "counts_x_fluid_solid": [
+      128,
+      48,
+      24
+    ],
+    "format": "Gmsh MSH 4.1 (coordinates in m)",
+    "maximum_aspect_ratio_bound": 192.00000000000117,
+    "min_scaled_jacobian": 0.9999999999999133,
+    "nodes": 18834,
+    "region_volume_m3": {
+      "fluid": 6.911999999999616e-06,
+      "solid": 3.4559999999998446e-06
+    },
+    "x_width_m": 0.00037500000000000033,
+    "y_width_range_m": [
+      0.00012499999999999924,
+      0.0001250000000000001
+    ],
+    "z_width_m": 0.024
+  }
+}

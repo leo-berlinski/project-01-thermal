@@ -13,3 +13,7 @@
 | [Superseded first grid](m1/superseded_dimension_collision/README.md) | Original output retained with the verification finding that invalidated its paired geometry results |
 
 The [reproduction instructions](../analysis/README.md) describe execution using versioned inputs. Flow, pressure and temperature results are analytical predictions. The only experimental values at this milestone are graph-read points from published work by other authors.
+
+## M2 · Native CAD-to-simulation qualification
+
+The [M2 package](m2/README.md) indexes the technical report, CAD and mesh artifacts, three numerical benchmarks, independent verification, and run recovery evidence. The native solver is qualified for the planar benchmark scope.

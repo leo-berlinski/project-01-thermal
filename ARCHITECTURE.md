@@ -34,7 +34,7 @@ The single-source surrogate represents a benchtop heat load. Altitude, vibration
 
 ## Incremental computational workflow
 
-Use the locked Python environment for analytical models, orchestration, tests, and reports. The provisional CAD path is build123d and the numerical path is OpenFOAM in an ARM64 Ubuntu guest. See [ENVIRONMENT.md](ENVIRONMENT.md) for the tool evaluation and adoption tests.
+Use the locked Python environment for analytical models, orchestration, tests, and reports. The qualified generic path uses build123d, Gmsh and a native planar solver. The proposed M3 general numerical path uses OpenFOAM in an ARM64 Ubuntu guest. See [ENVIRONMENT.md](ENVIRONMENT.md) for the tool evaluation and adoption tests.
 
 1. Read a versioned parameter set and requirements revision. Check units, the schema, and input constraints before generating artifacts.
 2. Generate component and assembly geometry. Check solid validity, envelope, interfaces, and intended clearances. Export STEP and simulation inputs with geometry and patch identifiers. For supported release configurations generate drawing views and annotations from the same definitions.
@@ -45,6 +45,10 @@ Use the locked Python environment for analytical models, orchestration, tests, a
 Implement the stages as small Python entry points and versioned tool scripts. Coordinate them through a few CLI commands. Keep the deterministic steps runnable without an AI session and avoid a workflow service unless a demonstrated need arises. The [roadmap](TASKS.md) stages this work alongside engineering and the [resource policy](COMPUTE_POLICY.md) bounds each run.
 
 Validate the requested stage inputs before loading its optional backend. CAD kernels, mesh generators, and CFD solvers can write startup, license, warning, or progress messages even when an operation fails. Python stream redirection does not capture native file-descriptor writes, MPI ranks, or guest processes. Capture tool stdout and stderr in run-scoped logs, including for native CAD work executed in a worker process. The top-level CLI should emit the structured failure with the stage, message, and applicable log references after recording the tool exit or timeout.
+
+### M2 staged qualification
+
+The [native M2 CLI](simulation/m2/README.md) passes one versioned SI input through CAD/STEP and vector drawings, conformal named MSH regions, a direct planar solver, and figures and metrics. CAD and Gmsh use separate subprocesses. Each step publishes durable hashes and a manifest links the recovered stages. The qualified mesh interface carries a planar solid–fluid contact through parameter variation and STEP reimport. The [M2 evidence](results/m2/README.md) supports this generic workflow. General three-dimensional CFD remains a separate M3 adoption gate.
 
 ## M1 reference configuration
 

@@ -1,0 +1,186 @@
+{
+  "bodies": {
+    "assembly_step_reimport": {
+      "cover": {
+        "bounds_mm": [
+          [
+            0.0,
+            6.0,
+            0.0
+          ],
+          [
+            48.0,
+            8.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 2304.0
+      },
+      "solid": {
+        "bounds_mm": [
+          [
+            0.0,
+            -3.0,
+            0.0
+          ],
+          [
+            48.0,
+            0.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 3456.0
+      }
+    },
+    "cht_assembly_step_reimport": {
+      "fluid": {
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            48.0,
+            6.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 6912.0
+      },
+      "solid": {
+        "bounds_mm": [
+          [
+            0.0,
+            -3.0,
+            0.0
+          ],
+          [
+            48.0,
+            0.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 3456.0
+      }
+    },
+    "cover": {
+      "bounds_mm": [
+        [
+          0.0,
+          6.0,
+          0.0
+        ],
+        [
+          48.0,
+          8.0,
+          24.0
+        ]
+      ],
+      "closed_shells": true,
+      "valid": true,
+      "volume_mm3": 2304.0
+    },
+    "cover_step_reimport": {
+      "cover": {
+        "bounds_mm": [
+          [
+            0.0,
+            6.0,
+            0.0
+          ],
+          [
+            48.0,
+            8.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 2304.0
+      }
+    },
+    "fluid": {
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          48.0,
+          6.0,
+          24.0
+        ]
+      ],
+      "closed_shells": true,
+      "valid": true,
+      "volume_mm3": 6912.0
+    },
+    "fluid_step_reimport": {
+      "fluid": {
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            48.0,
+            6.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 6912.0
+      }
+    },
+    "solid": {
+      "bounds_mm": [
+        [
+          0.0,
+          -3.0,
+          0.0
+        ],
+        [
+          48.0,
+          0.0,
+          24.0
+        ]
+      ],
+      "closed_shells": true,
+      "valid": true,
+      "volume_mm3": 3456.0
+    },
+    "solid_step_reimport": {
+      "solid": {
+        "bounds_mm": [
+          [
+            0.0,
+            -3.0,
+            0.0
+          ],
+          [
+            48.0,
+            0.0,
+            24.0
+          ]
+        ],
+        "closed_shells": true,
+        "valid": true,
+        "volume_mm3": 3456.0
+      }
+    }
+  },
+  "case_id": "coupon-v1",
+  "step_length_unit": "mm"
+}

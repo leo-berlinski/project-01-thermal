@@ -8,7 +8,7 @@
 | Project Python | 3.12.16, arm64, from `.venv/bin/python` via `uv run --offline --no-sync`. `.python-version` selects 3.12. |
 | Engineering libraries | NumPy 2.5.5, SciPy 1.18.1, Matplotlib 3.11.2, and pytest 9.2.0 imported successfully. The package consistency and `uv.lock` checks passed. |
 | Smoke checks | NumPy solved a 2 × 2 system, SciPy returned the analytical value of a definite integral, and Matplotlib wrote a PNG in memory with the `Agg` backend. |
-| Project tests | The pytest command collected zero tests and exited with code 5. Engineering regression tests begin at M1. |
+| Project tests | The initial M0 command collected zero tests. The M2 recheck passed all 21 M1 regression tests. |
 | Additional tools | No OpenFOAM solver, Multipass, Gmsh, FreeCAD, ParaView, Docker, Podman, KiCad CLI, or Arduino CLI executable was identified on `PATH`. Fusion was the only relevant engineering application found in the inspected Applications directories. |
 
 Replay the inventory checks from the repository root with the existing `.venv`. Cache paths stay inside it.
@@ -38,7 +38,7 @@ uv run --offline --no-sync python -m pytest -q -p no:cacheprovider
 
 ## Programmatic CAD options
 
-This comparison uses upstream documentation and release metadata. Runtime integration and reliability on this host still need an acceptance run. Select and pin the exact tool versions at the M2 tooling checkpoint.
+This original option comparison uses upstream documentation and release metadata. The selected versions and executed M2 qualification are recorded below.
 
 | Candidate | Fit and qualification needed |
 | --- | --- |
@@ -58,8 +58,24 @@ This comparison uses upstream documentation and release metadata. Runtime integr
 | Gate | Proposed path and release checks |
 | --- | --- |
 | M1 | Use the existing `uv` environment, NumPy, SciPy, Matplotlib, and pytest. Add the analytical workflows and checks before external tool provisioning. |
-| M2 | Use OpenFOAM Foundation in an ARM64 Ubuntu guest under Multipass, driven from macOS. Pin OS and solver versions after the availability and storage check. Exercise a simple native mesh, analytical benchmarks, a coupled heat transfer case, and noninteractive file transfer and cancellation. Record tool versions, region mappings, runtime, disk use, and peak memory. Provisioning requires director approval. [OpenFOAM macOS guide](https://openfoam.org/download/14-macos/) · [Mesh tools](https://doc.cfd.direct/openfoam/user-guide-v14/mesh) · [Solver modules](https://doc.cfd.direct/openfoam/user-guide-v14/solvers-modules) |
-| M2–M3 | Start with native OpenFOAM mesh utilities. Use Gmsh if named CAD regions or solid/fluid interfaces are easier to preserve that way. Exercise unit conversion, patch and region names, coverage, interface pairing, and mesh validity after import. Use Python for scalar plots and optional ParaView CLI for field inspection if justified. [Gmsh](https://www.gmsh.info/) · [ParaView scripting](https://docs.paraview.org/en/v5.13.0/Tutorials/SelfDirectedTutorial/batchPythonScripting.html) |
+| M2 | The authorized native toolchain executed both variants and the frozen slab, flow and CHT benchmarks. Separate worker processes isolate CAD, meshing, solving and plotting. See the [results and dispositions](results/m2/README.md). |
+| M3 | Propose OpenFOAM Foundation v14 (20261008) on Ubuntu 24.04 LTS ARM64 through Multipass 1.17.2. Qualify general CFD, mesh transfer, separate zones and cancellation inside the guest after separate approval. Matplotlib is available for automated figures. ParaView CLI remains a documentary option for larger outputs. [Official Foundation guide](https://openfoam.org/download/14-macos/) · [Exact proposal](reviews/m2_research.md#candidate-approval-scope-and-commands) |
 | M4–M5 | Use paired manual records or existing instrument CSV for the minimum steady-state program. Add project-local `pyserial` for USB serial if needed and pin board-specific firmware tools only after selection. Use KiCad CLI for ERC, DRC, and manufacturing exports if a custom PCB is justified. [pySerial](https://pyserial.readthedocs.io/en/latest/shortintro.html) · [Arduino CLI](https://arduino.github.io/arduino-cli/latest/getting-started/) · [KiCad CLI](https://docs.kicad.org/10.0/en/cli/cli.html) |
 
 No tooling was installed during M0 revision. Check free space and confirm [resource and permission limits](COMPUTE_POLICY.md) before setup.
+
+## M2 qualified native toolchain
+
+Observed on Apple M3, macOS 26.0 build 25A354, arm64, with uv 0.13.10 and CPython 3.12.16. The existing M1 Python and root `uv.lock` remain in service. The [separate M2 package lock](simulation/m2/requirements-macos-arm64-py312.txt) specifies exact dependency versions and hashes.
+
+| Installed project-local tool | Executed qualification |
+| --- | --- |
+| build123d 0.13.0, OCP 8.0.1.1.0 | Two solid/assembly variants, ten STEP round-trips with actual units and geometry checks |
+| ReportLab 4.5.1 | Two model-driven dimensioned A4 vector drawings and the M2 technical report |
+| Gmsh 4.15.2 | STEP import and imprinted multi-region MSH 4.1 volumes with conformal named interfaces |
+| NumPy 2.5.5, SciPy 1.18.1 | Three frozen planar numerical cases for each input and refinement level |
+| Matplotlib 3.11.2 | Noninteractive CAD illustrations, mesh visualization, numerical contours and comparisons |
+| psutil 7.2.2 and macOS libproc | Resource sampling, targeted group termination and checked restart |
+| Existing bundled Poppler | QA renders of the final drawing PDFs and technical report |
+
+CadQuery, FreeCAD and ParaView were assessed from upstream documentation. The discovered Fusion desktop bundle was assessed for file compatibility. General CFD and CHT through OpenFOAM, in-app Fusion import, CAM and the external candidates have documentary status. See the [research notes](reviews/m2_research.md) and [native reproduction commands](simulation/m2/README.md).

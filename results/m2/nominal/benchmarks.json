@@ -1,0 +1,312 @@
+{
+  "case_id": "coupon-v1",
+  "convergence": {
+    "pressure_drop_pa": {
+      "asymptotic_ratio": 1.0026019080659248,
+      "fine_pair_relative_change": 0.002595155709352068,
+      "gci_coarse_pair": 0.004355400696885359,
+      "gci_fine": 0.0011001531172102354,
+      "limit": 0.05,
+      "method": "Monotonic three-grid Richardson estimate",
+      "observed_order": 1.9813522387666278,
+      "pass": true
+    },
+    "source_area_mean_rise_k": {
+      "asymptotic_ratio": 0.999961868001914,
+      "fine_pair_relative_change": 3.8133452190882946e-05,
+      "gci_coarse_pair": 6.349751741244169e-05,
+      "gci_fine": 1.5833123553382486e-05,
+      "limit": 0.03,
+      "method": "Monotonic three-grid Richardson estimate",
+      "observed_order": 2.003809303308091,
+      "pass": true
+    }
+  },
+  "criteria_revision": 2,
+  "evidence": "numerical verification",
+  "levels": [
+    {
+      "cht": {
+        "energy_relative_error": 4.3644558453403975e-11,
+        "fluid_energy_relative_error": 2.108170890944036e-15,
+        "heater_w": 0.04608000000000001,
+        "inlet_total_sensible_enthalpy_w": 0.0,
+        "interface_flux_relative_error": 1.5337374100808044e-11,
+        "interface_solid_to_fluid_fluid_side_w": 0.04608000000201125,
+        "interface_solid_to_fluid_solid_side_w": 0.046080000001974784,
+        "interface_temperature_relative_error": 0.0,
+        "mass_relative_error": 0.0,
+        "max_streamwise_cell_peclet": 1.5024763789780726,
+        "outlet_advected_sensible_enthalpy_w": 0.04608000000201115,
+        "outlet_bulk_rise_k": 17.971268435374554,
+        "pass": true,
+        "pressure_drop_pa": 0.004379178082191776,
+        "relative_algebraic_residual": 1.662570136885244e-10,
+        "solid_energy_relative_error": 4.2855349622015566e-11,
+        "source_area_mean_rise_k": 18.187275875049938,
+        "source_inlet_reservoir_k": 293.15,
+        "source_peak_rise_k": 18.210375154034917
+      },
+      "flow": {
+        "analytical_pressure_drop_pa": 0.0044399999999999995,
+        "bulk_velocity_m_s": 0.014999999999999996,
+        "flow_area_m2": 0.000144,
+        "mass_in_kg_s": 2.5487999999999996e-06,
+        "mass_out_kg_s": 2.5487999999999996e-06,
+        "mass_relative_error": 0.0,
+        "pass": true,
+        "pressure_drop_pa": 0.004379178082191776,
+        "pressure_loss_error": 0.013698630136987244,
+        "relative_algebraic_residual": 3.686287386450712e-15,
+        "reynolds_2h": 11.48108108108108,
+        "section_mass_difference_is_structural": true,
+        "velocity_max_error_over_analytical_centerline": 0.006754185692542227,
+        "velocity_max_m_s": 0.022191780821917802,
+        "velocity_relative_l2": 0.006343558450362809
+      },
+      "mesh": {
+        "boundary_area_m2": {
+          "heater": 0.0011519999999999996,
+          "inlet": 0.000144,
+          "interface": 0.0011519999999999996,
+          "outlet": 0.000144,
+          "solid_left": 7.2e-05,
+          "solid_right": 7.2e-05,
+          "span_fluid": 0.0005759999999999949,
+          "span_solid": 0.00028799999999999827,
+          "wall": 0.0011519999999999996
+        },
+        "boundary_quads": {
+          "heater": 32,
+          "inlet": 12,
+          "interface": 32,
+          "outlet": 12,
+          "solid_left": 6,
+          "solid_right": 6,
+          "span_fluid": 768,
+          "span_solid": 384,
+          "wall": 32
+        },
+        "cells": 576,
+        "counts_x_fluid_solid": [
+          32,
+          12,
+          6
+        ],
+        "format": "Gmsh MSH 4.1 (coordinates in m)",
+        "maximum_aspect_ratio_bound": 48.00000000000004,
+        "min_scaled_jacobian": 0.9999999999999845,
+        "nodes": 1254,
+        "region_volume_m3": {
+          "fluid": 6.911999999999953e-06,
+          "solid": 3.45600000000001e-06
+        },
+        "x_width_m": 0.0015000000000000013,
+        "y_width_range_m": [
+          0.0004999999999999996,
+          0.0005000000000000004
+        ],
+        "z_width_m": 0.024
+      },
+      "multiplier": 1,
+      "slab": {
+        "analytical_heat_w": 641.28,
+        "cold_heat_w": 641.2800000000002,
+        "heat_rate_relative_error": 6.661338147750939e-16,
+        "hot_heat_w": 641.2799999999995,
+        "max_temperature_error_over_delta": 6.217248937900876e-16,
+        "pass": true,
+        "relative_algebraic_residual": 7.091244867865264e-16
+      }
+    },
+    {
+      "cht": {
+        "energy_relative_error": 1.1281966873068049e-10,
+        "fluid_energy_relative_error": 1.1143188994989904e-14,
+        "heater_w": 0.04608000000000001,
+        "inlet_total_sensible_enthalpy_w": 0.0,
+        "interface_flux_relative_error": 3.172600814516996e-11,
+        "interface_solid_to_fluid_fluid_side_w": 0.046080000005199254,
+        "interface_solid_to_fluid_solid_side_w": 0.04608000000479416,
+        "interface_temperature_relative_error": 0.0,
+        "mass_relative_error": 0.0,
+        "max_streamwise_cell_peclet": 0.7590365097951509,
+        "outlet_advected_sensible_enthalpy_w": 0.04608000000519874,
+        "outlet_bulk_rise_k": 17.971268436617724,
+        "pass": true,
+        "pressure_drop_pa": 0.004424636678200693,
+        "relative_algebraic_residual": 4.185737844684306e-10,
+        "solid_energy_relative_error": 1.0403973930443884e-10,
+        "source_area_mean_rise_k": 18.18449489732165,
+        "source_inlet_reservoir_k": 293.15,
+        "source_peak_rise_k": 18.20761503579485
+      },
+      "flow": {
+        "analytical_pressure_drop_pa": 0.0044399999999999995,
+        "bulk_velocity_m_s": 0.014999999999999996,
+        "flow_area_m2": 0.000144,
+        "mass_in_kg_s": 2.5487999999999996e-06,
+        "mass_out_kg_s": 2.5487999999999996e-06,
+        "mass_relative_error": 0.0,
+        "pass": true,
+        "pressure_drop_pa": 0.004424636678200693,
+        "pressure_loss_error": 0.0034602076124564674,
+        "relative_algebraic_residual": 2.5587171270657883e-14,
+        "reynolds_2h": 11.48108108108108,
+        "section_mass_difference_is_structural": true,
+        "velocity_max_error_over_analytical_centerline": 0.0017240965013456647,
+        "velocity_max_m_s": 0.02242214532871972,
+        "velocity_relative_l2": 0.0016143527836300403
+      },
+      "mesh": {
+        "boundary_area_m2": {
+          "heater": 0.0011519999999999994,
+          "inlet": 0.00014400000000000003,
+          "interface": 0.0011519999999999994,
+          "outlet": 0.00014400000000000003,
+          "solid_left": 7.199999999999999e-05,
+          "solid_right": 7.199999999999999e-05,
+          "span_fluid": 0.0005760000000000162,
+          "span_solid": 0.00028800000000000337,
+          "wall": 0.0011519999999999994
+        },
+        "boundary_quads": {
+          "heater": 64,
+          "inlet": 24,
+          "interface": 64,
+          "outlet": 24,
+          "solid_left": 12,
+          "solid_right": 12,
+          "span_fluid": 3072,
+          "span_solid": 1536,
+          "wall": 64
+        },
+        "cells": 2304,
+        "counts_x_fluid_solid": [
+          64,
+          24,
+          12
+        ],
+        "format": "Gmsh MSH 4.1 (coordinates in m)",
+        "maximum_aspect_ratio_bound": 96.00000000000026,
+        "min_scaled_jacobian": 0.9999999999999578,
+        "nodes": 4810,
+        "region_volume_m3": {
+          "fluid": 6.911999999999833e-06,
+          "solid": 3.4560000000000284e-06
+        },
+        "x_width_m": 0.0007500000000000007,
+        "y_width_range_m": [
+          0.00024999999999999935,
+          0.0002500000000000002
+        ],
+        "z_width_m": 0.024
+      },
+      "multiplier": 2,
+      "slab": {
+        "analytical_heat_w": 641.2799999999997,
+        "cold_heat_w": 641.2800000000007,
+        "heat_rate_relative_error": 1.3322676295501878e-15,
+        "hot_heat_w": 641.2799999999991,
+        "max_temperature_error_over_delta": 1.1546319456101628e-15,
+        "pass": true,
+        "relative_algebraic_residual": 7.09124486786527e-16
+      }
+    },
+    {
+      "cht": {
+        "energy_relative_error": 3.7508124740771094e-11,
+        "fluid_energy_relative_error": 5.4210108624275215e-14,
+        "heater_w": 0.04608,
+        "inlet_total_sensible_enthalpy_w": 0.0,
+        "interface_flux_relative_error": 5.5276017164442165e-11,
+        "interface_solid_to_fluid_fluid_side_w": 0.04608000000172588,
+        "interface_solid_to_fluid_solid_side_w": 0.046080000001889346,
+        "interface_temperature_relative_error": 0.0,
+        "mass_relative_error": 0.0,
+        "max_streamwise_cell_peclet": 0.3805057265061544,
+        "outlet_advected_sensible_enthalpy_w": 0.04608000000172838,
+        "outlet_bulk_rise_k": 17.97126843526427,
+        "pass": true,
+        "pressure_drop_pa": 0.004436149176062489,
+        "relative_algebraic_residual": 9.362592562712398e-10,
+        "solid_energy_relative_error": 4.100136390706536e-11,
+        "source_area_mean_rise_k": 18.183801486197027,
+        "source_inlet_reservoir_k": 293.15,
+        "source_peak_rise_k": 18.206926811838766
+      },
+      "flow": {
+        "analytical_pressure_drop_pa": 0.0044399999999999995,
+        "bulk_velocity_m_s": 0.014999999999999998,
+        "flow_area_m2": 0.000144,
+        "mass_in_kg_s": 2.5488e-06,
+        "mass_out_kg_s": 2.5488e-06,
+        "mass_relative_error": 0.0,
+        "pass": true,
+        "pressure_drop_pa": 0.004436149176062489,
+        "pressure_loss_error": 0.0008673026886285573,
+        "relative_algebraic_residual": 9.692767422020401e-14,
+        "reynolds_2h": 11.48108108108108,
+        "section_mass_difference_is_structural": true,
+        "velocity_max_error_over_analytical_centerline": 0.0004332749108641269,
+        "velocity_max_m_s": 0.02248048568950557,
+        "velocity_relative_l2": 0.00040539221524762644
+      },
+      "mesh": {
+        "boundary_area_m2": {
+          "heater": 0.0011520000000000013,
+          "inlet": 0.00014399999999999998,
+          "interface": 0.0011520000000000013,
+          "outlet": 0.00014399999999999998,
+          "solid_left": 7.200000000000002e-05,
+          "solid_right": 7.200000000000002e-05,
+          "span_fluid": 0.0005760000000000377,
+          "span_solid": 0.0002879999999999813,
+          "wall": 0.0011520000000000013
+        },
+        "boundary_quads": {
+          "heater": 128,
+          "inlet": 48,
+          "interface": 128,
+          "outlet": 48,
+          "solid_left": 24,
+          "solid_right": 24,
+          "span_fluid": 12288,
+          "span_solid": 6144,
+          "wall": 128
+        },
+        "cells": 9216,
+        "counts_x_fluid_solid": [
+          128,
+          48,
+          24
+        ],
+        "format": "Gmsh MSH 4.1 (coordinates in m)",
+        "maximum_aspect_ratio_bound": 192.00000000000117,
+        "min_scaled_jacobian": 0.9999999999999133,
+        "nodes": 18834,
+        "region_volume_m3": {
+          "fluid": 6.911999999999616e-06,
+          "solid": 3.4559999999998446e-06
+        },
+        "x_width_m": 0.00037500000000000033,
+        "y_width_range_m": [
+          0.00012499999999999924,
+          0.0001250000000000001
+        ],
+        "z_width_m": 0.024
+      },
+      "multiplier": 4,
+      "slab": {
+        "analytical_heat_w": 641.2799999999997,
+        "cold_heat_w": 641.2799999999991,
+        "heat_rate_relative_error": 1.1102230246251565e-15,
+        "hot_heat_w": 641.2799999999995,
+        "max_temperature_error_over_delta": 3.0198066269804257e-15,
+        "pass": true,
+        "relative_algebraic_residual": 8.273119012509483e-16
+      }
+    }
+  ],
+  "pass": true
+}

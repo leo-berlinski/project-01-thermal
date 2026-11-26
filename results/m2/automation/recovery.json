@@ -1,0 +1,294 @@
+{
+  "invalid": {
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "simulation.m2",
+      "run",
+      "simulation/m2/configs/invalid_gap_v1.json",
+      ".m2-work/recovery-final/invalid"
+    ],
+    "exit": 2,
+    "only_run_state_created": true,
+    "state": {
+      "attempts": [],
+      "completed": {},
+      "error": "Geometry values must be finite and positive",
+      "input_path": "/Users/leonardoberlinski/Engineering/project-01-thermal/simulation/m2/configs/invalid_gap_v1.json",
+      "input_sha256": "6ef36f0dd9c0757ec05847a858243095467c10ee705c3ab3415cf0b36d6dad29",
+      "status": "invalid_input"
+    },
+    "stderr": "{\"status\": \"error\", \"type\": \"ValueError\", \"message\": \"Geometry values must be finite and positive\"}",
+    "stdout": ""
+  },
+  "resume": {
+    "attempts": [
+      {
+        "all_group_members_stopped": true,
+        "attempt_directory": "attempts/01-cad",
+        "command": [
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+          "-m",
+          "simulation.m2",
+          "_stage",
+          "cad",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/01-cad"
+        ],
+        "exit_code": 0,
+        "free_bytes": 28349501440,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_size_bytes": 123780,
+        "peak_sampled_aggregate_rss_bytes": 431079424,
+        "peak_sampled_cpu_seconds": 1.863598496,
+        "reason": "completed",
+        "stage": "cad",
+        "started_unix_time": 1795734023.2688613,
+        "timeout_seconds": 60,
+        "wall_seconds": 2.7528308748733252,
+        "warnings": []
+      },
+      {
+        "all_group_members_stopped": true,
+        "attempt_directory": "attempts/02-timeout_fixture",
+        "command": [
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+          "-m",
+          "simulation.m2",
+          "_stage",
+          "timeout_fixture",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/02-timeout_fixture"
+        ],
+        "exit_code": -15,
+        "free_bytes": 28349345792,
+        "log_sha256": "982a22a4b3495e9ba1807f0a7a11b822e1d95f5646e75fdb3f1d3bdc7e1109ce",
+        "output_size_bytes": 125466,
+        "peak_sampled_aggregate_rss_bytes": 45121536,
+        "peak_sampled_cpu_seconds": 0.059320832000000004,
+        "reason": "timeout",
+        "stage": "timeout_fixture",
+        "started_unix_time": 1795734026.024535,
+        "timeout_seconds": 1.0,
+        "wall_seconds": 1.0487651249859482,
+        "warnings": []
+      },
+      {
+        "all_group_members_stopped": true,
+        "attempt_directory": "attempts/03-mesh",
+        "command": [
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+          "-m",
+          "simulation.m2",
+          "_stage",
+          "mesh",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/03-mesh"
+        ],
+        "exit_code": 0,
+        "free_bytes": 28345901056,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_size_bytes": 2314673,
+        "peak_sampled_aggregate_rss_bytes": 99729408,
+        "peak_sampled_cpu_seconds": 0.447083928,
+        "reason": "completed",
+        "stage": "mesh",
+        "started_unix_time": 1795734027.4981208,
+        "timeout_seconds": 60,
+        "wall_seconds": 0.6276866658590734,
+        "warnings": []
+      },
+      {
+        "all_group_members_stopped": true,
+        "attempt_directory": "attempts/04-solver",
+        "command": [
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+          "-m",
+          "simulation.m2",
+          "_stage",
+          "solver",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/04-solver"
+        ],
+        "exit_code": 0,
+        "free_bytes": 28345651200,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_size_bytes": 2429751,
+        "peak_sampled_aggregate_rss_bytes": 113426432,
+        "peak_sampled_cpu_seconds": 0.46390394399999996,
+        "reason": "completed",
+        "stage": "solver",
+        "started_unix_time": 1795734028.129395,
+        "timeout_seconds": 60,
+        "wall_seconds": 0.5421772501431406,
+        "warnings": []
+      },
+      {
+        "all_group_members_stopped": true,
+        "attempt_directory": "attempts/05-plots",
+        "command": [
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+          "-m",
+          "simulation.m2",
+          "_stage",
+          "plots",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+          "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/05-plots"
+        ],
+        "exit_code": 0,
+        "free_bytes": 28343721984,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_size_bytes": 2789640,
+        "peak_sampled_aggregate_rss_bytes": 109887488,
+        "peak_sampled_cpu_seconds": 0.884881968,
+        "reason": "completed",
+        "stage": "plots",
+        "started_unix_time": 1795734028.6736765,
+        "timeout_seconds": 60,
+        "wall_seconds": 1.0051157500129193,
+        "warnings": []
+      }
+    ],
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "simulation.m2",
+      "run",
+      "simulation/m2/configs/coupon_v1.json",
+      ".m2-work/recovery-final/timeout",
+      "--resume"
+    ],
+    "exit": 0,
+    "matches_nominal_stage_hashes": true,
+    "retained_original_cad": true,
+    "stderr": "",
+    "stdout": "{\"status\": \"passed\", \"manifest\": \".m2-work/recovery-final/timeout/manifest.json\"}"
+  },
+  "tamper": {
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "simulation.m2",
+      "run",
+      "simulation/m2/configs/coupon_v1.json",
+      ".m2-work/recovery-final/timeout",
+      "--resume"
+    ],
+    "exit": 2,
+    "stderr": "{\"status\": \"error\", \"type\": \"ValueError\", \"message\": \"Completed cad artifacts changed\"}",
+    "stdout": ""
+  },
+  "timeout": {
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "simulation.m2",
+      "run",
+      "simulation/m2/configs/coupon_v1.json",
+      ".m2-work/recovery-final/timeout",
+      "--fixture-timeout-after-cad"
+    ],
+    "exit": 2,
+    "heartbeat_stopped": true,
+    "stage_log": "timeout fixture worker PID 17435\n",
+    "state": {
+      "attempts": [
+        {
+          "all_group_members_stopped": true,
+          "attempt_directory": "attempts/01-cad",
+          "command": [
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+            "-m",
+            "simulation.m2",
+            "_stage",
+            "cad",
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/01-cad"
+          ],
+          "exit_code": 0,
+          "free_bytes": 28349501440,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_size_bytes": 123780,
+          "peak_sampled_aggregate_rss_bytes": 431079424,
+          "peak_sampled_cpu_seconds": 1.863598496,
+          "reason": "completed",
+          "stage": "cad",
+          "started_unix_time": 1795734023.2688613,
+          "timeout_seconds": 60,
+          "wall_seconds": 2.7528308748733252,
+          "warnings": []
+        },
+        {
+          "all_group_members_stopped": true,
+          "attempt_directory": "attempts/02-timeout_fixture",
+          "command": [
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+            "-m",
+            "simulation.m2",
+            "_stage",
+            "timeout_fixture",
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/input.json",
+            "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/02-timeout_fixture"
+          ],
+          "exit_code": -15,
+          "free_bytes": 28349345792,
+          "log_sha256": "982a22a4b3495e9ba1807f0a7a11b822e1d95f5646e75fdb3f1d3bdc7e1109ce",
+          "output_size_bytes": 125466,
+          "peak_sampled_aggregate_rss_bytes": 45121536,
+          "peak_sampled_cpu_seconds": 0.059320832000000004,
+          "reason": "timeout",
+          "stage": "timeout_fixture",
+          "started_unix_time": 1795734026.024535,
+          "timeout_seconds": 1.0,
+          "wall_seconds": 1.0487651249859482,
+          "warnings": []
+        }
+      ],
+      "baseline": {
+        "case_id": "coupon-v1",
+        "configuration_path": "simulation/m2/configs/coupon_v1.json",
+        "configuration_sha256": "c55ef19631c9dd25d1710416c16a2b3ed6d4a0767dafeb89ddf393387ec5e366",
+        "criteria_revision": 2,
+        "platform": "macOS-26.0-arm64-arm-64bit",
+        "python": "3.12.16",
+        "requirements_revision": "0.2",
+        "source_sha256": {
+          "simulation/m2/M2_CRITERIA.md": "1abbec3dab65a3aa6f47aa205d5fa70d01ef46ae9eebc4918e8653fa560e48a1",
+          "simulation/m2/__main__.py": "5fb28fb64aed2095172cd0478986760d793585d89a3e23c4b7c73ef0edec72f0",
+          "simulation/m2/cad.py": "44e047f88b19def81ca285f799e0bd5e8dd68d3e53ac527e0218dba658ed598f",
+          "simulation/m2/common.py": "92384262e01194c0e249d4ba5e731e801c3b50c4d8e1d74e0af32600018795fd",
+          "simulation/m2/config.py": "3467ab58b75ab4fc48a212c3bc25d220284b21da7f9a69e8b346a6ee51f2ce01",
+          "simulation/m2/mesh.py": "074b484d3e410e2c7b916b8868c69c0942afc247600812250403d744fedf4d48",
+          "simulation/m2/plots.py": "943861da628046c3478c3ca6fa061cd84f6557967ea1ad6d191cd7459d1185ef",
+          "simulation/m2/requirements-macos-arm64-py312.txt": "43fcdcfb1323ade23977c85e033025c3d3577c4c71bdb486c6a1789a6f52dba0",
+          "simulation/m2/solver.py": "a02ab2d7c88e03a6d95e9c02b8a36172af1848b8d0e7dcebf5d7d2a00c6bd014",
+          "simulation/m2/test_qualification.py": "00b3ca41ba7b7a94cd9c818ea0f319d5f3563f01c551c78fd6bacdbc98d6aa23"
+        },
+        "tools": {
+          "build123d": "0.13.0",
+          "cadquery-ocp-novtk": "8.0.1.1.0",
+          "gmsh": "4.15.2",
+          "matplotlib": "3.11.2",
+          "numpy": "2.5.5",
+          "psutil": "7.2.2",
+          "reportlab": "4.5.1",
+          "scipy": "1.18.1"
+        }
+      },
+      "completed": {
+        "cad": {
+          "assembly.step": "def846b7e3eaa78598bac0130a284b1be51713852d6fd38d308170b44a6e3016",
+          "cad.json": "ec2247e004c83e88ac20317aa069d70785ed10923c72980390bfddb14a7c6b3b",
+          "cht_assembly.step": "782615abad78ba1b59cdd7745533ba29ffb6b827da601671ef2744e3c837d11d",
+          "coupon_drawing.pdf": "028c151e2ea7248417e2dc7ae36565e24a02a0a7b55d04b85c9f4f2581981c99",
+          "cover.step": "9f651ac4fd1b80e3f0b9314a07d73a4f7dac27066c7a44a07f609ebc16c45970",
+          "fluid.step": "25c06974b70d7113d1ab04c62e78eb3701b870137fbb91cfa2ce7c00dfd29b68",
+          "solid.step": "e117d1e8cba1c51ef5687d1bab0e7eacf28164f8dd5b8182de0f5f577aec2afc"
+        }
+      },
+      "status": "timeout"
+    },
+    "stderr": "{\"status\": \"error\", \"type\": \"RunFailure\", \"message\": \"timeout_fixture timeout (-15); see /Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/recovery-final/timeout/attempts/02-timeout_fixture/stage.log\"}",
+    "stdout": ""
+  }
+}

@@ -1,0 +1,8 @@
+# Independent M2 Python environment. The M1 lock and environment are unchanged.
+build123d==0.13.0
+gmsh==4.15.2
+matplotlib==3.11.2
+numpy==2.5.5
+psutil==7.2.2
+reportlab==4.5.1
+scipy==1.18.1

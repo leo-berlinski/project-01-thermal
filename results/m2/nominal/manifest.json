@@ -1,0 +1,165 @@
+{
+  "attempts": [
+    {
+      "all_group_members_stopped": true,
+      "attempt_directory": "attempts/01-cad",
+      "command": [
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+        "-m",
+        "simulation.m2",
+        "_stage",
+        "cad",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/input.json",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/attempts/01-cad"
+      ],
+      "exit_code": 0,
+      "free_bytes": 28332748800,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_size_bytes": 123667,
+      "peak_sampled_aggregate_rss_bytes": 426737664,
+      "peak_sampled_cpu_seconds": 1.866205312,
+      "reason": "completed",
+      "stage": "cad",
+      "started_unix_time": 1795734263.19005,
+      "timeout_seconds": 60,
+      "wall_seconds": 2.766057290835306,
+      "warnings": []
+    },
+    {
+      "all_group_members_stopped": true,
+      "attempt_directory": "attempts/02-mesh",
+      "command": [
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+        "-m",
+        "simulation.m2",
+        "_stage",
+        "mesh",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/input.json",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/attempts/02-mesh"
+      ],
+      "exit_code": 0,
+      "free_bytes": 28330536960,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_size_bytes": 2313448,
+      "peak_sampled_aggregate_rss_bytes": 99581952,
+      "peak_sampled_cpu_seconds": 0.40138732,
+      "reason": "completed",
+      "stage": "mesh",
+      "started_unix_time": 1795734265.9586947,
+      "timeout_seconds": 60,
+      "wall_seconds": 0.538259708089754,
+      "warnings": []
+    },
+    {
+      "all_group_members_stopped": true,
+      "attempt_directory": "attempts/03-solver",
+      "command": [
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+        "-m",
+        "simulation.m2",
+        "_stage",
+        "solver",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/input.json",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/attempts/03-solver"
+      ],
+      "exit_code": 0,
+      "free_bytes": 28330266624,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_size_bytes": 2428496,
+      "peak_sampled_aggregate_rss_bytes": 113623040,
+      "peak_sampled_cpu_seconds": 0.5136265480000001,
+      "reason": "completed",
+      "stage": "solver",
+      "started_unix_time": 1795734266.5000126,
+      "timeout_seconds": 60,
+      "wall_seconds": 0.6071844580583274,
+      "warnings": []
+    },
+    {
+      "all_group_members_stopped": true,
+      "attempt_directory": "attempts/04-plots",
+      "command": [
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+        "-m",
+        "simulation.m2",
+        "_stage",
+        "plots",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/input.json",
+        "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m2/nominal/attempts/04-plots"
+      ],
+      "exit_code": 0,
+      "free_bytes": 28328775680,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_size_bytes": 2788359,
+      "peak_sampled_aggregate_rss_bytes": 110133248,
+      "peak_sampled_cpu_seconds": 0.968035752,
+      "reason": "completed",
+      "stage": "plots",
+      "started_unix_time": 1795734267.1091883,
+      "timeout_seconds": 60,
+      "wall_seconds": 1.1330036660656333,
+      "warnings": []
+    }
+  ],
+  "case_id": "coupon-v1",
+  "configuration_path": "simulation/m2/configs/coupon_v1.json",
+  "configuration_sha256": "c55ef19631c9dd25d1710416c16a2b3ed6d4a0767dafeb89ddf393387ec5e366",
+  "criteria_revision": 2,
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "python": "3.12.16",
+  "reproduction": ".venv-m2/bin/python -m simulation.m2 run CONFIG OUTPUT",
+  "requirements_revision": "0.2",
+  "source_sha256": {
+    "simulation/m2/M2_CRITERIA.md": "1abbec3dab65a3aa6f47aa205d5fa70d01ef46ae9eebc4918e8653fa560e48a1",
+    "simulation/m2/__main__.py": "5fb28fb64aed2095172cd0478986760d793585d89a3e23c4b7c73ef0edec72f0",
+    "simulation/m2/cad.py": "44e047f88b19def81ca285f799e0bd5e8dd68d3e53ac527e0218dba658ed598f",
+    "simulation/m2/common.py": "92384262e01194c0e249d4ba5e731e801c3b50c4d8e1d74e0af32600018795fd",
+    "simulation/m2/config.py": "3467ab58b75ab4fc48a212c3bc25d220284b21da7f9a69e8b346a6ee51f2ce01",
+    "simulation/m2/mesh.py": "074b484d3e410e2c7b916b8868c69c0942afc247600812250403d744fedf4d48",
+    "simulation/m2/plots.py": "943861da628046c3478c3ca6fa061cd84f6557967ea1ad6d191cd7459d1185ef",
+    "simulation/m2/requirements-macos-arm64-py312.txt": "43fcdcfb1323ade23977c85e033025c3d3577c4c71bdb486c6a1789a6f52dba0",
+    "simulation/m2/solver.py": "a02ab2d7c88e03a6d95e9c02b8a36172af1848b8d0e7dcebf5d7d2a00c6bd014"
+  },
+  "stages": {
+    "cad": {
+      "assembly.step": "def846b7e3eaa78598bac0130a284b1be51713852d6fd38d308170b44a6e3016",
+      "cad.json": "ec2247e004c83e88ac20317aa069d70785ed10923c72980390bfddb14a7c6b3b",
+      "cht_assembly.step": "782615abad78ba1b59cdd7745533ba29ffb6b827da601671ef2744e3c837d11d",
+      "coupon_drawing.pdf": "028c151e2ea7248417e2dc7ae36565e24a02a0a7b55d04b85c9f4f2581981c99",
+      "cover.step": "9f651ac4fd1b80e3f0b9314a07d73a4f7dac27066c7a44a07f609ebc16c45970",
+      "fluid.step": "25c06974b70d7113d1ab04c62e78eb3701b870137fbb91cfa2ce7c00dfd29b68",
+      "solid.step": "e117d1e8cba1c51ef5687d1bab0e7eacf28164f8dd5b8182de0f5f577aec2afc"
+    },
+    "mesh": {
+      "mesh.json": "f1690555d4d2d55eef3ed5c530a8fe598a93c62607402b267c92fd79e3fc14ab",
+      "mesh_1.msh": "c109408a150e104ac389ab99d371b8f31a300da670550b1c3aea96c9fdd50e34",
+      "mesh_2.msh": "c3b5c60f0774e1cd3a27b12ae9a822e72adf03b895f111a206f7587905c23e52",
+      "mesh_4.msh": "fbce8faa7f6c22a1cdd2579de264817c2b2eb21b93c9472ac2963afc72f76c0c"
+    },
+    "plots": {
+      "cad.png": "ee828d6063c2be5cbe4d283418112bf4e1c5020a89ede358278e5f4e26f8a804",
+      "convergence.png": "42767a9773b4f61761a6b877c4b98531463dbcb537482869fe254528bb48acc0",
+      "levels.csv": "870540eeb209956a8513d232e6a92cd4251e716a612c0c7ae5c3590191ece0ac",
+      "mesh.png": "81203f9716a0892626f4325f65a820fb24a222cc18ab6028c1e434a0c1136b9b",
+      "profiles.png": "b150a7051a24b4fafcd23915d089ab874365b03bbdc57fd9a5ad3eda13ee3eb1",
+      "thermal.png": "e77500eb30c5675204ad8364e92c529b091cdec4b4427b27e48468c18c2c9018"
+    },
+    "solver": {
+      "benchmarks.json": "e0e00bd8c5db381bb2a8599b78a3143e03b34ef16f7a4668ddbb87ce8d5ab926",
+      "fields_1.npz": "5026e7c2dc3e10d84404a64e81c3a6e0af86b9c6ca3b0f34474de0186b39f6ce",
+      "fields_2.npz": "9cadcc40896e959aa6b355a6d49604e19e8feab01964a67737b37b13ef47941e",
+      "fields_4.npz": "413cafdc8eab0313916c378053b9b4d7d5634f9b05026be94c08f092bbda0e98"
+    }
+  },
+  "status": "passed",
+  "tools": {
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0",
+    "gmsh": "4.15.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2",
+    "reportlab": "4.5.1",
+    "scipy": "1.18.1"
+  }
+}

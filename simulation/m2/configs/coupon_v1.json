@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "case_id": "coupon-v1",
+  "geometry_m": {"length": 0.048, "span": 0.024, "gap": 0.006, "base": 0.003, "cover": 0.002},
+  "medium_si": {"fluid_density": 1.18, "fluid_viscosity": 0.0000185, "fluid_cp": 1006, "fluid_k": 0.0263, "solid_k": 167},
+  "boundary_si": {"bulk_velocity": 0.015, "inlet_temperature": 293.15, "slab_hot_temperature": 303.15, "heater_flux": 40},
+  "coarse_cells_x_fluid_solid": [32, 12, 6],
+  "refinement_multipliers": [1, 2, 4]
+}

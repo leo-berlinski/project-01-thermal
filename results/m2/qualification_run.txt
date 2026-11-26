@@ -1,0 +1,48 @@
+Project 01 M2 qualification evidence | macOS ARM64 | 2026-11-26
+
+M1 baseline environment and regressions
+Resolved 18 packages in 13ms
+.....................                                                    [100%]
+21 passed in 2.71s
+
+M2 isolated environment and regression cases
+Using Python 3.12.16 environment at: .venv-m2
+Checked 66 packages in 6ms
+All installed packages are compatible
+test_checked_in_benchmark_manifests (simulation.check_m2_qualification.QualificationTests.test_checked_in_benchmark_manifests) ... ok
+test_discrete_momentum_reference (simulation.check_m2_qualification.QualificationTests.test_discrete_momentum_reference) ... ok
+test_invalid_gap_rejected_at_parse (simulation.check_m2_qualification.QualificationTests.test_invalid_gap_rejected_at_parse) ... ok
+test_nonmonotonic_convergence_is_flagged (simulation.check_m2_qualification.QualificationTests.test_nonmonotonic_convergence_is_flagged) ... ok
+test_wrong_boundary_name_and_geometry_refused (simulation.check_m2_qualification.QualificationTests.test_wrong_boundary_name_and_geometry_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.085s
+
+OK
+
+Final retained output and log provenance
+nominal: sources, tools, stage product/log hashes and physical criteria pass
+  5.045 s stage wall sum, 407.0 MiB peak sampled RSS, 3.749 s sampled CPU sum, 2,797,288 B stored
+variant: sources, tools, stage product/log hashes and physical criteria pass
+  4.798 s stage wall sum, 408.8 MiB peak sampled RSS, 4.049 s sampled CPU sum, 4,274,303 B stored
+Release recovery: invalid input exit 2; timeout exit 2; heartbeat stopped; tamper refused; restored replay passed
+
+PDF final QA
+Pages:           8
+Page size:       612 x 792 pts (letter)
+Pages:           1
+Page size:       841.89 x 595.276 pts (A4)
+Pages:           1
+Page size:       841.89 x 595.276 pts (A4)
+Report regeneration reproduced PDF bytes.
+7d5ff810060783bc108961b08a3023315e4b89e5b37387094f0868199415038c  results/m2/M2_report.pdf
+
+Storage inventory
+Filesystem   1024-blocks      Used Available Capacity  Mounted on
+/dev/disk3s5   482797652 418101476  27650288    94%    /System/Volumes/Data
+742M	.venv-m2
+715M	.venv-m2-cache
+7.4M	results/m2
+ 53M	.m2-work
+
+Visual QA: inspected all eight final report pages and both vector sheets after the final reproducibility build.

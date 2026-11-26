@@ -1,6 +1,6 @@
 # Requirements
 
-**Revision 0.2 · 2026-11-26 · Approved baseline for M1.** Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
+**Revision 0.2 · 2026-11-26 · Active approved baseline.** Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
 
 ## Hard constraints
 
@@ -49,9 +49,11 @@ Secondary measurements are outlet temperature, tachometer speed, differential pr
 | ENG-06 | Reproduce the selected numerical case, benchmark summaries, and bench plots from versioned inputs. Release the scientific report, manufacturing and operating manual, methodology assessment, and evidence-indexed as-built package in [DELIVERABLES.md](DELIVERABLES.md). | V-15 | M7 |
 | ENG-07 | Deliver a small set of documented CLI commands that takes versioned parameters through geometry generation and checks, mesh, analytical and numerical execution, extraction, requirements evaluation, logs, plots, and structured reporting. Demonstrate unattended regeneration and traceable failure handling on a representative nominal case, a parameter variant, and invalid input. | V-16 | M1–M4/M7 |
 
-## M1 evidence disposition
+## M1 and M2 evidence disposition
 
 ENG-01 is satisfied by the [M1 analytical package](results/README.md) under V-10. The M1 contribution to ENG-07 is complete. The [decision log](DECISIONS.md#m1-execution) records retaining the 0.2 criteria based on nominal feasibility and adverse-case findings. Later ENG-04 screening and confirmation, V-14 validation, and the SYS acceptance gates retain their existing criteria.
+
+The [M2 package](results/m2/README.md) satisfies the generic CAD demonstration for V-11 and the planar benchmark stage of ENG-03/V-12. It extends ENG-07/V-16 with verified nominal, variant, invalid-input and recovery runs. ENG-02 release documentation and general CFD for ENG-03/ENG-04 remain later work. The [M2 benchmark change record](DECISIONS.md#m2-execution) preserves the original inlet trial and revised frozen conditions. The project acceptance thresholds retain revision 0.2.
 
 ## Delegated implementation decisions
 
