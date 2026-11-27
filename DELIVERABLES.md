@@ -28,3 +28,7 @@ Provide schematics, calculations and component rationale, editable layout, ERC/D
 ## Project closeout
 
 Check every requirement and hard constraint against a result or explicitly authorized project disposition. A completed demonstrator requires safe, functional thermal acceptance under the current baseline. The report must preserve earlier failures and distinguish validated outcomes, remaining model discrepancies, and untested claims. Demonstrating the methodology also requires the reproducible pipeline and documented handoff.
+
+## M4 release artifact index
+
+The [M4 package](results/m4/README.md) indexes the edition of each artifact, editable sources, STEP, vector mechanical and electrical drawings, the report and separate illustrated build manual. The [M4B/M4C checklist](hardware/m4/RELEASE.md) distinguishes procurement, incoming fit and exact fabrication authorization. Physical authorization and evidence remain recorded separately from CAD, drawing and synthetic verification.

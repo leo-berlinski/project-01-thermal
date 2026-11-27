@@ -1,0 +1,17 @@
+{
+  "revision": "A",
+  "sink_length": 60.0,
+  "sink_width": 60.0,
+  "sink_height": 21.0,
+  "sink_base": 2.8,
+  "sink_hole_pitch": 53.0,
+  "sink_bore_proxy": 3.1,
+  "tip_gap": 0.8,
+  "plenum": 22.0,
+  "fan_length": 25.4,
+  "fan_axis_z": 5.0,
+  "heater_pitch_x": 39.7,
+  "heater_pitch_y": 21.4,
+  "screen_pitch": 4.2333,
+  "screen_wire": 0.635
+}

@@ -1,0 +1,50 @@
+{
+  "evidence_class": "synthetic",
+  "coverage_factor": 2,
+  "rho_case_inlet": 0.0,
+  "channels": {
+    "case_c": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.51
+    },
+    "inlet_c": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.38
+    },
+    "base_c": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.55
+    },
+    "outlet_c": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.48
+    },
+    "heater_v": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.025
+    },
+    "heater_a": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.019
+    },
+    "fan_v": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.024
+    },
+    "fan_a": {
+      "gain": 1.0,
+      "offset": 0.0,
+      "u_abs": 0.011
+    }
+  },
+  "calibration_run_ids": [
+    "SYN-CAL-01"
+  ]
+}

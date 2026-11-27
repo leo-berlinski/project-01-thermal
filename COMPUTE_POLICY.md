@@ -41,3 +41,11 @@ The approval-only general CFD proposal has 2 vCPUs, 4 GiB guest RAM and an initi
 ## M3 operating record
 
 M3 uses the pinned native M2 environment and shared job lock. The selected fine mesh has 120,704 solid and channel control volumes. Run supervisors use one numerical thread, up to 100 s per stage and 300 s per case including attempts, plus the existing memory and disk checks. The [M3 manifests](results/m3/README.md) inventory actual time, peak sampled process-tree RSS, storage, disposition and tool versions. No compute envelope expansion or additional application installation was needed.
+
+## M4A scoped disk exception
+
+On 2026-11-26 the director explicitly authorized a temporary minimum of 16 GiB free for M4A CAD, PDFs and tests. The exception applies only to those jobs. Existing CPU, concurrency, runtime, memory, storage-growth and authorization limits govern. M2/M3 production guards retain their 20 GiB minimum. The standard minimum resumes after M4A.
+
+During M4A the volume fell to 14.45 GiB free. Final CAD/PDF generation paused until the director restored free space to approximately 17.41 GiB. The 16 GiB temporary floor stayed in effect throughout the resumed runs.
+
+The M4A work used the temporary reserve only. Restore the standard 20 GiB floor for additional campaigns unless the director approves a new exception.

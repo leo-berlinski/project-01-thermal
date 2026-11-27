@@ -1,0 +1,1182 @@
+{
+  "envelope_mm": [
+    127.4,
+    92.8,
+    63.0
+  ],
+  "fixture_interferences": [],
+  "interferences": [],
+  "limits_mm": [
+    130,
+    100,
+    65
+  ],
+  "nominal_terminal_clearance_mm": {
+    "S05L": {
+      "A10": 6.1,
+      "A11F": 28.4384,
+      "A11R": 28.4384
+    },
+    "S05R": {
+      "A10": 6.1,
+      "A11F": 28.4384,
+      "A11R": 28.4384
+    }
+  },
+  "parts": {
+    "A01": {
+      "bounds_mm": [
+        [
+          0.0,
+          -43.0,
+          -6.0
+        ],
+        [
+          60.0,
+          43.0,
+          0.0
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "Blank 60.00 X x 86.00 Y x 6.00",
+        "A = top sink seat. B = X0 face. C = Y centerplane.",
+        "4X M2.5 x 0.45 from A, 4.0 min full thread, X 3.50/56.50, Y +/-26.50",
+        "4X M2.5 x 0.45 from underside, 3.0 min engaged thread, X 19.30/40.70, Y +/-19.85",
+        "4X M3 x 0.5 from A, X 8.00/52.00, Y +/-33.00; 4X M3 x 0.5, X 3.00/57.00, Y +/-39.50",
+        "2X M3 x 0.5 each side, X 12.00/48.00, Z -3.00, drill 5.0 deep, 4.0 min full thread"
+      ],
+      "material": "6061-T6 aluminum flat bar 6 mm",
+      "name": "Spreader and foundation",
+      "notes": [
+        "Contact faces flat within 0.08 over the contact area; target Ra <=3.2 um. Spot blue to inspect.",
+        "M2.5 pilot \u00d82.05; M3 pilot \u00d82.50. Plug or bottoming tap; use depth stop. Deburr.",
+        "Location +/-0.10. Transfer bare-sink bore pattern only at M4C. No drilling into stock fins."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 30339.53545091599
+    },
+    "A02": {
+      "bounds_mm": [
+        [
+          -22.000000100000005,
+          -43.0000001,
+          -25.0000001
+        ],
+        [
+          5.0000001,
+          43.0000001,
+          35.0000001
+        ]
+      ],
+      "category": "polymer",
+      "closed": true,
+      "dimensions": [
+        "Face X -22.00 to 0.00; 60 square fan face; CY 0, CZ 5.00; 56 dia entry",
+        "Exit clear 60.00 x 19.00, lower Z 2.80; exit lip 2.5 top, 6 each side",
+        "4X \u00d84.50 on 50 x 50; 4.00 flange; rear nut tool pocket \u00d89.20",
+        "2X \u00d83.30 vertical, X 3.00, Y +/-39.50; 3 mm foot",
+        "Tin \u00d82.00 at X -11, Y0 from top. Pressure \u00d81.50 at X -5, Z10 on +Y wall."
+      ],
+      "material": "Unfilled ASA, FDM",
+      "name": "Fan transition",
+      "notes": [
+        "Print fan flange flat on bed with sealed 4 perimeters and 0.20 mm layers. The CAD loft is the shape master.",
+        "Clear/tidy holes by hand. Inspect throat, foot flatness, ribs and tool access. Optical/plug check for through holes.",
+        "Seal fan and rail butt seams externally. Limit print-seat temperature to 65 C, measured during commissioning."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 20998.586435737656
+    },
+    "A03L": {
+      "bounds_mm": [
+        [
+          0.0,
+          -36.0,
+          0.0
+        ],
+        [
+          60.0,
+          -30.0,
+          21.8
+        ]
+      ],
+      "category": "polymer",
+      "closed": true,
+      "dimensions": [
+        "60.00 x 6.00 x 21.80; 2X \u00d83.30 through height, centered in width, X 8/52.00",
+        "Right only: \u00d81.50 pressure tap X L-2, Z10; \u00d81.50 base TC at X L/2, Z1.40."
+      ],
+      "material": "Unfilled ASA, FDM",
+      "name": "Shroud side L",
+      "notes": [
+        "Print on the long face. Drill to final diameter after printing. Hold lid-side face flat 0.15.",
+        "Cold-fit height by printed parameter or full-length shim. Do not use the fin tips to locate lid."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 7475.089810426239
+    },
+    "A03R": {
+      "bounds_mm": [
+        [
+          0.0,
+          30.0,
+          0.0
+        ],
+        [
+          60.0,
+          36.0,
+          21.8
+        ]
+      ],
+      "category": "polymer",
+      "closed": true,
+      "dimensions": [
+        "60.00 x 6.00 x 21.80; 2X \u00d83.30 through height, centered in width, X 8/52.00",
+        "Right only: \u00d81.50 pressure tap X L-2, Z10; \u00d81.50 base TC at X L/2, Z1.40."
+      ],
+      "material": "Unfilled ASA, FDM",
+      "name": "Shroud side R",
+      "notes": [
+        "Print on the long face. Drill to final diameter after printing. Hold lid-side face flat 0.15.",
+        "Cold-fit height by printed parameter or full-length shim. Do not use the fin tips to locate lid."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 7453.884060014508
+    },
+    "A04": {
+      "bounds_mm": [
+        [
+          0.0,
+          -36.0,
+          21.8
+        ],
+        [
+          60.0,
+          36.0,
+          23.3
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "60.00 x 72.00 x 1.50; 4X \u00d83.30, X 8/52.00, Y +/-33.00; centers \u00b10.10"
+      ],
+      "material": "5052-H32 sheet 1.5 mm",
+      "name": "Removable shroud lid",
+      "notes": [
+        "Sheet shear or saw. Flat within 0.20 unloaded. Remove burrs on both faces. H04 requires M3\u00d730 cut to roof height + 5.5 mm."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 6428.682084003609
+    },
+    "A05": {
+      "bounds_mm": [
+        [
+          -52.400000000000006,
+          -30.0,
+          -25.0
+        ],
+        [
+          -47.39999999999999,
+          30.0,
+          35.0
+        ]
+      ],
+      "category": "polymer",
+      "closed": true,
+      "dimensions": [
+        "60 x 60 x 5.00; centered \u00d856.00 plus 4X \u00d84.50 on 50 x 50"
+      ],
+      "material": "Unfilled ASA, FDM",
+      "name": "Inlet spacer and bezel",
+      "notes": [
+        "Place between Delta inlet and captured screen. Flat within 0.25. Check 4 mm probe reach."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 5366.870541752044
+    },
+    "A06": {
+      "bounds_mm": [
+        [
+          -55.2,
+          -30.0,
+          -25.0
+        ],
+        [
+          -53.79999999999999,
+          30.0,
+          35.0
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "60 x 60 x 1.4; centered \u00d856.00; 4X \u00d84.50 on 50 x 50"
+      ],
+      "material": "5052-H32 sheet 1.4 mm nominal",
+      "name": "Inlet screen keeper",
+      "notes": [
+        "Use fly cutter with securely clamped backing, hole saw or waterjet. Deburr inside diameter.",
+        "Screen sits between this keeper and A05. Purchased woven thickness nominal 1.27."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 1502.7237516905711
+    },
+    "A07": {
+      "bounds_mm": [
+        [
+          55.0,
+          -43.0,
+          0.0
+        ],
+        [
+          64.0,
+          43.0,
+          23.3
+        ]
+      ],
+      "category": "polymer",
+      "closed": true,
+      "dimensions": [
+        "Rear plane X L+4; outer 72.00 x 23.30; clear 60.00 x 19.00",
+        "2X vertical \u00d83.30, X L-3, Y +/-39.50; 4X M3 tapped from rear, Y +/-33.00, Z 7/17"
+      ],
+      "material": "Unfilled ASA, FDM",
+      "name": "Rear screen support",
+      "notes": [
+        "Use 4 mm local solid infill at tapped bosses. M3\u00d76 keeper screws, engage \u22653 mm without breaking into fin space.",
+        "Inspect mesh capture and seam reach. Leave clearance at lower support feet."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 2389.4316489684566
+    },
+    "A08I": {
+      "bounds_mm": [
+        [
+          -53.699999999999996,
+          -30.0,
+          -25.0
+        ],
+        [
+          -53.065,
+          30.0,
+          35.0
+        ]
+      ],
+      "category": "guard",
+      "closed": true,
+      "dimensions": [
+        "60 x 60; 4 corner clearances \u00d84.40 on 50 x 50 aligned to A06"
+      ],
+      "material": "304 stainless woven wire, 6 mesh, wire 0.025 in",
+      "name": "Inlet mesh blank",
+      "notes": [
+        "Maximum opening dimension 4.00, nominal 3.60. All wire ends covered by sandwich rim."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 655.3132495923343
+    },
+    "A08O": {
+      "bounds_mm": [
+        [
+          64.1,
+          -36.0,
+          0.0
+        ],
+        [
+          64.735,
+          36.0,
+          23.3
+        ]
+      ],
+      "category": "guard",
+      "closed": true,
+      "dimensions": [
+        "72.00 x 23.30; 4 corner clearances \u00d84.40 on keeper pattern"
+      ],
+      "material": "304 stainless woven wire, 6 mesh, wire 0.025 in",
+      "name": "Exhaust mesh blank",
+      "notes": [
+        "All cut wire ends must be captured. Upper bound 4.00 on clear aperture."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 296.1054977508239
+    },
+    "A09": {
+      "bounds_mm": [
+        [
+          65.4,
+          -36.0,
+          0.0
+        ],
+        [
+          66.9,
+          36.0,
+          23.3
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "72.00 x 23.30; window 60.00 x 19.00, bottom Z 2.80",
+        "4X \u00d83.30, Y +/-33.00, Z 7/17. Internal corners R2 max."
+      ],
+      "material": "5052-H32 sheet 1.5 mm",
+      "name": "Exhaust screen keeper",
+      "notes": [
+        "Drill window corners and nibble/saw to straight lines. Clamp across backing on drill press."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 755.0820840036105
+    },
+    "A10": {
+      "bounds_mm": [
+        [
+          -9.0,
+          -44.400000000000006,
+          -28.0
+        ],
+        [
+          69.0,
+          44.400000000000006,
+          -0.5
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "L 78.00; outside across flats 88.80; height 27.50",
+        "2X \u00d83.30 each side, X 12/48.00, Z -3.00 from global datum",
+        "2X \u00d83.30 each side, (X,Z) (-4.00,-16.00), (64.00,-16.00)",
+        "2 bends 90 +/-1 deg, inside R1.5 nominal; 0.4 mm nominal total plate-side clearance"
+      ],
+      "material": "5052-H32 sheet 1.2 mm",
+      "name": "Lower terminal and hot-surface tray",
+      "notes": [
+        "Square-corner CAD represents envelope. Form using coupon-established deduction, K=0.40 start.",
+        "Final inside width at Z -3: 86.30 to 86.65 for 86.00 plate. Gauge on a dummy blank before drilling.",
+        "Form floor toward sidewalls. Fasten on adapter edge. No sharp edges or open fastener holes."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 13152.931334405768
+    },
+    "A11F": {
+      "bounds_mm": [
+        [
+          -9.0,
+          -43.20000000000002,
+          -26.8
+        ],
+        [
+          1.913194158920173e-17,
+          43.20000000000001,
+          -6.0
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "Face 86.40 across; height 14.50; side lips 8.00",
+        "2X \u00d83.30 side lips at 5.00 from end face, Z -16.00 in assembly",
+        "Front: rise 6.30 over run 9.00; inside included angle 125.0 deg at face.",
+        "Side bends 90 +/-1 deg, inside R1.5; use bend relief 2.7 x 2.7 max at seams"
+      ],
+      "material": "5052-H32 sheet 1.2 mm",
+      "name": "Front end cap",
+      "notes": [
+        "Top surface slips under edge of foundation. Face overlaps bottom tray; check reach at formed corners.",
+        "Rear cap holes require fitted high-temp grommets, captive inserts for routing and secondary cable restraint."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 2530.9224336014477
+    },
+    "A11R": {
+      "bounds_mm": [
+        [
+          59.99999999999999,
+          -43.2,
+          -26.8
+        ],
+        [
+          69.0,
+          43.2,
+          -6.0
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "Face 86.40 across; height 20.80; side lips 8.00",
+        "2X \u00d83.30 side lips at 5.00 from end face, Z -16.00 in assembly",
+        "Rear: 2X \u00d88.00, Y +/-19.00, Z -16.50; top lip 9.00, bend 90 deg",
+        "Side bends 90 +/-1 deg, inside R1.5; use bend relief 2.7 x 2.7 max at seams"
+      ],
+      "material": "5052-H32 sheet 1.2 mm",
+      "name": "Rear lead cap",
+      "notes": [
+        "Top surface slips under edge of foundation. Face overlaps bottom tray; check reach at formed corners.",
+        "Rear cap holes require fitted high-temp grommets, captive inserts for routing and secondary cable restraint."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 3122.7396757036
+    },
+    "A12L": {
+      "bounds_mm": [
+        [
+          37.49999999999999,
+          -24.850000000000005,
+          -10.2
+        ],
+        [
+          51.49999999999999,
+          -14.850000000000001,
+          -8.7
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "10 x 14 x 1.5; 2X \u00d82.90 on width centerline, 3.20/11.00 from inside edge"
+      ],
+      "material": "C110 copper 1.5 mm",
+      "name": "Switch transfer tab L",
+      "notes": [
+        "One face contacts case flange over at least 5 mm length. Polish, deburr and check no screw rocking.",
+        "Use small grease wipe on both contacts. Prove switch orientation, protected hotspot and thermal lag in M5."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 190.18440433748242
+    },
+    "A12R": {
+      "bounds_mm": [
+        [
+          8.500000000000004,
+          14.850000000000001,
+          -10.2
+        ],
+        [
+          22.500000000000007,
+          24.850000000000005,
+          -8.7
+        ]
+      ],
+      "category": "metal",
+      "closed": true,
+      "dimensions": [
+        "10 x 14 x 1.5; 2X \u00d82.90 on width centerline, 3.20/11.00 from inside edge"
+      ],
+      "material": "C110 copper 1.5 mm",
+      "name": "Switch transfer tab R",
+      "notes": [
+        "One face contacts case flange over at least 5 mm length. Polish, deburr and check no screw rocking.",
+        "Use small grease wipe on both contacts. Prove switch orientation, protected hotspot and thermal lag in M5."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 190.18440433748236
+    },
+    "A13L": {
+      "bounds_mm": [
+        [
+          8.0,
+          -58.400000000000006,
+          -53.0
+        ],
+        [
+          52.0,
+          -44.400000000000006,
+          -0.5
+        ]
+      ],
+      "category": "fixture",
+      "closed": true,
+      "dimensions": [
+        "Width X 44.00; upright 52.50; outward foot 14.00; one 90 deg bend R2",
+        "2X \u00d83.30 upright 4 from both ends, 2.50 below top edge (X 12/48.00, Z -3.00)",
+        "2X \u00d83.60 foot X 12/48.00, offsets 9.00 from inside vertical face"
+      ],
+      "material": "5052-H32 aluminum sheet 2 mm",
+      "name": "Detachable stand angle L",
+      "notes": [
+        "Keep bend line parallel to X. Match-drill both brackets using tray as position reference.",
+        "Use longer M3 x 7 edge screws when fixture fitted. Remove fixture for module envelope inspection."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 5601.073015211886
+    },
+    "A13R": {
+      "bounds_mm": [
+        [
+          8.0,
+          44.400000000000006,
+          -53.0
+        ],
+        [
+          52.0,
+          58.400000000000006,
+          -0.5
+        ]
+      ],
+      "category": "fixture",
+      "closed": true,
+      "dimensions": [
+        "Width X 44.00; upright 52.50; outward foot 14.00; one 90 deg bend R2",
+        "2X \u00d83.30 upright 4 from both ends, 2.50 below top edge (X 12/48.00, Z -3.00)",
+        "2X \u00d83.60 foot X 12/48.00, offsets 9.00 from inside vertical face"
+      ],
+      "material": "5052-H32 aluminum sheet 2 mm",
+      "name": "Detachable stand angle R",
+      "notes": [
+        "Keep bend line parallel to X. Match-drill both brackets using tray as position reference.",
+        "Use longer M3 x 7 edge screws when fixture fitted. Remove fixture for module envelope inspection."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 5601.073015211885
+    },
+    "A14": {
+      "bounds_mm": [
+        [
+          -65.0,
+          -62.0,
+          -59.0
+        ],
+        [
+          85.0,
+          62.0,
+          -53.0
+        ]
+      ],
+      "category": "fixture",
+      "closed": true,
+      "dimensions": [
+        "150 x 124 x 6; 4X \u00d83.60, X 77/113.00 from front; +/-53.40 from width center"
+      ],
+      "material": "Birch plywood 6 mm",
+      "name": "Detachable stand base",
+      "notes": [
+        "M3\u00d712 through bolts, washers and locknuts. Recess underside for heads or fit feet.",
+        "Use dry bench surface. Route and tie off cables to avoid tipping."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 111355.70975525683
+    },
+    "A15L": {
+      "bounds_mm": [
+        [
+          0.0,
+          -30.0,
+          2.8
+        ],
+        [
+          60.0,
+          -28.549999999999947,
+          21.8
+        ]
+      ],
+      "category": "seal",
+      "closed": true,
+      "dimensions": [
+        "Length 60.00; nominal width 1.45; height 19.00; notch to clear anchors"
+      ],
+      "material": "Closed-cell high-temperature silicone",
+      "name": "Edge filler strip L",
+      "notes": [
+        "Cut to actual measured gap. Fit without pressing or drawing down on fins. Side leakage check in M5."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 1607.39803275981
+    },
+    "A15R": {
+      "bounds_mm": [
+        [
+          0.0,
+          28.549999999999947,
+          2.8
+        ],
+        [
+          60.0,
+          30.0,
+          21.8
+        ]
+      ],
+      "category": "seal",
+      "closed": true,
+      "dimensions": [
+        "Length 60.00; nominal width 1.45; height 19.00; notch to clear anchors"
+      ],
+      "material": "Closed-cell high-temperature silicone",
+      "name": "Edge filler strip R",
+      "notes": [
+        "Cut to actual measured gap. Fit without pressing or drawing down on fins. Side leakage check in M5."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 1607.3980327597978
+    },
+    "H01": {
+      "bounds_mm": [
+        [
+          1.25,
+          -28.75,
+          -3.2
+        ],
+        [
+          58.75,
+          28.75,
+          4.5
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Sink screws M2.5 x 6",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 225.95905160944585
+    },
+    "H02": {
+      "bounds_mm": [
+        [
+          17.05,
+          -22.1,
+          -10.35
+        ],
+        [
+          42.95,
+          22.1,
+          -2.6500000000000004
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Heater screws M2.5 x 6",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 112.97952580472293
+    },
+    "H03": {
+      "bounds_mm": [
+        [
+          17.05,
+          -22.1,
+          -11.899999999999999
+        ],
+        [
+          42.95,
+          22.1,
+          -2.1999999999999993
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Heater screws M2.5 x 8",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 132.61447988965912
+    },
+    "H04": {
+      "bounds_mm": [
+        [
+          5.25,
+          -35.75,
+          -4.0
+        ],
+        [
+          54.75,
+          35.75,
+          25.3
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Roof screws M3 x 27 effective",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 961.9556705291948
+    },
+    "H05": {
+      "bounds_mm": [
+        [
+          0.25,
+          -42.25,
+          -4.0
+        ],
+        [
+          59.75,
+          42.25,
+          5.0
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Foot screws M3 x 7",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 387.98669271833944
+    },
+    "H06": {
+      "bounds_mm": [
+        [
+          -58.4,
+          -29.45,
+          -24.45
+        ],
+        [
+          -10.199999999999996,
+          29.45,
+          34.45
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Fan M3 x 45 through screws",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 2068.650797794578
+    },
+    "H07": {
+      "bounds_mm": [
+        [
+          60.900000000000006,
+          -35.75,
+          4.25
+        ],
+        [
+          68.9,
+          35.75,
+          19.75
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Rear keeper screws M3 x 6",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 359.7123588360313
+    },
+    "H08L": {
+      "bounds_mm": [
+        [
+          9.25,
+          -46.400000000000006,
+          -5.75
+        ],
+        [
+          50.75,
+          -39.400000000000006,
+          -0.25
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Tray edge screws M3 x 5",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 165.71901247686156
+    },
+    "H08R": {
+      "bounds_mm": [
+        [
+          9.25,
+          39.400000000000006,
+          -5.75
+        ],
+        [
+          50.75,
+          46.400000000000006,
+          -0.25
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Tray edge screws M3 x 5",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 165.71901247686156
+    },
+    "H09": {
+      "bounds_mm": [
+        [
+          -18.0,
+          -28.75,
+          -23.75
+        ],
+        [
+          -13.2,
+          28.75,
+          33.75
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel",
+      "name": "Fan nut and washer proxies",
+      "notes": [],
+      "solid_count": 4,
+      "valid": true,
+      "volume_mm3": 712.5132138341648
+    },
+    "H10L": {
+      "bounds_mm": [
+        [
+          -6.75,
+          -46.400000000000006,
+          -18.75
+        ],
+        [
+          66.75,
+          -36.400000000000006,
+          -13.25
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "End-cap M3 x 8 fastener envelopes",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 208.1305133003238
+    },
+    "H10R": {
+      "bounds_mm": [
+        [
+          -6.75,
+          36.400000000000006,
+          -18.75
+        ],
+        [
+          66.75,
+          46.400000000000006,
+          -13.25
+        ]
+      ],
+      "category": "fastener",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "End-cap M3 x 8 fastener envelopes",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 208.1305133003238
+    },
+    "H11L": {
+      "bounds_mm": [
+        [
+          9.25,
+          -48.400000000000006,
+          -5.75
+        ],
+        [
+          50.75,
+          -39.400000000000006,
+          -0.25
+        ]
+      ],
+      "category": "fixture",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Stand replacement M3 x 7 screws",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 193.99334635916972
+    },
+    "H11R": {
+      "bounds_mm": [
+        [
+          9.25,
+          39.400000000000006,
+          -5.75
+        ],
+        [
+          50.75,
+          48.400000000000006,
+          -0.25
+        ]
+      ],
+      "category": "fixture",
+      "closed": true,
+      "dimensions": [],
+      "material": "steel envelope",
+      "name": "Stand replacement M3 x 7 screws",
+      "notes": [],
+      "solid_count": 2,
+      "valid": true,
+      "volume_mm3": 193.99334635916972
+    },
+    "P01-000": {
+      "bounds_mm": [
+        [
+          -58.4,
+          -46.400000000000006,
+          -28.0
+        ],
+        [
+          69.0,
+          46.400000000000006,
+          35.0000001
+        ]
+      ],
+      "closed": true,
+      "solid_count": 61,
+      "valid": true,
+      "volume_mm3": 178786.43568445038
+    },
+    "P01-001": {
+      "bounds_mm": [
+        [
+          -65.0,
+          -62.0,
+          -59.0
+        ],
+        [
+          85.0,
+          62.0,
+          35.0000001
+        ]
+      ],
+      "closed": true,
+      "solid_count": 64,
+      "valid": true,
+      "volume_mm3": 301400.8401378955
+    },
+    "S01": {
+      "bounds_mm": [
+        [
+          0.0,
+          -30.0,
+          0.0
+        ],
+        [
+          60.0,
+          30.0,
+          21.0
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "SKV606021-AL",
+      "name": "Wakefield skived sink",
+      "notes": [
+        "Nominal catalog and M3 fin proxy; apparent bore and fin corner tool corridors are provisional."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 25445.06809175943
+    },
+    "S02": {
+      "bounds_mm": [
+        [
+          -47.400000000000006,
+          -30.0,
+          -25.0
+        ],
+        [
+          -21.999999999999993,
+          30.0,
+          35.0
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "AFB0612SH-AF00",
+      "name": "Delta axial fan frame",
+      "notes": [
+        "Nominal mounting proxy. The entire bore has rotor reach restrictions."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 27263.702352100372
+    },
+    "S03": {
+      "bounds_mm": [
+        [
+          15.999999999999993,
+          -36.25,
+          -20.85
+        ],
+        [
+          44.00000000000001,
+          36.25,
+          -6.05
+        ]
+      ],
+      "category": "heater",
+      "closed": true,
+      "dimensions": [],
+      "material": "HS50 6R8 J",
+      "name": "Ohmite wirewound heater",
+      "notes": [
+        "Nominal flange and terminal keep-out. Supplier test heatsink conditions govern catalog power."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 12094.266237190826
+    },
+    "S04L": {
+      "bounds_mm": [
+        [
+          43.29999999999999,
+          -23.35000000000001,
+          -15.2
+        ],
+        [
+          53.699999999999996,
+          3.149999999999997,
+          -10.2
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "Sensata 67L060 conservative TO-220 proxy",
+      "name": "TS L switch and pin keep-out",
+      "notes": [
+        "Contains case and insulated pin sweep. Verify bracket outline, pins and exact contact face at M4C."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 1053.3876140340503
+    },
+    "S04R": {
+      "bounds_mm": [
+        [
+          6.300000000000001,
+          -3.149999999999995,
+          -15.2
+        ],
+        [
+          16.700000000000003,
+          23.350000000000005,
+          -10.2
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "Sensata 67L060 conservative TO-220 proxy",
+      "name": "TS R switch and pin keep-out",
+      "notes": [
+        "Contains case and insulated pin sweep. Verify bracket outline, pins and exact contact face at M4C."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 1053.3876140340506
+    },
+    "S05L": {
+      "bounds_mm": [
+        [
+          27.649999999999995,
+          -37.1,
+          -16.85
+        ],
+        [
+          32.349999999999994,
+          -32.25,
+          -13.85
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "Silicone/fiberglass boot proxy",
+      "name": "Insulated terminal envelope",
+      "notes": [
+        "No more than 0.85 mm axial overhang beyond the lug tip. Lead bends go transverse."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 51.74500000000003
+    },
+    "S05R": {
+      "bounds_mm": [
+        [
+          27.65000000000001,
+          32.25,
+          -16.85
+        ],
+        [
+          32.35000000000001,
+          37.099999999999994,
+          -13.85
+        ]
+      ],
+      "category": "commercial",
+      "closed": true,
+      "dimensions": [],
+      "material": "Silicone/fiberglass boot proxy",
+      "name": "Insulated terminal envelope",
+      "notes": [
+        "No more than 0.85 mm axial overhang beyond the lug tip. Lead bends go transverse."
+      ],
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 51.744999999999955
+    }
+  },
+  "required_margin_mm": [
+    1.0,
+    0.0,
+    0.8
+  ],
+  "unit": "mm",
+  "with_fixture_mm": [
+    150.0,
+    124.0,
+    94.0
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "production": {
+    "source_files_matched": 8,
+    "generated_files_matched": 49,
+    "wall_seconds": 23.1,
+    "peak_sampled_rss_mib": 624.5
+  },
+  "publication": {
+    "source_files_matched": 10,
+    "generated_files_matched": 9,
+    "wall_seconds": 4.96,
+    "peak_sampled_rss_mib": 439.66
+  },
+  "Assembly_drawings": {
+    "pages": 3,
+    "text_and_render_check": "passed"
+  },
+  "Manufacturing_drawings": {
+    "pages": 21,
+    "text_and_render_check": "passed"
+  },
+  "M4_build_manual": {
+    "pages": 6,
+    "text_and_render_check": "passed"
+  },
+  "Electrical_drawings": {
+    "pages": 3,
+    "text_and_render_check": "passed"
+  },
+  "M4_technical_report": {
+    "pages": 7,
+    "text_and_render_check": "passed"
+  },
+  "mechanical_nominal": {
+    "step_files": 44,
+    "installed_solids": 61,
+    "with_stand_solids": 64,
+    "envelope_mm": [
+      127.4,
+      92.8,
+      63.0
+    ],
+    "boot_clearance_mm": 6.1
+  },
+  "variant_tip_check": {
+    "nominal_lid_underside_z": 21.6,
+    "changed_lid_underside_z": 21.8
+  },
+  "budget": {
+    "forecast_usd": "149.12",
+    "contingency_usd": "7.00",
+    "status": "conditional"
+  },
+  "synthetic": {
+    "steady_runs": 3,
+    "case_peak_c": 63.8,
+    "status": "software demonstration"
+  }
+}

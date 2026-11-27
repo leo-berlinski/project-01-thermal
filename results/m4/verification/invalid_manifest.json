@@ -1,0 +1,65 @@
+{
+  "action": "full",
+  "allocated_bytes": 1222,
+  "artifacts": {
+    "input.json": "1144870cbec103572280cb5ce67fc3763e6daa19cda821baf7165af04f70289d",
+    "stage.log": "85b1cc58b36f8053aba1f29a645ffe651e246091e66951128c371d7f31ca3da5"
+  },
+  "environment": {
+    "platform": "macOS-26.0-arm64-arm-64bit",
+    "python": "3.12.16",
+    "source_sha256": {
+      "simulation/m2/M2_CRITERIA.md": "1abbec3dab65a3aa6f47aa205d5fa70d01ef46ae9eebc4918e8653fa560e48a1",
+      "simulation/m2/__main__.py": "5fb28fb64aed2095172cd0478986760d793585d89a3e23c4b7c73ef0edec72f0",
+      "simulation/m2/cad.py": "44e047f88b19def81ca285f799e0bd5e8dd68d3e53ac527e0218dba658ed598f",
+      "simulation/m2/common.py": "92384262e01194c0e249d4ba5e731e801c3b50c4d8e1d74e0af32600018795fd",
+      "simulation/m2/config.py": "3467ab58b75ab4fc48a212c3bc25d220284b21da7f9a69e8b346a6ee51f2ce01",
+      "simulation/m2/mesh.py": "074b484d3e410e2c7b916b8868c69c0942afc247600812250403d744fedf4d48",
+      "simulation/m2/plots.py": "943861da628046c3478c3ca6fa061cd84f6557967ea1ad6d191cd7459d1185ef",
+      "simulation/m2/requirements-macos-arm64-py312.txt": "43fcdcfb1323ade23977c85e033025c3d3577c4c71bdb486c6a1789a6f52dba0",
+      "simulation/m2/solver.py": "a02ab2d7c88e03a6d95e9c02b8a36172af1848b8d0e7dcebf5d7d2a00c6bd014"
+    },
+    "tools": {
+      "build123d": "0.13.0",
+      "cadquery-ocp-novtk": "8.0.1.1.0",
+      "gmsh": "4.15.2",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "psutil": "7.2.2",
+      "reportlab": "4.5.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "free_gib_final": 17.321578979492188,
+  "free_gib_initial": 17.321823120117188,
+  "freeze": "requirements-0.4",
+  "run": {
+    "all_group_members_stopped": true,
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "cad.m4",
+      "--config",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m4-final-invalid/input.json",
+      "--output",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m4-final-invalid",
+      "--internal-stage",
+      "full"
+    ],
+    "exit_code": 1,
+    "peak_sampled_aggregate_rss_bytes": 414351360,
+    "reason": "failed",
+    "started_unix_time": 1795755786.474795,
+    "wall_seconds": 2.1049251249060035
+  },
+  "source": {
+    "cad/m4/__init__.py": "870cf141216fc564f0158cc5d2f02ad7f1858ab2e8f07580aa6f57ad8c615cee",
+    "cad/m4/__main__.py": "09dc97f676fbdfd86f545091c322f8eee84e9e26b50e5e09fb49196a5757ae1d",
+    "cad/m4/check.py": "54516f46afbc88701b9f30f292904561402d5d4ed8400285eb6d8aa6fcc8003d",
+    "cad/m4/drawing.py": "dc75d64ca5dcfd30b6dbebba02b5c462a361b697dcf9bba19364c46843edcc1c",
+    "cad/m4/model.py": "47b2a5684747f0f60bcbc98b65dfacf4fa72b2be9e88a2ac79be7289831cb830",
+    "hardware/m4/CRITERIA.md": "9a4d354682ae321f87b5b60db1e346abb545fa1d3c82699095cf5d194ba87d2d",
+    "simulation/m2/cad.py": "44e047f88b19def81ca285f799e0bd5e8dd68d3e53ac527e0218dba658ed598f",
+    "simulation/m3/cad.py": "9504e1f33b3a6e470e2d56352379012d1c8e12b1b8055cf8401c6a6cba4a5bb4"
+  }
+}

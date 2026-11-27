@@ -1,6 +1,6 @@
 # System and workflow architecture
 
-**Revision 0.3 · 2026-11-26 · Active architecture.**
+**Revision 0.4 · 2026-11-26 · Active architecture.**
 
 The director accepted the physical concept from revision 0.1. A single resistive heater surrogate conducts heat through a replaceable interface into a finned exchanger. One low-voltage air mover drives room air through a guarded duct. A removable exchanger supports later geometry studies while keeping the first build simple.
 
@@ -76,3 +76,9 @@ Compare modular instruments and off-the-shelf sensor or controller boards with a
 ## Selected M3 module
 
 The [M3 design](results/m3/README.md) uses a stock 60 mm skived sink and an independently powered 60 mm axial fan, with a 22 mm transition, nominal 0.60 mm tip gap, side seals, perforated guards, a centered underside resistor, spring clamps and a terminal shield. The [M4 handoff](hardware/M3_design_notes.md) defines the usable CAD datums, guarded hardware cutoff and deliberate-reset architecture, separate DC branches, budget and validation measurements. The open installed air distribution and case/joint characteristics determine the quantitative bounds for bench validation.
+
+## M4A through M6 interfaces
+
+M4A qualifies digital geometry, drawings, electrical logic and synthetic reduction. M4B gates checkout and site access. M4C disposes of incoming geometry before a drawing is authorized for fabrication. M5 is the first stage for physical commissioning and protective tests under director-approved procedures. M6 retains independent cold starts and held-out thermal validation. Refer to the [M4 release checklist](hardware/m4/RELEASE.md).
+
+Rev A clamps the stock base and transverse HS50 heater to a 6 mm spreader. The fixed module nominal envelope is measured without the detachable test support. The heater and fan/control use separate isolated current-limited DC domains. Two NC thermostats remove both hardwired latch feeds and separate series relays interrupt heater power. Acquisition is independent of protection. See the [electrical definition](hardware/m4/ELECTRICAL.md) and [test sequence](hardware/m4/COMMISSIONING.md).

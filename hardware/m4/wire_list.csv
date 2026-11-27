@@ -1,0 +1,52 @@
+net,point_a,point_b,conductor,notes
+H_IN,JH+,F1-IN,20 red,Isolated source limited to 12.00 V and 2.10 A
+H_FUSED,F1-OUT,S1H-COM,20 red,Keep separate from F branch
+H_PERMIT,S1H-NO,KA-4,20 red,Switched heater branch
+H_PERMIT,S1H-NO,R1-1,22 orange,Monitor feed
+H_MID,KA-3,KB-4,20 red,First NO to second NO
+H_LOAD,KB-3,S03+,20 red,Use separate skinny Kelvin to isolated voltmeter
+H_RET,S03-,JH-,20 black,Optional qualified low-burden shunt in series
+MON_R,R1-2,DZ1-K,22 orange,3.3 V reverse Zener
+MON_LED,DZ1-A,U1-1,22 orange,Opto LED anode
+MON_LED,U1-1,DR1-K,22 orange,Reverse LED clamp
+H_RET,U1-2,DR1-A,22 black,Opto LED cathode
+H_RET,U1-2,JH-,22 black,No F-return connection
+F_IN,JF+,F2-IN,20 red,Fixed fan supply 12.00 V and 0.75 A
+F_FUSED,F2-OUT,FAN+,22 red,Fan separate from control
+F_FUSED,F2-OUT,S1F-COM,22 red,Control disconnect pole
+F_RET,FAN-,JF-,22 black,Black isolated F rail
+F_SW,S1F-NO,Q1-S,22 red,Physical P-channel source
+F_SW,Q1-S,R2-1,22 red,Gate pull-up
+CTL_GATE,Q1-G,R2-2,22 orange,Normally off
+CTL_GATE,Q1-G,U1-4,22 orange,Opto collector
+F_RET,U1-3,JF-,22 black,Opto emitter
+CTL,Q1-D,TSA-IN,22 purple,Outbound first isolated sleeve
+TS_MID,TSA-OUT,TSB-IN,22 white,Series phase between sensors
+SAFE,TSB-OUT,SA-COM,22 grey,Return in separate sleeve and entry from CTL
+SAFE,SA-COM,EA-4,22 purple,Eligibility seal supply
+SAFE,SA-COM,KA-5,22 purple,Heater auxiliary seal supply
+A_ELIG,SA-NC,EA-1,22 purple,Released switch starts eligibility
+A_ELIG,EA-3,EA-1,22 purple,Eligibility NO hold
+A_CMD,SA-NO,EA-5,22 purple,Energized eligibility permits pressed reset
+A_COIL,EA-6,KA-1,22 purple,Pressed reset from eligibility
+A_COIL,KA-6,KA-1,22 purple,Heater NO contact hold
+F_RET,EA-8,JF-,22 black,Eligibility coil return
+F_RET,KA-8,JF-,22 black,Power coil return
+A_ELIG,D1-K,EA-1,component lead,Eligibility coil positive
+F_RET,D1-A,EA-8,component lead,Eligibility coil negative
+A_COIL,D2-K,KA-1,component lead,Power coil positive
+F_RET,D2-A,KA-8,component lead,Power coil negative
+SAFE,SA-COM,SB-COM,22 grey,Common series thermostats feed channel B
+SAFE,SB-COM,EB-4,22 grey,Eligibility seal supply
+SAFE,SA-COM,KB-5,22 grey,Heater auxiliary seal supply
+B_ELIG,SB-NC,EB-1,22 grey,Released switch starts eligibility
+B_ELIG,EB-3,EB-1,22 grey,Eligibility NO hold
+B_CMD,SB-NO,EB-5,22 grey,Energized eligibility permits pressed reset
+B_COIL,EB-6,KB-1,22 grey,Pressed reset from eligibility
+B_COIL,KB-6,KB-1,22 grey,Heater NO contact hold
+F_RET,EB-8,JF-,22 black,Eligibility coil return
+F_RET,KB-8,JF-,22 black,Power coil return
+B_ELIG,D3-K,EB-1,component lead,Eligibility coil positive
+F_RET,D3-A,EB-8,component lead,Eligibility coil negative
+B_COIL,D4-K,KB-1,component lead,Power coil positive
+F_RET,D4-A,KB-8,component lead,Power coil negative

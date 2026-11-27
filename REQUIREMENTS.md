@@ -1,6 +1,6 @@
 # Requirements
 
-**Revision 0.3 · 2026-11-26 · Active baseline.** The M3 director brief authorizes minimum sufficient model fidelity. Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
+**Revision 0.4 · 2026-11-26 · Active baseline.** The M3 director brief authorizes minimum sufficient model fidelity. Project 01 must deliver both a functional benchtop cooling demonstrator and a documented, reusable method for substantially autonomous engineering. The [0.1 archive](history/M0-0.1.md) preserves the original requirements and criteria. The [change log](DECISIONS.md#baseline-revisions) explains the revisions. Evidence IDs refer to [VERIFICATION.md](VERIFICATION.md).
 
 ## Hard constraints
 
@@ -27,7 +27,7 @@ Use documented room-air conditions and a recorded orientation and fan command. T
 | --- | --- | --- | --- |
 | SYS-01 | Sustain a design-point heater load targeting 20 W and a lower load targeting 10 W at the same reference fan setting. Use expanded intervals inside 18–22 W and 9–11 W, respectively. Evaluate performance and prediction at the measured power of each run. | V-01 | M6 |
 | SYS-02 | At the two independent design-point starts, operate with exchanger inlet in the 20–30 °C window and meet `T_s ≤ 70 °C` and `Rθ ≤ 2.00 K/W` on each valid run. The temperature claim applies at the observed inlet and power, with the uncertainty rules in the verification plan. | V-02 | M6 |
-| SYS-03 | Fit within a 120 × 100 × 65 mm operating envelope, including fixed mounts and guards. Loose leads, external supply and detachable test fixtures are outside the envelope. | V-03 | M5 |
+| SYS-03 | Fit within a 130 × 100 × 65 mm operating envelope, including fixed mounts and guards. Loose leads, external supply and detachable test fixtures are outside the envelope. | V-03 | M5 |
 | SYS-04 | Use a current-limited DC supply with nominal input at or below 12 V and enforce the documented component operating limits. At the reference setting demonstrate fan and drive power ≤5 W by one separate electrical measurement during characterization. | V-04 | M5/M6 |
 | SYS-05 | Inspect the protection and guarding required by HC-03. Under an approved safe trip demonstration, show that actual heater power is interrupted and remains off until deliberate reset, independent of the acquisition or control software. Set the abort and peak limits from the hazard review. The proposed initial source peak limit is 80 °C or lower if required by component ratings or exposure. | V-05 | M4/M5 |
 | SYS-06 | Show an under-$150 total incremental physical cost forecast including contingency and an under-$150 final ledger, as required by HC-01. | V-06 | M4/M7 |
@@ -49,11 +49,17 @@ Secondary measurements are outlet temperature, tachometer speed, differential pr
 | ENG-06 | Reproduce the selected numerical case, benchmark summaries, and bench plots from versioned inputs. Release the scientific report, manufacturing and operating manual, methodology assessment, and evidence-indexed as-built package in [DELIVERABLES.md](DELIVERABLES.md). | V-15 | M7 |
 | ENG-07 | Deliver a small set of documented CLI commands that takes versioned parameters through geometry generation and checks, mesh, analytical and numerical execution, extraction, requirements evaluation, logs, plots, and structured reporting. Demonstrate unattended regeneration and traceable failure handling on a representative nominal case, a parameter variant, and invalid input. | V-16 | M1–M4/M7 |
 
+M4 adopted the documented longitudinal-envelope and staged-release revision before detailed evaluation. See the [0.3 archive](history/M3-0.3-M4-change.md) and [M4A criteria](hardware/m4/CRITERIA.md).
+
 ## M1 and M2 evidence disposition
 
 ENG-01 is satisfied by the [M1 analytical package](results/README.md) under V-10. The M1 contribution to ENG-07 is complete. The [decision log](DECISIONS.md#m1-execution) records retaining the 0.2 criteria based on nominal feasibility and adverse-case findings. Later ENG-04 screening and confirmation, V-14 validation, and the SYS acceptance gates retain their existing criteria.
 
 The [M2 package](results/m2/README.md) satisfies the generic CAD demonstration for V-11 and the planar benchmark stage of ENG-03/V-12. It extends ENG-07/V-16 with verified nominal, variant, invalid-input and recovery runs. ENG-02 release documentation remains M4 work. M3 applies revision 0.3 decision-specific verification to the actual design. The [M2 benchmark change record](DECISIONS.md#m2-execution) preserves the original inlet trial and revised frozen conditions. M2 retained the revision 0.2 thresholds for its qualification.
+
+## M4 evidence disposition
+
+The [provisional Rev A package](results/m4/README.md) and [independent verification](reviews/m4_verification.md) pass the M4A digital portions of ENG-02 and ENG-07, including nominal CAD correspondence, the parameter variant, invalid-input rejection and bench software replay. ENG-02 manufacturing authorization follows incoming inspection and final interface release at M4C. The exact landed V-06 forecast is due at M4B, and the physical evidence and held-out validation gates retain their listed criteria.
 
 ## Delegated implementation decisions
 

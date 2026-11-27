@@ -1,0 +1,41 @@
+{
+  "files": {
+    "Electrical_drawings.pdf": "1473b2eba04b4a4401bd7ecce6b83efeee88917fa80ef40918bf5503aa91622d",
+    "M4_build_manual.pdf": "e6f317a24eaf3183d6a599c771ea315d5cfc8f8de4a2faf147260a951d7a362c",
+    "M4_technical_report.pdf": "812dbd725f4f65caa4d9e6632eeeeffee31ad418d1f6f988680879e75bc82241",
+    "bench_fit.json": "1e61285567a07f8d3054a5927dec75cf815ff650c5c52d26cc0ea6833aabe437",
+    "bench_step/E02-body.step": "3fe2368fbbbe86b7925bfca5787d7e64c0123e35fb1734ea7ab664cb26b02a76",
+    "bench_step/E02-lid.step": "0e1ca6699c3a8c0d23c35c4afce1cebf82b44f65f0575e9f8f726c1180c970b2",
+    "bench_step/E03.step": "3a3c3cac87394fca12b84cd121f582f21c95c03eef06c832aed817815eb79d52",
+    "bench_step/P01-E00.step": "bf762714ad3697813621d7e5d7b009ae1771515375e4ccc737dbd143631fad1d",
+    "stage.log": "f3388a0437793c7344f1fc36bdb8dd1924804883ab44c9462ef16136650d7b8f"
+  },
+  "run": {
+    "all_group_members_stopped": true,
+    "command": [
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/.venv-m2/bin/python",
+      "-m",
+      "hardware.m4.publication",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m4/production",
+      "/Users/leonardoberlinski/Engineering/project-01-thermal/results/m4/publication",
+      "--internal-stage"
+    ],
+    "exit_code": 0,
+    "peak_sampled_aggregate_rss_bytes": 461012992,
+    "reason": "completed",
+    "started_unix_time": 1795755725.717974,
+    "wall_seconds": 4.9606525839772075
+  },
+  "source": {
+    "hardware/m4/COMMISSIONING.md": "154a13517cf24cd2fa6666983ccde0a9c2c68daf95c9688cb717d59207fec2cd",
+    "hardware/m4/ELECTRICAL.md": "bb7ba1a7b90813c7756631e4a4664d0604a1e13e4edd4ffc0818d91a43e81b44",
+    "hardware/m4/MANUFACTURING.md": "e02060bb7049942df5e8836b986106bd1a6489225763f652526801b1e16aa6e4",
+    "hardware/m4/bench.py": "500975d2764ad67fc3c4af26739997fe3ae00e64fcff107a9d2c9c7c131ddb62",
+    "hardware/m4/bom.csv": "29d9fa1a19eb4c9d8220e61c9f3da19e9f546d6a7b54bac4a2b88e94c0327adc",
+    "hardware/m4/publication.py": "6c06d90d1a71d91fc4fee5157f51f04dd3c8444cef69eb0f8ddb724f5e4c67a8",
+    "hardware/m4/schematic.py": "62123b26e7ea21d4ac795cf3fb3553a440f248d6af26487291a11fdb4642a3c1",
+    "hardware/m4/wire_list.csv": "7075b27c4bee65269300801ce5f3ec0c3e6bf7f35bb0e3b7e784fd20fe473822",
+    "results/m4/production/manifest.json": "661d6c09512a67f4fad68f62594fc82079839f5c76b1a79455b5235772cd6eee",
+    "results/m4/thermal_sensitivity.json": "298e22bca9caa3252e9a7309b1125d33f3b0a07bf340c1e6fda456551d394bab"
+  }
+}

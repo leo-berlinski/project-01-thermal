@@ -1,0 +1,84 @@
+{
+  "excluded": [
+    "actual molded bosses",
+    "lead bends and strain grips",
+    "copper electrical wiring",
+    "fastener styles and insulation materials"
+  ],
+  "interferences": [],
+  "records": {
+    "E02-body": {
+      "bounds_mm": [
+        [
+          -8.881784197001252e-16,
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          65.0,
+          37.8
+        ]
+      ],
+      "closed": true,
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 41117.0761403406
+    },
+    "E02-lid": {
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          37.8
+        ],
+        [
+          120.0,
+          65.0,
+          39.8
+        ]
+      ],
+      "closed": true,
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 14828.327385274208
+    },
+    "E03": {
+      "bounds_mm": [
+        [
+          8.0,
+          6.5,
+          5.8
+        ],
+        [
+          112.0,
+          58.5,
+          7.4
+        ]
+      ],
+      "closed": true,
+      "solid_count": 1,
+      "valid": true,
+      "volume_mm3": 8598.060889603858
+    },
+    "P01-E00": {
+      "bounds_mm": [
+        [
+          -8.881784197001252e-16,
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          65.0,
+          39.8
+        ]
+      ],
+      "closed": true,
+      "solid_count": 13,
+      "valid": true,
+      "volume_mm3": 124351.06441521867
+    }
+  },
+  "status": "M4C provisional; external enclosure and vendor keep-outs are nominal"
+}

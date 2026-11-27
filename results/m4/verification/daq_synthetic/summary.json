@@ -1,0 +1,176 @@
+{
+  "calibration_sha256": "3dadcadd5d15ec5b3ffa3570c19e7889ab8d35ae0dfbd29cf373128b56e16803",
+  "campaign_sha256": "eb1eeaa27487013be8de9b6875726bfb362538129672a81771b468ebb7b236f4",
+  "evidence_class": "synthetic",
+  "excluded_attempts": [],
+  "predictions_sha256": "c65cabbbc9398ab9cbaeef426028cc5cbad86d9f0e561d013856502012791920",
+  "repeatability": {
+    "difference_k_w": 0.009110902352695627,
+    "investigate": false,
+    "u_difference_k_w": 0.0983482886307764
+  },
+  "runs": [
+    {
+      "apparent_k_w": 1.18711811978643,
+      "base_c": 49.005,
+      "case_c": 51.005,
+      "case_slope_k_min": 0.0019999999999998053,
+      "checks": {
+        "case_ceiling": "pass",
+        "inlet_band": "pass",
+        "power_band": "pass",
+        "resistance_ceiling": "pass",
+        "uncertainty_capability": "pass"
+      },
+      "dp_pa": 52.0,
+      "fan_power_check": "pass",
+      "fan_rpm": 4620.0,
+      "fan_w": 3.144,
+      "heater_w": 19.8000515772,
+      "id": "SYN-HIGH-01",
+      "inlet_c": 27.5,
+      "inlet_slope_k_min": 0.0,
+      "invalid_reasons": [],
+      "model_comparisons": {
+        "analytical": {
+          "boundary_provenance": "synthetic pre-generated boundary",
+          "case": "pass",
+          "error_half_width_k": 2.0567429423203,
+          "flow_evidence": "synthetic independent input fixture",
+          "predicted_rise_k": [
+            23.2,
+            24.400000000000002
+          ],
+          "signed_error_k": 0.29499999999999815,
+          "tolerance_k": 4.7010000000000005
+        },
+        "numerical": {
+          "boundary_provenance": "synthetic pre-generated boundary",
+          "case": "pass",
+          "error_half_width_k": 2.0567429423203,
+          "flow_evidence": "synthetic independent input fixture",
+          "predicted_rise_k": [
+            22.7,
+            23.900000000000002
+          ],
+          "signed_error_k": -0.20500000000000185,
+          "tolerance_k": 4.7010000000000005
+        }
+      },
+      "outlet_c": 30.5,
+      "points": 6,
+      "rise_k": 23.505000000000003,
+      "role": "held-high",
+      "steady_s": [
+        300,
+        600
+      ],
+      "u_apparent_k_w": 0.06966444785181289,
+      "u_case_k": 1.02,
+      "u_fan_w": 0.2642993677177454,
+      "u_heater_w": 0.44941622453629515,
+      "u_inlet_k": 0.76,
+      "u_rise_k": 1.2720062892926276,
+      "valid": true
+    },
+    {
+      "apparent_k_w": 1.1962290221391256,
+      "base_c": 49.505,
+      "case_c": 51.505,
+      "case_slope_k_min": 0.0019999999999998053,
+      "checks": {
+        "case_ceiling": "pass",
+        "inlet_band": "pass",
+        "power_band": "pass",
+        "resistance_ceiling": "pass",
+        "uncertainty_capability": "pass"
+      },
+      "dp_pa": 52.0,
+      "fan_power_check": "pass",
+      "fan_rpm": 4620.0,
+      "fan_w": 3.144,
+      "heater_w": 19.9000354944,
+      "id": "SYN-HIGH-02",
+      "inlet_c": 27.7,
+      "inlet_slope_k_min": 0.0,
+      "invalid_reasons": [],
+      "outlet_c": 30.7,
+      "points": 6,
+      "rise_k": 23.805000000000003,
+      "role": "repeat-high",
+      "steady_s": [
+        300,
+        600
+      ],
+      "u_apparent_k_w": 0.06942082239576641,
+      "u_case_k": 1.02,
+      "u_fan_w": 0.2642993677177454,
+      "u_heater_w": 0.45054944683097153,
+      "u_inlet_k": 0.76,
+      "u_rise_k": 1.2720062892926276,
+      "valid": true
+    },
+    {
+      "apparent_k_w": 1.1604978805479056,
+      "base_c": 37.205,
+      "case_c": 39.205,
+      "case_slope_k_min": 0.0019999999999998053,
+      "checks": {
+        "inlet_band": "pass",
+        "power_band": "pass",
+        "uncertainty_capability": "pass"
+      },
+      "dp_pa": 52.0,
+      "fan_power_check": "pass",
+      "fan_rpm": 4620.0,
+      "fan_w": 3.144,
+      "heater_w": 10.0000182633,
+      "id": "SYN-LOW-01",
+      "inlet_c": 27.6,
+      "inlet_slope_k_min": 0.0,
+      "invalid_reasons": [],
+      "model_comparisons": {
+        "analytical": {
+          "boundary_provenance": "synthetic pre-generated boundary",
+          "case": "pass",
+          "error_half_width_k": 2.056742942320298,
+          "flow_evidence": "synthetic independent input fixture",
+          "predicted_rise_k": [
+            11.300000000000002,
+            12.500000000000002
+          ],
+          "signed_error_k": 0.29500000000000526,
+          "tolerance_k": 4.0
+        },
+        "numerical": {
+          "boundary_provenance": "synthetic pre-generated boundary",
+          "case": "pass",
+          "error_half_width_k": 2.056742942320298,
+          "flow_evidence": "synthetic independent input fixture",
+          "predicted_rise_k": [
+            10.800000000000002,
+            12.000000000000002
+          ],
+          "signed_error_k": -0.20499999999999474,
+          "tolerance_k": 4.0
+        }
+      },
+      "outlet_c": 30.6,
+      "points": 6,
+      "rise_k": 11.604999999999997,
+      "role": "held-low",
+      "steady_s": [
+        300,
+        600
+      ],
+      "u_apparent_k_w": 0.13249047657492055,
+      "u_case_k": 1.02,
+      "u_fan_w": 0.2642993677177454,
+      "u_heater_w": 0.3193860203124701,
+      "u_inlet_k": 0.76,
+      "u_rise_k": 1.2720062892926276,
+      "valid": true
+    }
+  ],
+  "sample_sha256": "2ec68eeee671c8ae35f06132619361d697ea67b79fade6b88465016d09d66b01"
+}

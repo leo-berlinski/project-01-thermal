@@ -1,6 +1,6 @@
 # Verification and validation plan
 
-**Revision 0.3 · 2026-11-26 · Active baseline.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
+**Revision 0.4 · 2026-11-26 · Active baseline.** The [0.1 plan](history/M0-0.1.md#verification-and-validation-plan) remains available for historical comparison. Before evaluating a design or collecting acceptance data, record the active requirements revision, configuration, thresholds, methods, conditions, and validity rules.
 
 ## Evidence matrix
 
@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | V-01 | SYS-01 | Test. Record electrical power at the heater terminals and its uncertainty against the two load windows. |
 | V-02 | SYS-02 | Test. Record both independent design-point runs, inlet and source conditions, temperature rise, heater power, apparent resistance, and guarded pass/fail results. |
-| V-03 | SYS-03 | Inspection. Measure the installed envelope and record the as-built revision and instruments. |
+| V-03 | SYS-03 | Inspection. Measure the installed 130 × 100 × 65 mm envelope including fixed hardware and record the as-built revision and instruments. |
 | V-04 | SYS-04 | Inspection and test. Record supply settings, ratings, and current limiting. Measure fan and drive electrical power once at the reference setting. |
 | V-05 | SYS-05 | Inspection and authorized commissioning. Check guards, ratings, current and overcurrent protection, the manual disconnect, independent cutoff, actual power interruption and deliberate reset. Record the observed trip/peak against the approved limits with appropriate independent instrumentation. |
 | V-06 | SYS-06 | Review. Retain the costed BOM, forecast including contingency, and actual ledger or receipts. |
@@ -67,3 +67,7 @@ The director's cold-cache replay exposed a V-16 diagnostic defect. The [M1 follo
 The [frozen M2 criteria](simulation/m2/M2_CRITERIA.md) specify the benchmark boundary conditions and engineering checks used on two generic coupons. The [original condition](simulation/m2/M2_CRITERIA_INITIAL.md) and its exploratory result remain available. Both production inputs passed the native V-11 demonstration, V-12 planar numerical benchmarks and the M2 V-16 workflow checks. The [independent verification](reviews/m2_verification.md) inspected actual solids, drawings, MSH connectivity and output fields, compared a separate continuous finite-element solution, and verified replay and recovery. See [the retained run artifacts](results/m2/README.md).
 
 The fully developed model imposes a cross-sectionally invariant velocity and fluid properties. The resulting equal inlet and outlet mass rates are a structural consistency check. M3 uses a 3D solid and channel-energy solution with separate hydraulic estimates. The [M3 criteria](simulation/m3/M3_CRITERIA.md) define the applicable convergence, benchmarks and conservation checks. A future general CFD case requires its own verification.
+
+## M4 implementation and physical gating
+
+See the [frozen digital criteria](hardware/m4/CRITERIA.md), [independent M4 review](reviews/m4_verification.md) and [artifact and evidence index](results/m4/README.md). M4A digital CAD and protection logic outcomes support V-03, V-05, V-11 and V-16 within their stated scope. V-06 checkout and equipment access are M4B work. Incoming hardware fit and drawing revision release belong to M4C. Physical guard reach, rotor clearance, measured flow, as-built envelope, sensor lag, actual interruption and switch-out peak remain V-03 through V-08 evidence at M5 under separate approval. Held-out acceptance and model comparisons remain M6 work.

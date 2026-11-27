@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/__main__.py", line 120, in <module>
+    main()
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/__main__.py", line 86, in main
+    stage(args.config, args.output, args.internal_stage)
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/__main__.py", line 27, in stage
+    revision, parts, installed, fixture = make_parts(data)
+                                          ^^^^^^^^^^^^^^^^
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/model.py", line 70, in make_parts
+    raise ValueError("M4 fit parameters outside detailed-design limits")
+ValueError: M4 fit parameters outside detailed-design limits

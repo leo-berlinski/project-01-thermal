@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/__main__.py", line 120, in <module>
+    main()
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/cad/m4/__main__.py", line 115, in main
+    require(run["reason"] == "completed", f"Generation {run['reason']}; inspect {log}")
+  File "/Users/leonardoberlinski/Engineering/project-01-thermal/simulation/m2/common.py", line 21, in require
+    raise ValueError(message)
+ValueError: Generation failed; inspect /Users/leonardoberlinski/Engineering/project-01-thermal/.m2-work/m4-final-invalid/stage.log
+failed: .m2-work/m4-final-invalid

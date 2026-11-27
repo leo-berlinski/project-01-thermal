@@ -4,6 +4,8 @@ Project 01 has two equal objectives. Build and characterize a low-voltage aerosp
 
 ## Start here
 
+**M4 detailed build package** · [Engineering outputs and reproduction](results/m4/README.md) · [Director release and equipment checklist](hardware/m4/RELEASE.md).
+
 | File | Purpose |
 | --- | --- |
 | [STATUS.md](STATUS.md) | Active revision, evidence, blockers, and next actionable task |

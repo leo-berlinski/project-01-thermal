@@ -1,0 +1,99 @@
+{
+  "evidence_type": "numerical rotation sensitivity plus engineering series estimates",
+  "m3_models": "Retained flow and thermal closures, same frozen grids, inlet and selected stock",
+  "scope": "Isolates footprint orientation only at historic M3 flow estimates. Added plate/contact are not in the coupled solver. Changed fan center, mesh, seals, joint and measured conditions require physical evidence.",
+  "cases": [
+    {
+      "scenario": "nominal",
+      "footprint": "longitudinal_m3",
+      "footprint_xy_mm": [
+        40.0,
+        20.0
+      ],
+      "load_w": 20,
+      "inlet_c": 30,
+      "core_flow_l_s": 3.574763201169399,
+      "pre_plate_case_c": 48.66752868272373,
+      "plate_plus_second_joint_model_k_w": [
+        0.09213240186294079,
+        0.25741017964071855
+      ],
+      "scenarios_case_c": [
+        50.510176719982546,
+        53.815732275538096
+      ],
+      "fine_pair_change_fraction": 0.0049852537151614485,
+      "relative_energy_defect": 7.714540117831347e-12,
+      "relative_airflow_defect": 2.4263473947160104e-16
+    },
+    {
+      "scenario": "nominal",
+      "footprint": "transverse_m4",
+      "footprint_xy_mm": [
+        20.0,
+        40.0
+      ],
+      "load_w": 20,
+      "inlet_c": 30,
+      "core_flow_l_s": 3.574763201169399,
+      "pre_plate_case_c": 48.35959540492768,
+      "plate_plus_second_joint_model_k_w": [
+        0.09213240186294079,
+        0.25741017964071855
+      ],
+      "scenarios_case_c": [
+        50.2022434421865,
+        53.50779899774205
+      ],
+      "fine_pair_change_fraction": 0.004637109325435821,
+      "relative_energy_defect": 7.765699194806075e-12,
+      "relative_airflow_defect": 2.4263473947160104e-16
+    },
+    {
+      "scenario": "combined_adverse",
+      "footprint": "longitudinal_m3",
+      "footprint_xy_mm": [
+        40.0,
+        20.0
+      ],
+      "load_w": 22,
+      "inlet_c": 30,
+      "core_flow_l_s": 2.0240943056309133,
+      "pre_plate_case_c": 70.9606685961252,
+      "plate_plus_second_joint_model_k_w": [
+        0.09213240186294079,
+        0.25741017964071855
+      ],
+      "scenarios_case_c": [
+        72.9875814371099,
+        76.62369254822102
+      ],
+      "fine_pair_change_fraction": 0.0046198002749782896,
+      "relative_energy_defect": 5.031934465064709e-12,
+      "relative_airflow_defect": 0.0
+    },
+    {
+      "scenario": "combined_adverse",
+      "footprint": "transverse_m4",
+      "footprint_xy_mm": [
+        20.0,
+        40.0
+      ],
+      "load_w": 22,
+      "inlet_c": 30,
+      "core_flow_l_s": 2.0240943056309133,
+      "pre_plate_case_c": 70.01142886878522,
+      "plate_plus_second_joint_model_k_w": [
+        0.09213240186294079,
+        0.25741017964071855
+      ],
+      "scenarios_case_c": [
+        72.03834170976991,
+        75.67445282088103
+      ],
+      "fine_pair_change_fraction": 0.004373651758358308,
+      "relative_energy_defect": 4.947638258685898e-12,
+      "relative_airflow_defect": 0.0
+    }
+  ]
+}

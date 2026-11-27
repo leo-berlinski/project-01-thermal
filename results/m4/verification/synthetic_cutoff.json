@@ -1,0 +1,12 @@
+{
+  "evidence_class": "synthetic",
+  "maximum_record_gap_s": 0.10000000000000142,
+  "observed_off_s": 5.0,
+  "observed_peak_c": 63.8,
+  "peak_screen": "pass",
+  "peak_time_s": 8.0,
+  "remained_off_in_trace": true,
+  "run_id": "SYN-TRIP-01",
+  "sample_sha256": "f8ca9dfc2f480a8a1f26d6c5e1dbbfa4902580a8bb34481fb183f230f34eebe7",
+  "u_peak_k": 1.3
+}

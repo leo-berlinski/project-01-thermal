@@ -1,0 +1,49 @@
+{
+  "evidence_class": "synthetic",
+  "freeze_id": "SYNTHETIC-M4-A",
+  "runs": {
+    "SYN-HIGH-01": {
+      "analytical": {
+        "rise_k": [
+          23.2,
+          24.400000000000002
+        ],
+        "u_prediction_k": 0.71,
+        "flow_evidence": "synthetic independent input fixture",
+        "boundary_provenance": "synthetic pre-generated boundary"
+      },
+      "numerical": {
+        "rise_k": [
+          22.7,
+          23.900000000000002
+        ],
+        "u_prediction_k": 0.71,
+        "flow_evidence": "synthetic independent input fixture",
+        "boundary_provenance": "synthetic pre-generated boundary"
+      }
+    },
+    "SYN-LOW-01": {
+      "analytical": {
+        "rise_k": [
+          11.300000000000002,
+          12.500000000000002
+        ],
+        "u_prediction_k": 0.71,
+        "flow_evidence": "synthetic independent input fixture",
+        "boundary_provenance": "synthetic pre-generated boundary"
+      },
+      "numerical": {
+        "rise_k": [
+          10.800000000000002,
+          12.000000000000002
+        ],
+        "u_prediction_k": 0.71,
+        "flow_evidence": "synthetic independent input fixture",
+        "boundary_provenance": "synthetic pre-generated boundary"
+      }
+    }
+  },
+  "training_run_ids": [
+    "SYN-CAL-01"
+  ]
+}

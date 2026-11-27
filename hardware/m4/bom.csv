@@ -1,0 +1,38 @@
+group,id,description,manufacturer,mfr_part,quantity,order_min,unit_usd,basis,availability_or_dependency,source
+Purchased,S01,60 mm skived aluminum heatsink,Wakefield Thermal,SKV606021-AL,1,1,11.04,public distributor snapshot,26 indexed,https://www.digikey.com/en/products/detail/wakefield-thermal-solutions/SKV606021-AL/10108372
+Purchased,S02,60 mm axial 12 V fan,Delta,AFB0612SH-AF00,1,1,18.51,public distributor snapshot,381 indexed plus floor stock,https://www.digikey.com/en/products/detail/delta-electronics/AFB0612SH-AF00/1014365
+Purchased,S03,6.8 ohm 50 W chassis resistor,Ohmite,HS50 6R8 J,1,1,8.01,public distributor snapshot,1064 indexed,https://www.digikey.com/en/products/detail/ohmite/HS50-6R8-J/5307904
+Purchased,TSA/TSB,Normally closed 60 C pilot thermostats,Sensata Airpax,67L060,2,1,7.65,public distributor snapshot,1599 indexed,https://www.digikey.com/en/products/detail/sensata-airpax/67L060/1631971
+Purchased,EA/EB/KA/KB,12 V 2 Form A relays,Aratas,G2R-2A DC12,4,1,5.85,public distributor snapshot,3850 indexed single-unit listing,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G2R-2A-DC12/368797
+Purchased,S1,DPST direct DC manual disconnect,ZF,KDH3ANA1BBB,1,1,4.41,public distributor snapshot,2961 indexed,https://www.digikey.com/en/products/detail/zf-electronics/KDH3ANA1BBB/2027287
+Purchased,SA/SB,SPDT spring return reset toggles,E-Switch,100SP2T1B1M2QEH,2,1,3.50,public distributor snapshot,1019 indexed,https://www.digikey.com/en/products/detail/e-switch/100SP2T1B1M2QEH/1803215
+Purchased,F1,DC heater fuse 3.15 A 5x20,Schurter,0034.2521,1,1,2.18,public distributor snapshot,473 indexed,https://www.digikey.com/en/products/detail/schurter-inc/0034-2521/640091
+Purchased,F2,DC fan/control fuse 1 A 5x20,Schurter,0034.2516,1,1,1.99,public distributor snapshot,3319 indexed,https://www.digikey.com/en/products/detail/schurter-inc/0034-2516/639872
+Purchased,FH1/FH2,5x20 enclosed-box fuse holders,Schurter,0031.8201.G,2,1,1.74,public distributor snapshot,1220 indexed,https://www.digikey.com/en/products/detail/schurter-inc/0031-8201-G/21258836
+Purchased,Q1,60 V P-channel MOSFET,UMW,FQP27P06,1,1,1.76,public distributor snapshot,2717 indexed; confirm G/D/S and diode on actual part,https://www.digikey.com/en/products/detail/umw/FQP27P06/24890186
+Purchased,U1,Phototransistor optocoupler CTR bin C,Lite-On,LTV-817-C,1,1,0.41,public distributor snapshot,5896 indexed,https://www.digikey.com/en/products/detail/liteon/LTV-817-C/3199511
+Purchased,D1-D4,Coil clamp rectifiers,Diotec,1N4007,4,1,0.14,public distributor snapshot,484575 indexed cut tape,https://www.digikey.com/en/products/detail/diotec-semiconductor/1N4007/18833652
+Purchased,DR1,Opto reverse clamp,onsemi,1N4148TR,1,1,0.10,public distributor snapshot,confirm exact distributor unit MOQ,https://www.onsemi.com/pdf/datasheet/1n914-d.pdf
+Purchased,DZ1,3.3 V 1 W Zener,onsemi,1N4728ATR,1,1,0.28,public distributor snapshot,confirm exact taped order variant and MOQ,https://www.digikey.com/en/products/detail/onsemi/1N4728ATR/1992214
+Purchased,R1,390 ohm 0.5 W resistor,Yageo,MFR50SFTE52-390R,1,1,0.10,public distributor snapshot,6525 indexed cut tape,https://www.digikey.com/en/products/detail/yageo/MFR50SFTE52-390R/9151450
+Purchased,R2,22 kohm 0.25 W resistor,Yageo,MFR-25FRF52-22K,1,1,0.10,public distributor snapshot,cut tape MOQ 1,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-22K/9138943
+Borrowed,E02,Existing 120 x 65 x 40 covered plastic bench box,Hammond,1591CSBK or fit-qualified site box,1,,0.00,unconfirmed zero-cost inventory,required for base forecast; new Hammond $7.32 MOQ 1 is over cap,https://www.digikey.com/en/products/detail/hammond-manufacturing/1591CSBK/130869
+Custom stock,A01,6061-T6 offcut 6x90x65 plus tap coupon,local metals stock,cut piece,1,1,4.00,unconfirmed shop offcut quote cap,not costed as full retail bar,
+Custom stock,A04/A06/A09/A10/A11/A13,5052-H32 offcuts 1.2 and 1.5 and 2 mm,local metals stock,sheet pack by cut area,1,1,4.75,unconfirmed shop offcut quote cap,allow at least 160x200 at 1.2 mm and 160x120 at 1.4-1.5 mm and 100x80 at 2 mm,
+Custom stock,A02/A03/A05/A07,ASA cold-side printed parts,Prusa Polymers,Prusament ASA unfilled,1,1,3.00,unconfirmed paid filament quota,up to 200 g with brim/support minimum shared spool and no printer fee,https://prusament.com/materials/prusament-asa/
+Custom stock,A08I/O,304 wire cloth 6 mesh Ø0.025 in,local metal mesh supplier,6 x 6 by 0.025 in,1,1,2.00,unconfirmed mesh offcut quote cap,minimum 90x90 after whole strands and actual aperture measured,https://www.alaskancopper.com/pdf/ss/ss_wire.pdf
+Custom stock,A12L/R,1.5 mm C110 copper transfer stock,shop offcut,10x14 two blanks,1,1,0.75,unconfirmed shop offcut quote cap,use exact thermal stock,
+Custom stock,A14,6 mm plywood offcut and rubber feet,shop offcut,150x124 finish,1,1,1.00,unconfirmed shop offcut quote cap,use already available offcut,
+Custom stock,A15,Closed-cell silicone edge strip and gasket,local stock,120 C minimum,1,1,1.25,unconfirmed small quantity,thin strips plus flange dry gaskets,
+Custom stock,H01-H11,Steel hardware stock including nuts washers and spares,shop bins,ISO metric machine screw assortment,1,1,4.25,unconfirmed shop bin allocation,quantities and standards in manufacturing traveler,
+Custom stock,INT1/INT2,Nonconductive thermal grease two wiped films,local stock,verified equipment grease,1,1,2.00,unconfirmed shared tube allocation,access to compatible small quantity required,
+Custom stock,E03/JH/JF/JM,FR4 hookup wire grommets boots insulated lever splices and strain relief,shop bins,minimum ratings electrical release,1,1,5.50,unconfirmed shop bin allocation,20/22 AWG silicone hot conductors and approved 12 V shrouded connection,
+Consumable,CAL-AUX,Probe adhesive and fixture consumables,shop/bench stock,small units,1,1,2.00,unconfirmed stock allocation,dependent on an existing instrument and fixture,
+Borrowed,EQ1,Two isolated regulated bench outputs current limited,lab inventory,site-specific,1,,0.00,unconfirmed fee-free access,verify 12 V / 2.1 A and 12 V / .75 A separately,
+Borrowed,EQ2,Four temperature channels fast independently recorded cutoff channels and reference,lab inventory,see procurement checklist,1,,0.00,unconfirmed fee-free access,verify four steady channels and ≥10 Hz independent trip path,
+Borrowed,EQ3,Two electrical meters and low-burden current path and scope,lab inventory,see procurement checklist,1,,0.00,unconfirmed fee-free access,qualified at temperature and DC path plus verified isolation,
+Borrowed,EQ4,Flow fixture and manometer with independent flow calibration,lab inventory,see procurement checklist,1,,0.00,unconfirmed fee-free access,book or record independent calibrated fallback,
+Borrowed,EQ5,Shop access and fabrication time and qualification supplies,school shop,site-specific,1,,0.00,unconfirmed fee-free access,printer drill tap brake stocked tools and qualified operation,
+Logistics,L1,DigiKey one consolidated USPS delivery,DigiKey,USPS budget,1,,4.99,stated method conditional estimate,verify address weight time restrictions and availability,https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost
+Logistics,L2,Destination sales tax and possible tariffs,estimated,allocation,1,,8.00,estimate pending actual address and tariffs,requires actual landed cart,
+Reserve,R0,Physical contingency,project,carry intact to M4B,1,,7.00,estimate,prices and access to be confirmed,
