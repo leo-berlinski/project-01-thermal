@@ -1,6 +1,6 @@
 # Project 01 - Avionics Thermal Management
 
-This was mainly a project in trying to see how far AI could go in engineering a small, but functional, component. I used three agents (each GPT 6.2 Sol) to research the problem, identify suitable components, make the CAD & manufacturing drawings, write an instruction manual, and run simulations to verify the functionality of the part. I occasionally gave it some feedback, but from here on out, everything is AI-driven.
+This was mainly a project in trying to see how far AI could go in engineering a small, but functional, component. I used three agents (each GPT 6.2 Sol) to research the problem, identify suitable components, make the CAD & manufacturing drawings, write an instruction manual, and run simulations to verify the functionality of the part. I occasionally gave it some feedback, but from here on out, everything is AI-driven. I know I'm pretty behind the curve, but I'm trying to learn more! No custom harness was used; everything through the Codex app and VSCode.
 
 <img width="449" height="398" alt="image" src="https://github.com/user-attachments/assets/80be7ac8-3988-4985-ac72-ccee683edee5" />
 
