@@ -1,5 +1,10 @@
 # Project 01 - Avionics Thermal Management
 
+This was mainly a project in trying to see how far AI could go in engineering a small, but functional, component. I used three agents (each GPT 6.2 Sol) to research the problem, identify suitable components, make the CAD & manufacturing drawings, write an instruction manual, and run simulations to verify the functionality of the part. I occasionally gave it some feedback, but from here on out, everything is AI-driven.
+
+<img width="449" height="398" alt="image" src="https://github.com/user-attachments/assets/80be7ac8-3988-4985-ac72-ccee683edee5" />
+
+
 Project 01 has two equal objectives. Build and characterize a low-voltage aerospace-adjacent cooling demonstrator and develop a reusable, substantially autonomous AI engineering method. The physical concept is a resistive heater surrogate coupled to a compact, ducted forced-air exchanger. The computational work spans first-principles models, parametric CAD, dimensioned drawings, numerical heat transfer, optimization, and reproducible comparison with bench data.
 
 ## Start here
